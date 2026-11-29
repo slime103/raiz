@@ -46,4 +46,4 @@ Progress is stored in the browser (`localStorage`). Export or import it from the
 
 ## License notes
 
-Audio is generated with Microsoft Edge's `pt-BR-AntonioNeural` voice. Object photos are from Wikimedia Commons (and, where replaced, Unsplash or Pexels); credits and licenses are on each word page and in `data/words.csv` (`photo_credit`). Place maps are stylized from Natural Earth 110m data (public domain).
+Audio is generated with Microsoft Edge's `pt-BR-AntonioNeural` voice. Object photos are from Wikimedia Commons and Flickr under Creative Commons licenses (and, where replaced, Unsplash or Pexels); credits and licenses are on each word page and in `data/words.csv` (`photo_credit`). Place maps are stylized from Natural Earth 110m data (public domain).

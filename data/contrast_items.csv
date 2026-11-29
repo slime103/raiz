@@ -27,3 +27,15 @@ cx_isso,isso_isto,isso,isso,is-so,EE-soo,[ˈisu],ss,[s]  no t — ‘that’ (ne
 cx_isto,isso_isto,isto,isto,is-to,EE-stoo,[ˈistu],st,[st]  the t is the whole difference — ‘this’ near the speaker,"Demonstrative. More precise when the thing is right here, in the speaker’s hands.",isto.mp3,2
 cx_que,que_quem,que,que,que,kee,[ki],que,"[ki]  a plain “kee,” no nasal","‘What.’ In questions about a thing, it usually comes as o que.",que.mp3,1
 cx_quem,que_quem,quem,quem,quem,keyn,[kẽj̃],em,"[ẽj̃]  nasal diphthong, the same ending as in tem — not a consonant m",‘Who.’ Quem é? is the usual ‘Who is it?’,quem.mp3,2
+ao_nao,ao_nasal,nao,não,não,nown,[ˈnɐ̃w̃],ão,[ɐ̃w̃]  nasal “own”; the tilde marks it,“No / not.”,nao.mp3,1
+ao_pao,ao_nasal,pao,pão,pão,pown,[ˈpɐ̃w̃],ão,[ɐ̃w̃]  same nasal “own” as não,"“Bread.” Same ending as não, with p.",pao.mp3,2
+ao_vao,ao_nasal,vao,vão,vão,vown,[ˈvɐ̃w̃],ão,[ɐ̃w̃]  same nasal “own” again,“They go.” 3rd person plural of ir.,vao.mp3,3
+ao_paes,ao_nasal,paes,pães,pães,pines (nasal),[ˈpɐ̃j̃s],ães,"[ɐ̃j̃]  nasal “eye” glide, with a final s",“Breads.” The plural of pão: -ão → -ães.,paes.mp3,4
+cq_queijo,queijo_quer_quero,queijo,queijo,quei-jo,KAY-zhoo,[ˈkejʒu],qu | ei | j,"[k]  hard k, silent u | [ej]  “ay” | [ʒ]  like the s in measure","“Cheese.” Four sounds, no ‘kw’.",queijo.mp3,1
+cq_quer,queijo_quer_quero,voce_quer,quer,quer,KEHR,[ˈkɛɾ],qu | e,[k]  silent u | [ɛ]  open “eh”,3rd person of querer (você quer).,quer.mp3,2
+cq_quero,queijo_quer_quero,eu_quero,quero,que-ro,KEH-roo,[ˈkɛɾu],qu | e,[k]  silent u | [ɛ]  open “eh”,1st person of querer (eu quero). Final -o is [u].,quero.mp3,3
+cq_que,queijo_quer_quero,que,que,que,kee,[ki],qu | e,[k]  silent u | [i]  unstressed final e sounds like “ee”,“What.” In o que: [u ˈki].,que.mp3,4
+vv_vou,vou_vai_vamos_vao,vou,vou,vou,voh,[ˈvow],ou,[ow]  rounded “oh” (often just [o]),1st person: eu vou.,vou.mp3,1
+vv_vai,vou_vai_vamos_vao,vai,vai,vai,vye,[ˈvaj],ai,[aj]  like English “eye”,3rd person: você vai.,vai.mp3,2
+vv_vamos,vou_vai_vamos_vao,vamos,vamos,va-mos,VAH-moos,[ˈvɐ̃mus],a,[ɐ̃]  nasal a: the m nasalizes it,"1st person plural: nós vamos, or ‘Let’s go!’",vamos.mp3,3
+vv_vao,vou_vai_vamos_vao,vao,vão,vão,vown,[ˈvɐ̃w̃],ão,[ɐ̃w̃]  nasal “own”,3rd person plural: eles vão.,vao.mp3,4

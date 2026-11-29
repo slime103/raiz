@@ -18,6 +18,9 @@ Crops are 800×600 (4:3), JPEG, for consistent prompts and word-page heroes.
 | dia | `dia.jpg` | jenny downing | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [neapolitan sunrise](https://www.flickr.com/photos/7941044@N06/3896597319) (Flickr) |
 | tarde | `tarde.jpg` | Nate Loper | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Warm Way to End a Day](https://www.flickr.com/photos/46478303@N03/41741061510) (Flickr) |
 | noite | `noite.jpg` | dave.see | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Stars under night sky. Queenstown, Otago, New Zealand](https://www.flickr.com/photos/9639178@N08/15558667478) (Flickr) |
+| pão | `pao.jpg` | Stacy Spensley | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [artisan bread loaf](https://www.flickr.com/photos/21001756@N06/3219575510) (Flickr) |
+| queijo | `queijo.jpg` | Vanabond Tales | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Parmigiano Reggiano Wheel of Parmesan Cheese Italy](https://www.flickr.com/photos/200740808@N03/53755475773) (Flickr) |
+| pão de queijo (phrase) | `pao_de_queijo.jpg` | joyosity | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Pão de Queijo (Brazilian Cheese Bread)](https://www.flickr.com/photos/33993074@N00/10146180196) (Flickr) |
 | Brasil | `brasil.jpg` | Witneyx | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Cristo Redentor ao entardecer visto do Corcovado](https://commons.wikimedia.org/wiki/File:Cristo_Redentor_ao_entardecer_visto_do_Corcovado_-_Rio_de_Janeiro.png) (Wikimedia Commons) |
 | Nova York | `nova_york.jpg` | dolbinator1000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Metropolis](https://www.flickr.com/photos/126654539@N08/17154092340) (Flickr) |
 
