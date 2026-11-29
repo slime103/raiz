@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "c3828f3200",
+ "data_hash": "402ea27622",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -18,6 +18,56 @@
   "question_word": "Question word"
  },
  "words": [
+  {
+   "id": "algum",
+   "headword": "algum",
+   "word_type": "pronoun",
+   "english": "some; any (agrees with the noun)",
+   "part_of_speech": "indefinite pronoun / determiner",
+   "lesson": 8,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand reaches into a bag and comes out with one unseen something.",
+   "root": "Latin aliquis ‘someone, something’ + ūnus ‘one’ (Vulgar Latin *alicūnus)",
+   "source_language": "Latin",
+   "root_image": "Vulgar Latin *alicūnus = ‘some one’: aliquis (‘a certain one’, from alius ‘another’) joined to ūnus (‘one’). A hand reaching in for ‘one, some, I don’t care which’.",
+   "definition_pt": "Uma pessoa ou coisa, sem dizer qual.",
+   "literal": "“some one”",
+   "parts": "ali- (some, another) + -cum- + um (one)",
+   "parts_meaning": "ali- ‘another’ < Latin alius; um ‘one’ < Latin ūnus",
+   "origin": "Vulgar Latin *alicūnus → Old Portuguese alguũ → algum. The final -m is the nasal ending, written like um. It behaves like um too: algum / alguma, alguns / algumas.",
+   "history": [
+    "English link: Latin alius ‘other’ gives English alias, alien, alter and else. Portuguese keeps ‘some one’ as a single word."
+   ],
+   "cognates": [
+    "English alias, alien (alius, ‘other’)",
+    "Spanish alguno / algún",
+    "French quelqu’un",
+    "Italian alcuno"
+   ],
+   "pt_family": [
+    "alguém (someone)",
+    "algo (something)",
+    "alguma coisa (something)",
+    "nenhum (none, ‘not one’)",
+    "ninguém (nobody)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "nenhum (none)"
+   ],
+   "culture": [],
+   "notes": [
+    "Four forms: algum, alguma, alguns, algumas. It agrees with the noun that follows: algum hotel, alguma coisa, alguns dólares, algumas coisas.",
+    "alguma coisa = ‘something’ in a positive sentence, and ‘anything’ in a question: Você quer alguma coisa?",
+    "After a noun in a negative sentence, algum can mean ‘no … at all’: coisa alguma. Not needed yet."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
   {
    "id": "americano",
    "headword": "americano",
@@ -510,6 +560,56 @@
    ]
   },
   {
+   "id": "coisa",
+   "headword": "coisa",
+   "word_type": "inanimate_noun",
+   "english": "thing",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 8,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A finger points at something on the table whose name you do not have: that... thing.",
+   "root": "Latin causa ‘cause, reason, lawsuit’",
+   "source_language": "Latin",
+   "root_image": "Latin causa = the matter at hand: the reason, the case before a judge. The matter in front of you slowly became simply ‘the thing’.",
+   "definition_pt": "Qualquer objeto, ideia ou assunto, quando não dizemos o nome.",
+   "literal": "“matter, case” → “thing”",
+   "parts": "single root",
+   "parts_meaning": "causa = cause, matter",
+   "origin": "Latin causa → Old Portuguese cousa → coisa (the ou became oi). Spanish cosa, Italian cosa and French chose are the same word. Portuguese also has causa (cause) as a later learned borrowing from the same Latin word.",
+   "history": [
+    "Why English split: English thing is Germanic (once an assembly, a legal matter). Latin causa gave English cause, because, accuse and excuse (ex + causa, ‘out of the charge’: see com licença). Portuguese kept the ‘matter at hand’ sense as the word for any thing."
+   ],
+   "cognates": [
+    "English cause, because, accuse, excuse, recuse",
+    "Spanish cosa",
+    "French chose",
+    "Italian cosa"
+   ],
+   "pt_family": [
+    "coisas (things)",
+    "coisinha (little thing)",
+    "causa (cause)",
+    "acusar (to accuse)",
+    "desculpa (excuse, sorry)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "coisa is the all-purpose placeholder, like English thingy: Como se chama aquela coisa?",
+    "Que coisa! means ‘Well, how about that!’ and coisa linda is ‘something lovely’."
+   ],
+   "notes": [
+    "Feminine: a coisa, alguma coisa.",
+    "Older and Portuguese spelling cousa survives in Portugal and in poetry."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
+  {
    "id": "com",
    "headword": "com",
    "word_type": "preposition",
@@ -549,6 +649,55 @@
    "tags": [
     "pimsleur",
     "lesson01"
+   ]
+  },
+  {
+   "id": "comer",
+   "headword": "comer",
+   "word_type": "verb",
+   "english": "to eat",
+   "part_of_speech": "verb (regular -er)",
+   "lesson": 8,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand lifts food to the mouth; the plate gets emptier with each bite.",
+   "root": "Latin comedere ‘to eat up’ (com- ‘completely’ + edere ‘to eat’)",
+   "source_language": "Latin",
+   "root_image": "Latin comedere = to eat up, to finish a meal. edere is the plain ‘to eat’, and com- adds ‘completely’. The plate is cleaned.",
+   "definition_pt": "Pôr comida na boca e engolir.",
+   "literal": "“to eat up”",
+   "parts": "com- (completely) + -ed- (eat) + -er (infinitive)",
+   "parts_meaning": "com- = intensive ‘all the way’; edere = to eat",
+   "origin": "Latin comedere → Portuguese comer. The Latin intensive com- stuck, so Portuguese (and Spanish) comer means ‘to eat up’ rather than the plainer Latin edere. Regular -er verb: como, come, comemos, comem.",
+   "history": [
+    "Why English split: English eat is Germanic, from the same ancient root as Latin edere (so eat and edible are very distant cousins). English kept the Latin verb in edible, comestible, esculent and obese (ob + edere, ‘eaten around’). French moved to manger, from Latin manducāre ‘to chew’."
+   ],
+   "cognates": [
+    "English edible, comestible, obese, eat (same ancient root as edere)",
+    "Spanish comer",
+    "French manger (from manducāre, a different verb)",
+    "Italian mangiare (same as French)"
+   ],
+   "pt_family": [
+    "comida (food)",
+    "comilão (big eater)",
+    "comestível (edible)",
+    "comer bem (eat well)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Vamos comer? is the everyday way to suggest a meal."
+   ],
+   "notes": [
+    "Regular -er verb.",
+    "Eu como looks exactly like como ‘how’ (see Related, not the same).",
+    "quero comer = querer + infinitive; Portuguese uses no word for ‘to’: Eu quero comer = I want to eat."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
    ]
   },
   {
@@ -2051,6 +2200,59 @@
    ]
   },
   {
+   "id": "nada",
+   "headword": "nada",
+   "word_type": "pronoun",
+   "english": "nothing; anything (after não)",
+   "part_of_speech": "indefinite pronoun (negative)",
+   "lesson": 8,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "An open, empty palm turned up over an empty plate.",
+   "root": "Latin (rem) nātam ‘a thing born, a being’",
+   "source_language": "Latin",
+   "root_image": "Latin rēs nāta = ‘a thing born’ (nāscī, ‘to be born’). In negative sentences ‘not a thing born’ meant ‘nothing at all’, and nada kept the negative sense on its own.",
+   "definition_pt": "Nenhuma coisa. O contrário de tudo.",
+   "literal": "“not a thing born” → “nothing”",
+   "parts": "single word",
+   "parts_meaning": "nāta = born (a being, a thing)",
+   "origin": "Latin rem nātam, ‘a born thing’, used in negative phrases (non … rem nātam), came to mean ‘nothing’ on its own: nada.",
+   "history": [
+    "English link: nāscī ‘to be born’ also gives English native, nature, nation, natal, innate. English has borrowed nada straight from Spanish (‘nada’ in Hemingway)."
+   ],
+   "cognates": [
+    "English native, nature, nation, natal (same root)",
+    "Spanish nada",
+    "Catalan res (a different Latin word)",
+    "English nada (borrowed from Spanish)"
+   ],
+   "pt_family": [
+    "de nada (you’re welcome, lit. ‘of nothing’)",
+    "nenhum (none)",
+    "ninguém (nobody)",
+    "nunca (never)",
+    "nada mal (not bad)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "tudo (everything)",
+    "alguma coisa (something)"
+   ],
+   "culture": [
+    "De nada, ‘of nothing’, is the standard reply to obrigado.",
+    "Nada! also works alone as ‘Nothing / not at all / no way’."
+   ],
+   "notes": [
+    "Portuguese keeps não before the verb and adds nada after: Eu não quero nada. There is no ‘anything’ here, and the double negative is correct.",
+    "If nada comes first, não is dropped: Nada é fácil (Nothing is easy)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
+  {
    "id": "nao",
    "headword": "não",
    "word_type": "adverb",
@@ -2453,6 +2655,57 @@
    ]
   },
   {
+   "id": "pao",
+   "headword": "pão",
+   "word_type": "inanimate_noun",
+   "english": "bread",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 8,
+   "is_object": true,
+   "photo": "pao.jpg",
+   "photo_credit": "Stacy Spensley / CC BY 2.0 / Flickr: https://www.flickr.com/photos/21001756@N06/3219575510",
+   "scene": "Two hands break a warm loaf apart; steam and the smell rise from the crumb.",
+   "root": "Latin pānis ‘bread’ (from a root meaning ‘to feed’)",
+   "source_language": "Latin",
+   "root_image": "Latin pānis = bread, the staple you feed on. It goes back to an Indo-European root *peh₂- ‘to feed, to protect’ (also behind pasture and pastor): bread is what feeds you.",
+   "definition_pt": "Alimento feito de farinha e água, assado no forno.",
+   "literal": "“bread”",
+   "parts": "single root",
+   "parts_meaning": "“bread”",
+   "origin": "Latin pānem (accusative of pānis) → Old Portuguese pan → pão. Final -n nasalized the vowel and became the nasal diphthong -ão, the same path as mão (manum), irmão (germanum), cão (canem). The plural is pães, not *pãos.",
+   "history": [
+    "Why English split: English bread is Germanic. Latin pānis survives in English through French: pantry (the bread room), companion (com + pānis = ‘one you share bread with’), company, accompany, pannier (a bread basket)."
+   ],
+   "cognates": [
+    "English pantry, companion, company, accompany",
+    "Spanish pan",
+    "French pain",
+    "Italian pane"
+   ],
+   "pt_family": [
+    "pães (loaves, breads)",
+    "padaria (bakery)",
+    "padeiro (baker)",
+    "pãozinho (little bread, roll)",
+    "companheiro (companion)",
+    "pão de queijo (cheese bread)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "The everyday Brazilian roll is the pão francês (also called pãozinho), bought fresh from the padaria in the morning.",
+    "Pão with butter and coffee is the classic café da manhã (breakfast)."
+   ],
+   "notes": [
+    "Masculine: o pão.",
+    "Plural is pães, from -ão → -ães. Other -ão nouns choose -ões (limão → limões) or -ãos (mão → mãos); the ending has to be learned word by word."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
+  {
    "id": "por",
    "headword": "por",
    "word_type": "preposition",
@@ -2762,6 +3015,57 @@
    "tags": [
     "pimsleur",
     "lesson07"
+   ]
+  },
+  {
+   "id": "queijo",
+   "headword": "queijo",
+   "word_type": "inanimate_noun",
+   "english": "cheese",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 8,
+   "is_object": true,
+   "photo": "queijo.jpg",
+   "photo_credit": "Vanabond Tales / CC BY 2.0 / Flickr: https://www.flickr.com/photos/200740808@N03/53755475773",
+   "scene": "A heavy wheel on a shelf; a knife cuts in and the pale, firm inside shows.",
+   "root": "Latin cāseus ‘cheese’",
+   "source_language": "Latin",
+   "root_image": "Latin cāseus = cheese: milk pressed, curdled and aged into a solid wheel you can slice.",
+   "definition_pt": "Alimento feito com leite coalhado.",
+   "literal": "“cheese”",
+   "parts": "single root",
+   "parts_meaning": "“cheese”",
+   "origin": "Latin cāseus → Old Portuguese queyjo → queijo. Through many sound changes the ca- became que- and the s between vowels ended up as the sound [ʒ] written j, so the written word looks little like the Latin one.",
+   "history": [
+    "English link: cheese is the same Latin word, borrowed into Old English very early (cēse) from the Roman traders. English casein (the milk protein) keeps the Latin spelling cas-. French fromage comes from a different Latin word, forma (the mold the cheese is pressed in)."
+   ],
+   "cognates": [
+    "English cheese, casein",
+    "Spanish queso",
+    "Italian cacio (old), formaggio",
+    "French fromage (forma, different root)",
+    "German Käse"
+   ],
+   "pt_family": [
+    "queijos (cheeses)",
+    "requeijão (soft cream cheese)",
+    "queijadinha (little cheese-and-coconut sweet)",
+    "queijo minas (fresh Minas cheese)",
+    "pão de queijo (cheese bread)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Minas Gerais is Brazil’s cheese state: queijo minas, queijo canastra.",
+    "At beaches in the Northeast you will see queijo coalho grilled on a stick."
+   ],
+   "notes": [
+    "Masculine: o queijo.",
+    "The qu in queijo is a plain [k]: the u is silent before e and i (see queijo, quer, quero under Spelling & sounds)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
    ]
   },
   {
@@ -3664,6 +3968,116 @@
  ],
  "forms": [
   {
+   "id": "algum",
+   "lemma_id": "algum",
+   "form": "algum",
+   "label": "masculine singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "some; any (masc.)",
+   "part_of_speech": "indefinite pronoun / determiner",
+   "audio": "algum.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "alguma",
+   "lemma_id": "algum",
+   "form": "alguma",
+   "label": "feminine singular",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "some; any (fem.)",
+   "part_of_speech": "indefinite pronoun / determiner",
+   "audio": "alguma.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma feminina: “alguma coisa”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Taught inside alguma coisa (Lesson 8)."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "alguns",
+   "lemma_id": "algum",
+   "form": "alguns",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "some; a few (masc.)",
+   "part_of_speech": "indefinite pronoun / determiner",
+   "audio": "alguns.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "algumas",
+   "lemma_id": "algum",
+   "form": "algumas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "some; a few (fem.)",
+   "part_of_speech": "indefinite pronoun / determiner",
+   "audio": "algumas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "americano",
    "lemma_id": "americano",
    "form": "americano",
@@ -4044,6 +4458,60 @@
    "accept_also": []
   },
   {
+   "id": "coisa",
+   "lemma_id": "coisa",
+   "form": "coisa",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "thing",
+   "part_of_speech": "noun (fem.)",
+   "audio": "coisa.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "coisas",
+   "lemma_id": "coisa",
+   "form": "coisas",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "things",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "coisas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A pile of unnamed objects on a table, each one ‘a thing’.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "com",
    "lemma_id": "com",
    "form": "com",
@@ -4069,6 +4537,148 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "comer",
+   "lemma_id": "comer",
+   "form": "comer",
+   "label": "infinitive · to eat",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 8,
+   "english": "to eat",
+   "part_of_speech": "verb (comer), infinitive",
+   "audio": "comer.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo: depois de quero, vamos, posso. “Eu quero comer.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "com- (completely) + -ed- (eat) + -er (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb: quero comer, vamos comer."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "eu_como",
+   "lemma_id": "comer",
+   "form": "eu como",
+   "label": "eu · I eat",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 8,
+   "english": "I eat",
+   "part_of_speech": "verb phrase (comer)",
+   "audio": "eu_como.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "O que eu digo quando eu como: “Eu como pão.”",
+   "root": "",
+   "root_image": "",
+   "literal": "“I eat up”",
+   "parts": "eu (I) + com- (eat) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Spelled exactly like como (how). The verb is eu como; como at the start of a question is ‘how’."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "voce_come",
+   "lemma_id": "comer",
+   "form": "você come",
+   "label": "você · you eat",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 8,
+   "english": "you eat",
+   "part_of_speech": "verb phrase (comer)",
+   "audio": "voce_come.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Pergunta ou diz que a outra pessoa come: “Você come pão de queijo?”",
+   "root": "",
+   "root_image": "",
+   "literal": "“Your Grace eats”",
+   "parts": "você (you) + com- (eat) + -e (3rd-person present)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "nos_comemos",
+   "lemma_id": "comer",
+   "form": "nós comemos",
+   "label": "nós · we eat",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 8,
+   "english": "we eat",
+   "part_of_speech": "verb phrase (comer)",
+   "audio": "nos_comemos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós, as pessoas que falam, comem juntas.",
+   "root": "",
+   "root_image": "",
+   "literal": "“we eat up”",
+   "parts": "nós (we) + com- (eat) + -emos (we, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "voces_comem",
+   "lemma_id": "comer",
+   "form": "vocês comem",
+   "label": "vocês / eles / elas · eat",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 8,
+   "english": "you all eat; they eat",
+   "part_of_speech": "verb phrase (comer)",
+   "audio": "voces_comem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Várias pessoas comem.",
+   "root": "",
+   "root_image": "",
+   "literal": "“you all eat”",
+   "parts": "vocês (you all) + com- (eat) + -em (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "eles comem",
+    "elas comem"
+   ]
   },
   {
    "id": "como",
@@ -4861,6 +5471,60 @@
    "accept_also": []
   },
   {
+   "id": "entendemos",
+   "lemma_id": "entender",
+   "form": "entendemos",
+   "label": "nós · we understand",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 1,
+   "english": "we understand",
+   "part_of_speech": "verb (entender), 1st person plural",
+   "audio": "entendemos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "entend- (understand) + -emos (we, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "entendem",
+   "lemma_id": "entender",
+   "form": "entendem",
+   "label": "vocês / eles / elas · understand",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 1,
+   "english": "you all understand; they understand",
+   "part_of_speech": "verb (entender), 3rd person plural",
+   "audio": "entendem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "entend- (understand) + -em (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "estados_unidos",
    "lemma_id": "estados_unidos",
    "form": "Estados Unidos",
@@ -4884,6 +5548,33 @@
    "parts": "",
    "parts_meaning": "",
    "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "estou",
+   "lemma_id": "estar",
+   "form": "estou",
+   "label": "eu · I am (right now)",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 4,
+   "english": "I am (right now)",
+   "part_of_speech": "verb (estar), 1st person",
+   "audio": "estou.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu estou: “Estou bem.” “Estou no hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "estou (1st person singular present of estar)",
+   "parts_meaning": "",
+   "origin": "Latin stō ‘I stand’ → estou (with the supporting e- in front).",
    "notes": [],
    "accept_also": []
   },
@@ -4915,6 +5606,62 @@
     "Taught inside onde está? (Lesson 4) and está bem (Lesson 6); not drilled on its own."
    ],
    "accept_also": []
+  },
+  {
+   "id": "estamos",
+   "lemma_id": "estar",
+   "form": "estamos",
+   "label": "nós · we are (right now)",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 4,
+   "english": "we are (right now)",
+   "part_of_speech": "verb (estar), 1st person plural",
+   "audio": "estamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós estamos: “Nós estamos no hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "estamos (1st person plural present of estar)",
+   "parts_meaning": "",
+   "origin": "Latin stāmus ‘we stand’ → estamos.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "estao",
+   "lemma_id": "estar",
+   "form": "estão",
+   "label": "vocês / eles / elas · are (right now)",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 4,
+   "english": "you all are; they are (right now)",
+   "part_of_speech": "verb (estar), 3rd person plural",
+   "audio": "estao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eles estão: “Eles estão no hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "estão (3rd person plural present of estar)",
+   "parts_meaning": "",
+   "origin": "Latin stant ‘they stand’ → estão (final -nt → nasal -ão).",
+   "notes": [],
+   "accept_also": [
+    "estao"
+   ]
   },
   {
    "id": "eu",
@@ -4971,6 +5718,33 @@
    "accept_also": []
   },
   {
+   "id": "fico",
+   "lemma_id": "ficar",
+   "form": "fico",
+   "label": "eu · I stay / I am located",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 4,
+   "english": "I stay; I become",
+   "part_of_speech": "verb (ficar), 1st person",
+   "audio": "fico.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu fico: “Eu fico no hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "fic- (fix, stay) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "fica",
    "lemma_id": "ficar",
    "form": "fica",
@@ -4992,6 +5766,60 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "ficamos",
+   "lemma_id": "ficar",
+   "form": "ficamos",
+   "label": "nós · we stay / are located",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 4,
+   "english": "we stay",
+   "part_of_speech": "verb (ficar), 1st person plural",
+   "audio": "ficamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós ficamos: “Nós ficamos no hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "fic- (fix, stay) + -amos (we, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "ficam",
+   "lemma_id": "ficar",
+   "form": "ficam",
+   "label": "vocês / eles / elas · stay / are located",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 4,
+   "english": "you all stay; they are (located)",
+   "part_of_speech": "verb (ficar), 3rd person plural",
+   "audio": "ficam.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eles ficam: “Os hotéis ficam lá.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "fic- (fix, stay) + -am (3rd-person plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -5079,6 +5907,33 @@
    "accept_also": []
   },
   {
+   "id": "vou",
+   "lemma_id": "ir",
+   "form": "vou",
+   "label": "eu · I go",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 2,
+   "english": "I go; I’m going",
+   "part_of_speech": "verb (ir), 1st person",
+   "audio": "vou.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu saio de um lugar para outro: “Eu vou lá.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "vou (1st person singular present of ir)",
+   "parts_meaning": "",
+   "origin": "Latin vādō ‘I go’ → vou. (vai < vādit, vamos < vādimus, vão < vādunt.)",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "vai",
    "lemma_id": "ir",
    "form": "vai",
@@ -5104,6 +5959,65 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "vamos",
+   "lemma_id": "ir",
+   "form": "vamos",
+   "label": "nós · we go / let’s go",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 8,
+   "english": "we go; let’s go",
+   "part_of_speech": "verb (ir), 1st person plural",
+   "audio": "vamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós saímos juntos. Também convida: “Vamos!” = vem comigo.",
+   "root": "",
+   "root_image": "",
+   "literal": "“we go” → “let’s go”",
+   "parts": "vamos (1st person plural present of ir)",
+   "parts_meaning": "",
+   "origin": "Latin vādimus ‘we go’ → vamos. Used alone or with an infinitive as an invitation: Vamos! (Let’s go!), Vamos comer! (Let’s eat!).",
+   "notes": [
+    "Vamos + infinitive = ‘let’s …’: Vamos comer.",
+    "Tudo bem? Vamos! is a typical pair at the start of a trip or meal."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "vao",
+   "lemma_id": "ir",
+   "form": "vão",
+   "label": "vocês / eles / elas · go",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 2,
+   "english": "you all go; they go",
+   "part_of_speech": "verb (ir), 3rd person plural",
+   "audio": "vao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Várias pessoas saem de um lugar para outro.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "vão (3rd person plural present of ir)",
+   "parts_meaning": "",
+   "origin": "Latin vādunt ‘they go’ → vão (final -nt became the nasal -ão, like são < sunt).",
+   "notes": [],
+   "accept_also": [
+    "vao"
+   ]
   },
   {
    "id": "isto",
@@ -5490,6 +6404,35 @@
    "accept_also": []
   },
   {
+   "id": "nada",
+   "lemma_id": "nada",
+   "form": "nada",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "nothing; anything (after não)",
+   "part_of_speech": "indefinite pronoun",
+   "audio": "nada.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Eu não quero nada. = I don’t want anything. (literally ‘I not want nothing’)"
+   ],
+   "accept_also": []
+  },
+  {
    "id": "nao",
    "lemma_id": "nao",
    "form": "não",
@@ -5847,6 +6790,60 @@
    "accept_also": []
   },
   {
+   "id": "pao",
+   "lemma_id": "pao",
+   "form": "pão",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "bread; a loaf",
+   "part_of_speech": "noun (masc.)",
+   "audio": "pao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "paes",
+   "lemma_id": "pao",
+   "form": "pães",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "breads; loaves; rolls",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "paes.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several rolls and loaves in a basket, more than one.",
+   "definition_pt": "Mais de um pão: “dois pães”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pão + -ães (plural)",
+   "parts_meaning": "more than one pão",
+   "origin": "-ão → -ães: the plural of pão, like cão → cães. Not *pãos.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "por",
    "lemma_id": "por",
    "form": "por",
@@ -6036,6 +7033,60 @@
    "accept_also": []
   },
   {
+   "id": "queijo",
+   "lemma_id": "queijo",
+   "form": "queijo",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "cheese",
+   "part_of_speech": "noun (masc.)",
+   "audio": "queijo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "queijos",
+   "lemma_id": "queijo",
+   "form": "queijos",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 8,
+   "english": "cheeses",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "queijos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several cheeses on a board, wheels and wedges side by side.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "quem",
    "lemma_id": "quem",
    "form": "quem",
@@ -6117,6 +7168,65 @@
     "Você quer? is the everyday question. O senhor quer? / A senhora quer? in formal address."
    ],
    "accept_also": []
+  },
+  {
+   "id": "nos_queremos",
+   "lemma_id": "querer",
+   "form": "nós queremos",
+   "label": "nós · we want",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 6,
+   "english": "we want",
+   "part_of_speech": "verb phrase (querer)",
+   "audio": "nos_queremos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós queremos uma coisa: “Nós queremos um hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "“we seek” → “we want”",
+   "parts": "nós (we) + quer- (seek / want) + -emos (we, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Regular after the stem quer-: unlike quero, the stem keeps its e."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "voces_querem",
+   "lemma_id": "querer",
+   "form": "vocês querem",
+   "label": "vocês / eles / elas · want",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 6,
+   "english": "you all want; they want",
+   "part_of_speech": "verb phrase (querer)",
+   "audio": "voces_querem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Várias pessoas querem uma coisa.",
+   "root": "",
+   "root_image": "",
+   "literal": "“you all seek” → “you all want”",
+   "parts": "vocês (you all) + quer- (seek / want) + -em (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "eles querem",
+    "elas querem"
+   ]
   },
   {
    "id": "quinze",
@@ -6286,6 +7396,63 @@
    "accept_also": []
   },
   {
+   "id": "nos_sabemos",
+   "lemma_id": "saber",
+   "form": "nós sabemos",
+   "label": "nós · we know",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 5,
+   "english": "we know",
+   "part_of_speech": "verb phrase (saber)",
+   "audio": "nos_sabemos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós temos a informação.",
+   "root": "",
+   "root_image": "",
+   "literal": "“we taste” → “we know”",
+   "parts": "nós (we) + sab- (taste / know) + -emos (we)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "voces_sabem",
+   "lemma_id": "saber",
+   "form": "vocês sabem",
+   "label": "vocês / eles / elas · know",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 5,
+   "english": "you all know; they know",
+   "part_of_speech": "verb phrase (saber)",
+   "audio": "voces_sabem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Várias pessoas têm a informação.",
+   "root": "",
+   "root_image": "",
+   "literal": "“you all taste” → “you all know”",
+   "parts": "vocês (you all) + sab- (taste / know) + -em (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "eles sabem",
+    "elas sabem"
+   ]
+  },
+  {
    "id": "seis",
    "lemma_id": "seis",
    "form": "seis",
@@ -6451,6 +7618,62 @@
    "accept_also": []
   },
   {
+   "id": "somos",
+   "lemma_id": "ser",
+   "form": "somos",
+   "label": "nós · we are",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 1,
+   "english": "we are",
+   "part_of_speech": "verb (ser), 1st person plural",
+   "audio": "somos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós somos: “Nós somos americanos.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "somos (1st person plural present of ser)",
+   "parts_meaning": "",
+   "origin": "Latin sumus ‘we are’ → somos.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "sao",
+   "lemma_id": "ser",
+   "form": "são",
+   "label": "vocês / eles / elas · are",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 1,
+   "english": "you all are; they are",
+   "part_of_speech": "verb (ser), 3rd person plural",
+   "audio": "sao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eles são: “Eles são brasileiros.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "são (3rd person plural present of ser)",
+   "parts_meaning": "",
+   "origin": "Latin sunt ‘they are’ → são (final -nt → nasal -ão).",
+   "notes": [],
+   "accept_also": [
+    "sao"
+   ]
+  },
+  {
    "id": "sete",
    "lemma_id": "sete",
    "form": "sete",
@@ -6613,6 +7836,66 @@
    "origin": "Latin tenēre \"to hold, keep\" became Portuguese ter. In classical Latin, habēre was the main verb for \"to have,\" and tenēre was \"to hold.\" Spanish still uses both (tener for possession, haber as auxiliary and existential). Older Portuguese also used haver for possession; over time ter took over \"to have / to possess,\" and haver shrank mainly to the existential há (\"there is\") and some auxiliary uses (havia, haver de).",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "nos_temos",
+   "lemma_id": "ter",
+   "form": "nós temos",
+   "label": "nós · we have",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 5,
+   "english": "we have",
+   "part_of_speech": "verb phrase (ter)",
+   "audio": "nos_temos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Nós seguramos uma coisa: “Nós temos uma mala.”",
+   "root": "",
+   "root_image": "",
+   "literal": "“we hold” → “we have”",
+   "parts": "nós (we) + tem- (hold / have) + -os (we)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "voces_tem",
+   "lemma_id": "ter",
+   "form": "vocês têm",
+   "label": "vocês / eles / elas · have",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 5,
+   "english": "you all have; they have",
+   "part_of_speech": "verb phrase (ter)",
+   "audio": "voces_tem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Várias pessoas têm uma coisa.",
+   "root": "",
+   "root_image": "",
+   "literal": "“you all hold” → “you all have”",
+   "parts": "vocês (you all) + têm (have)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Plural têm has a circumflex; singular tem has none. In speech they sound the same, apart from a slightly longer vowel in têm."
+   ],
+   "accept_also": [
+    "eles têm",
+    "elas têm",
+    "vocês tem"
+   ]
   },
   {
    "id": "tres",
@@ -8236,6 +9519,213 @@
     "pimsleur",
     "lesson07"
    ]
+  },
+  {
+   "id": "o_que_voce_quer",
+   "phrase": "O que você quer?",
+   "english": "What do you want?",
+   "part_of_speech": "phrase",
+   "lesson": 8,
+   "components": [
+    "O=o#o",
+    "que=que#que",
+    "você=voce#voce",
+    "quer=querer#voce_quer"
+   ],
+   "audio": "o_que_voce_quer.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A waiter leans toward you, pen over the pad, while your hand hovers over the menu.",
+   "root": "o que ‘what’ + você ‘you’ + quer ‘want’",
+   "source_language": "Portuguese",
+   "root_image": "O que você quer? = “The what you want?” The question names the thing, then asks the other person’s wish.",
+   "definition_pt": "Pergunta o que a outra pessoa deseja.",
+   "literal": "“The what you want?”",
+   "parts": "o que + você + quer",
+   "parts_meaning": "o que = what; você = you; quer = want",
+   "origin": "English adds do (‘What do you want?’), but Portuguese has no helper verb: the question word, the person, and the verb simply follow each other.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Qué quieres?",
+    "French Que veux-tu ?",
+    "Italian Che cosa vuoi?"
+   ],
+   "pt_family": [
+    "O que o senhor quer? (formal)",
+    "O que a senhora quer?",
+    "O que é isso?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Servers and shop assistants often ask O que você quer? or the softer Posso ajudar? / O que o senhor deseja? when you walk in."
+   ],
+   "notes": [
+    "Formal: O que o senhor quer? / O que a senhora quer?",
+    "The answer is Eu quero … (see Eu quero comer alguma coisa)."
+   ],
+   "accept_also": [
+    "o que você quer",
+    "o que voce quer"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
+  {
+   "id": "pao_de_queijo",
+   "phrase": "pão de queijo",
+   "english": "cheese bread (Brazilian cheese roll)",
+   "part_of_speech": "phrase (noun)",
+   "lesson": 8,
+   "components": [
+    "pão=pao#pao",
+    "de=de#de",
+    "queijo=queijo#queijo"
+   ],
+   "audio": "pao_de_queijo.mp3",
+   "photo": "pao_de_queijo.jpg",
+   "photo_credit": "joyosity / CC BY 2.0 / Flickr: https://www.flickr.com/photos/33993074@N00/10146180196",
+   "scene": "A wooden bowl of small golden puffs, still warm, waiting to be torn open and pulled apart.",
+   "root": "pão ‘bread’ + de ‘of’ + queijo ‘cheese’",
+   "source_language": "Portuguese",
+   "root_image": "pão de queijo = “bread of cheese”: bread whose whole identity is cheese.",
+   "definition_pt": "Bolinho de polvilho e queijo, assado, macio por dentro.",
+   "literal": "“bread of cheese”",
+   "parts": "pão + de + queijo",
+   "parts_meaning": "pão = bread; de = of; queijo = cheese",
+   "origin": "A snack tied to Minas Gerais. It is made from cassava starch (polvilho), cheese, egg and milk, not wheat flour, so it is chewy inside, lightly crisp outside, and naturally gluten-free. The phrase follows the usual noun + de + noun pattern.",
+   "history": [],
+   "cognates": [
+    "Spanish pan de queso (the same name in Colombia and Ecuador)",
+    "English cheese bread"
+   ],
+   "pt_family": [
+    "pão (bread)",
+    "queijo (cheese)",
+    "pão francês (the everyday roll)",
+    "pãozinho (little roll)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Eaten at breakfast and with afternoon coffee; every padaria and airport café sells it hot.",
+    "Often just ‘um pão de queijo’ in a single order."
+   ],
+   "notes": [
+    "de links the two nouns: type + de + material or content. Same shape as copo de vidro (a glass cup).",
+    "The plural is pães de queijo, because pão is the head."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
+  {
+   "id": "eu_nao_quero_nada",
+   "phrase": "Eu não quero nada.",
+   "english": "I don’t want anything. / I want nothing.",
+   "part_of_speech": "phrase",
+   "lesson": 8,
+   "components": [
+    "Eu=eu#eu",
+    "não=nao#nao",
+    "quero=querer#eu_quero",
+    "nada=nada#nada"
+   ],
+   "audio": "eu_nao_quero_nada.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand pushes the menu gently away; the other palm is turned up and empty.",
+   "root": "eu ‘I’ + não ‘not’ + quero ‘want’ + nada ‘nothing’",
+   "source_language": "Portuguese",
+   "root_image": "Eu não quero nada = “I not want nothing.” Both não and nada say no, and they stack.",
+   "definition_pt": "Digo que não desejo coisa nenhuma.",
+   "literal": "“I not want nothing”",
+   "parts": "eu + não + quero + nada",
+   "parts_meaning": "eu = I; não = not; quero = want; nada = nothing",
+   "origin": "Portuguese is a double-negative language: não before the verb and nada after it reinforce each other. English drops one (‘I don’t want anything’), but Portuguese keeps both.",
+   "history": [],
+   "cognates": [
+    "Spanish No quiero nada",
+    "Italian Non voglio niente",
+    "French Je ne veux rien"
+   ],
+   "pt_family": [
+    "Eu não sei",
+    "Eu quero comer alguma coisa",
+    "de nada (you’re welcome)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Don’t translate nada as ‘anything’: it is always the word ‘nothing’, and the não goes before the verb.",
+    "A polite way to decline an offer at a table."
+   ],
+   "accept_also": [
+    "eu nao quero nada",
+    "não quero nada"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
+  },
+  {
+   "id": "eu_quero_comer_alguma_coisa",
+   "phrase": "Eu quero comer alguma coisa.",
+   "english": "I want to eat something.",
+   "part_of_speech": "phrase",
+   "lesson": 8,
+   "components": [
+    "Eu=eu#eu",
+    "quero=querer#eu_quero",
+    "comer=comer#comer",
+    "alguma=algum#alguma",
+    "coisa=coisa#coisa"
+   ],
+   "audio": "eu_quero_comer_alguma_coisa.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hungry traveler, hand on stomach, scanning a counter for any bite at all.",
+   "root": "eu ‘I’ + quero ‘want’ + comer ‘to eat’ + alguma coisa ‘something’",
+   "source_language": "Portuguese",
+   "root_image": "Eu quero comer alguma coisa = “I want eat some thing.” Two verbs in a row, then a vague object.",
+   "definition_pt": "Digo que estou com fome e quero qualquer comida.",
+   "literal": "“I want eat some thing”",
+   "parts": "eu + quero + comer + alguma + coisa",
+   "parts_meaning": "eu = I; quero = want; comer = to eat; alguma coisa = something",
+   "origin": "querer + infinitive is how Portuguese says ‘want to’: there is no word for ‘to’. alguma agrees with coisa (feminine), and the pair together mean ‘something’.",
+   "history": [],
+   "cognates": [
+    "Spanish Quiero comer algo",
+    "Italian Voglio mangiare qualcosa",
+    "French Je veux manger quelque chose"
+   ],
+   "pt_family": [
+    "Eu quero comer",
+    "Vamos comer",
+    "O que você quer?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "This is the traveler’s sentence when you are hungry and not particular. It pairs well with a reply of Vamos! (Let’s go!)."
+   ],
+   "notes": [
+    "alguma coisa is also written as one word in speech, algumacoisa, but is two words on the page.",
+    "Compare Eu não quero nada: negative sentences use nada instead of alguma coisa."
+   ],
+   "accept_also": [
+    "eu quero comer algo"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson08"
+   ]
   }
  ],
  "sentences": [
@@ -9430,6 +10920,419 @@
     "o que é isso",
     "o que é isso?"
    ]
+  },
+  {
+   "id": "pao__1",
+   "item_id": "pao",
+   "sentence_pt": "Um ___, por favor.",
+   "answer": "pão",
+   "sentence_en": "A bread (roll), please.",
+   "accept_also": []
+  },
+  {
+   "id": "pao__2",
+   "item_id": "pao",
+   "sentence_pt": "Eu quero um ___ e um queijo.",
+   "answer": "pão",
+   "sentence_en": "I want a bread and a cheese.",
+   "accept_also": []
+  },
+  {
+   "id": "paes__1",
+   "item_id": "paes",
+   "sentence_pt": "Dois ___, por favor.",
+   "answer": "pães",
+   "sentence_en": "Two breads, please.",
+   "accept_also": []
+  },
+  {
+   "id": "queijo__1",
+   "item_id": "queijo",
+   "sentence_pt": "Eu quero um pão e um ___.",
+   "answer": "queijo",
+   "sentence_en": "I want a bread and a cheese.",
+   "accept_also": []
+  },
+  {
+   "id": "queijo__2",
+   "item_id": "queijo",
+   "sentence_pt": "O ___ é muito bom.",
+   "answer": "queijo",
+   "sentence_en": "The cheese is very good.",
+   "accept_also": []
+  },
+  {
+   "id": "queijos__1",
+   "item_id": "queijos",
+   "sentence_pt": "No restaurante tem muitos ___.",
+   "answer": "queijos",
+   "sentence_en": "The restaurant has lots of cheeses.",
+   "accept_also": []
+  },
+  {
+   "id": "coisa__1",
+   "item_id": "coisa",
+   "sentence_pt": "Eu tenho uma ___ na mala.",
+   "answer": "coisa",
+   "sentence_en": "I have a thing in the suitcase.",
+   "accept_also": []
+  },
+  {
+   "id": "coisa__2",
+   "item_id": "coisa",
+   "sentence_pt": "Que ___!",
+   "answer": "coisa",
+   "sentence_en": "What a thing! (Well, how about that!)",
+   "accept_also": []
+  },
+  {
+   "id": "coisas__1",
+   "item_id": "coisas",
+   "sentence_pt": "Eu tenho duas ___ na mala.",
+   "answer": "coisas",
+   "sentence_en": "I have two things in the suitcase.",
+   "accept_also": []
+  },
+  {
+   "id": "nada__1",
+   "item_id": "nada",
+   "sentence_pt": "Eu não quero ___.",
+   "answer": "nada",
+   "sentence_en": "I don’t want anything.",
+   "accept_also": []
+  },
+  {
+   "id": "nada__2",
+   "item_id": "nada",
+   "sentence_pt": "Obrigado! — De ___.",
+   "answer": "nada",
+   "sentence_en": "Thank you! — You’re welcome.",
+   "accept_also": []
+  },
+  {
+   "id": "algum__1",
+   "item_id": "algum",
+   "sentence_pt": "Você tem ___ hotel aqui?",
+   "answer": "algum",
+   "sentence_en": "Do you have a hotel here? (any hotel)",
+   "accept_also": []
+  },
+  {
+   "id": "alguma__1",
+   "item_id": "alguma",
+   "sentence_pt": "Eu quero comer ___ coisa.",
+   "answer": "alguma",
+   "sentence_en": "I want to eat something.",
+   "accept_also": []
+  },
+  {
+   "id": "alguns__1",
+   "item_id": "alguns",
+   "sentence_pt": "Você tem ___ dólares?",
+   "answer": "alguns",
+   "sentence_en": "Do you have some dollars?",
+   "accept_also": []
+  },
+  {
+   "id": "algumas__1",
+   "item_id": "algumas",
+   "sentence_pt": "Eu tenho ___ coisas na mala.",
+   "answer": "algumas",
+   "sentence_en": "I have some things in the suitcase.",
+   "accept_also": []
+  },
+  {
+   "id": "comer__1",
+   "item_id": "comer",
+   "sentence_pt": "Eu quero ___.",
+   "answer": "comer",
+   "sentence_en": "I want to eat.",
+   "accept_also": []
+  },
+  {
+   "id": "comer__2",
+   "item_id": "comer",
+   "sentence_pt": "Vamos ___?",
+   "answer": "comer",
+   "sentence_en": "Shall we eat? (Let’s eat?)",
+   "accept_also": []
+  },
+  {
+   "id": "eu_como__1",
+   "item_id": "eu_como",
+   "sentence_pt": "___ pão de queijo.",
+   "answer": "eu como",
+   "sentence_en": "I eat cheese bread.",
+   "accept_also": []
+  },
+  {
+   "id": "eu_como__2",
+   "item_id": "eu_como",
+   "sentence_pt": "— Você come muito? — Não, ___ pouco.",
+   "answer": "eu como",
+   "sentence_en": "Do you eat a lot? — No, I eat little.",
+   "accept_also": []
+  },
+  {
+   "id": "voce_come__1",
+   "item_id": "voce_come",
+   "sentence_pt": "___ pão de queijo?",
+   "answer": "você come",
+   "sentence_en": "Do you eat cheese bread?",
+   "accept_also": []
+  },
+  {
+   "id": "nos_comemos__1",
+   "item_id": "nos_comemos",
+   "sentence_pt": "___ no restaurante.",
+   "answer": "nós comemos",
+   "sentence_en": "We eat at the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "voces_comem__1",
+   "item_id": "voces_comem",
+   "sentence_pt": "___ no hotel?",
+   "answer": "vocês comem",
+   "sentence_en": "Do you all eat at the hotel?",
+   "accept_also": []
+  },
+  {
+   "id": "nos_queremos__1",
+   "item_id": "nos_queremos",
+   "sentence_pt": "___ um hotel aqui.",
+   "answer": "nós queremos",
+   "sentence_en": "We want a hotel here.",
+   "accept_also": []
+  },
+  {
+   "id": "voces_querem__1",
+   "item_id": "voces_querem",
+   "sentence_pt": "___ comer?",
+   "answer": "vocês querem",
+   "sentence_en": "Do you all want to eat?",
+   "accept_also": []
+  },
+  {
+   "id": "vou__1",
+   "item_id": "vou",
+   "sentence_pt": "Eu ___ lá.",
+   "answer": "vou",
+   "sentence_en": "I’m going there.",
+   "accept_also": []
+  },
+  {
+   "id": "vamos__1",
+   "item_id": "vamos",
+   "sentence_pt": "___ comer!",
+   "answer": "vamos",
+   "sentence_en": "Let’s eat!",
+   "accept_also": []
+  },
+  {
+   "id": "vamos__2",
+   "item_id": "vamos",
+   "sentence_pt": "Tudo bem? — ___!",
+   "answer": "Vamos",
+   "sentence_en": "Everything OK? — Let’s go!",
+   "accept_also": [
+    "vamos"
+   ]
+  },
+  {
+   "id": "vao__1",
+   "item_id": "vao",
+   "sentence_pt": "Eles ___ lá.",
+   "answer": "vão",
+   "sentence_en": "They go there.",
+   "accept_also": []
+  },
+  {
+   "id": "entendemos__1",
+   "item_id": "entendemos",
+   "sentence_pt": "Nós ___ inglês.",
+   "answer": "entendemos",
+   "sentence_en": "We understand English.",
+   "accept_also": []
+  },
+  {
+   "id": "entendem__1",
+   "item_id": "entendem",
+   "sentence_pt": "Eles ___ português.",
+   "answer": "entendem",
+   "sentence_en": "They understand Portuguese.",
+   "accept_also": []
+  },
+  {
+   "id": "somos__1",
+   "item_id": "somos",
+   "sentence_pt": "Nós ___ americanos.",
+   "answer": "somos",
+   "sentence_en": "We are American.",
+   "accept_also": []
+  },
+  {
+   "id": "sao__1",
+   "item_id": "sao",
+   "sentence_pt": "Eles ___ brasileiros.",
+   "answer": "são",
+   "sentence_en": "They are Brazilian.",
+   "accept_also": []
+  },
+  {
+   "id": "nos_temos__1",
+   "item_id": "nos_temos",
+   "sentence_pt": "___ uma mala.",
+   "answer": "nós temos",
+   "sentence_en": "We have a suitcase.",
+   "accept_also": []
+  },
+  {
+   "id": "voces_tem__1",
+   "item_id": "voces_tem",
+   "sentence_pt": "___ dólares?",
+   "answer": "vocês têm",
+   "sentence_en": "Do you all have dollars?",
+   "accept_also": []
+  },
+  {
+   "id": "nos_sabemos__1",
+   "item_id": "nos_sabemos",
+   "sentence_pt": "___ onde fica o hotel.",
+   "answer": "nós sabemos",
+   "sentence_en": "We know where the hotel is.",
+   "accept_also": []
+  },
+  {
+   "id": "voces_sabem__1",
+   "item_id": "voces_sabem",
+   "sentence_pt": "___ onde fica o restaurante?",
+   "answer": "vocês sabem",
+   "sentence_en": "Do you all know where the restaurant is?",
+   "accept_also": []
+  },
+  {
+   "id": "estou__1",
+   "item_id": "estou",
+   "sentence_pt": "Eu ___ bem.",
+   "answer": "estou",
+   "sentence_en": "I’m well.",
+   "accept_also": []
+  },
+  {
+   "id": "estamos__1",
+   "item_id": "estamos",
+   "sentence_pt": "Nós ___ no hotel.",
+   "answer": "estamos",
+   "sentence_en": "We are at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "estao__1",
+   "item_id": "estao",
+   "sentence_pt": "Eles ___ no restaurante.",
+   "answer": "estão",
+   "sentence_en": "They are at the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "fico__1",
+   "item_id": "fico",
+   "sentence_pt": "Eu ___ no hotel.",
+   "answer": "fico",
+   "sentence_en": "I’m staying at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "ficamos__1",
+   "item_id": "ficamos",
+   "sentence_pt": "Nós ___ no hotel.",
+   "answer": "ficamos",
+   "sentence_en": "We’re staying at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "ficam__1",
+   "item_id": "ficam",
+   "sentence_pt": "Eles ___ lá.",
+   "answer": "ficam",
+   "sentence_en": "They stay there.",
+   "accept_also": []
+  },
+  {
+   "id": "o_que_voce_quer__1",
+   "item_id": "o_que_voce_quer",
+   "sentence_pt": "___ — Eu quero um pão de queijo.",
+   "answer": "O que você quer?",
+   "sentence_en": "What do you want? — I want a cheese bread.",
+   "accept_also": [
+    "O que você quer",
+    "o que você quer",
+    "o que você quer?"
+   ]
+  },
+  {
+   "id": "o_que_voce_quer__2",
+   "item_id": "o_que_voce_quer",
+   "sentence_pt": "___ — Eu quero a minha mala.",
+   "answer": "O que você quer?",
+   "sentence_en": "What do you want? — I want my suitcase.",
+   "accept_also": [
+    "O que você quer",
+    "o que você quer",
+    "o que você quer?"
+   ]
+  },
+  {
+   "id": "pao_de_queijo__1",
+   "item_id": "pao_de_queijo",
+   "sentence_pt": "Eu quero um ___, por favor.",
+   "answer": "pão de queijo",
+   "sentence_en": "I want a cheese bread, please.",
+   "accept_also": []
+  },
+  {
+   "id": "pao_de_queijo__2",
+   "item_id": "pao_de_queijo",
+   "sentence_pt": "O ___ é muito bom.",
+   "answer": "pão de queijo",
+   "sentence_en": "The cheese bread is very good.",
+   "accept_also": []
+  },
+  {
+   "id": "eu_nao_quero_nada__1",
+   "item_id": "eu_nao_quero_nada",
+   "sentence_pt": "Você quer um hotel? — ___",
+   "answer": "Eu não quero nada.",
+   "sentence_en": "Do you want a hotel? — I don’t want anything.",
+   "accept_also": [
+    "Eu não quero nada",
+    "eu não quero nada",
+    "não quero nada"
+   ]
+  },
+  {
+   "id": "eu_nao_quero_nada__2",
+   "item_id": "eu_nao_quero_nada",
+   "sentence_pt": "O que você quer? — ___",
+   "answer": "Eu não quero nada.",
+   "sentence_en": "What do you want? — I don’t want anything.",
+   "accept_also": [
+    "Eu não quero nada",
+    "eu não quero nada",
+    "não quero nada"
+   ]
+  },
+  {
+   "id": "eu_quero_comer_alguma_coisa__1",
+   "item_id": "eu_quero_comer_alguma_coisa",
+   "sentence_pt": "Onde fica o restaurante? ___",
+   "answer": "Eu quero comer alguma coisa.",
+   "sentence_en": "Where is the restaurant? I want to eat something.",
+   "accept_also": [
+    "Eu quero comer alguma coisa",
+    "eu quero comer alguma coisa"
+   ]
   }
  ],
  "id_map": [
@@ -9930,6 +11833,54 @@
     "cx_quem"
    ],
    "tags": [
+    "nasal"
+   ]
+  },
+  {
+   "id": "ao_nasal",
+   "title": "ão in não, pão, vão (and pães)",
+   "explanation": "The tilde on ão is one sound: a nasal diphthong, roughly “own” said through the nose [ɐ̃w̃]. The same -ão ending appears in não, pão and vão, and none of them has a separate n. These all come from Latin -ānem / -unt endings (pānem → pão, vādunt → vão). The plural of pão is not *pãos but pães, where the vowel is again nasal but ends in a y-glide [ɐ̃j̃s].",
+   "item_ids": [
+    "ao_nao",
+    "ao_pao",
+    "ao_vao",
+    "ao_paes"
+   ],
+   "tags": [
+    "nasal",
+    "tilde",
+    "ão"
+   ]
+  },
+  {
+   "id": "queijo_quer_quero",
+   "title": "queijo, quer, quero (and que)",
+   "explanation": "Before e or i, qu is just [k]: the u is silent. So que is [ki], quer is [kɛɾ], quero is [ˈkɛɾu], and queijo is [ˈkejʒu]. Don’t sound out ‘kw’ as in English quest. queijo adds two more surprises: ei is the diphthong [ej] (“ay”), and j is [ʒ], like the s in measure.",
+   "item_ids": [
+    "cq_queijo",
+    "cq_quer",
+    "cq_quero",
+    "cq_que"
+   ],
+   "tags": [
+    "qu",
+    "silent-u",
+    "diphthong"
+   ]
+  },
+  {
+   "id": "vou_vai_vamos_vao",
+   "title": "vou, vai, vamos, vão",
+   "explanation": "Four present-tense forms of ir, each with a different vowel ending: vou ends in a rounded ou [ow~o], vai in the diphthong ai [aj], vamos has a nasal a before m [ˈvɐ̃mus], and vão is the nasal diphthong [ˈvɐ̃w̃]. Say them in a row, since all four start with v.",
+   "item_ids": [
+    "vv_vou",
+    "vv_vai",
+    "vv_vamos",
+    "vv_vao"
+   ],
+   "tags": [
+    "verb",
+    "diphthong",
     "nasal"
    ]
   }
@@ -10448,6 +12399,232 @@
    "note": "‘Who.’ Quem é? is the usual ‘Who is it?’",
    "audio": "quem.mp3",
    "sort": 2
+  },
+  {
+   "id": "ao_nao",
+   "contrast_id": "ao_nasal",
+   "item_id": "nao",
+   "form": "não",
+   "syllables": "não",
+   "respelling": "nown",
+   "ipa": "[ˈnɐ̃w̃]",
+   "spelling_highlight": [
+    "ão"
+   ],
+   "sound_highlight": [
+    "[ɐ̃w̃]  nasal “own”; the tilde marks it"
+   ],
+   "note": "“No / not.”",
+   "audio": "nao.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ao_pao",
+   "contrast_id": "ao_nasal",
+   "item_id": "pao",
+   "form": "pão",
+   "syllables": "pão",
+   "respelling": "pown",
+   "ipa": "[ˈpɐ̃w̃]",
+   "spelling_highlight": [
+    "ão"
+   ],
+   "sound_highlight": [
+    "[ɐ̃w̃]  same nasal “own” as não"
+   ],
+   "note": "“Bread.” Same ending as não, with p.",
+   "audio": "pao.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ao_vao",
+   "contrast_id": "ao_nasal",
+   "item_id": "vao",
+   "form": "vão",
+   "syllables": "vão",
+   "respelling": "vown",
+   "ipa": "[ˈvɐ̃w̃]",
+   "spelling_highlight": [
+    "ão"
+   ],
+   "sound_highlight": [
+    "[ɐ̃w̃]  same nasal “own” again"
+   ],
+   "note": "“They go.” 3rd person plural of ir.",
+   "audio": "vao.mp3",
+   "sort": 3
+  },
+  {
+   "id": "ao_paes",
+   "contrast_id": "ao_nasal",
+   "item_id": "paes",
+   "form": "pães",
+   "syllables": "pães",
+   "respelling": "pines (nasal)",
+   "ipa": "[ˈpɐ̃j̃s]",
+   "spelling_highlight": [
+    "ães"
+   ],
+   "sound_highlight": [
+    "[ɐ̃j̃]  nasal “eye” glide, with a final s"
+   ],
+   "note": "“Breads.” The plural of pão: -ão → -ães.",
+   "audio": "paes.mp3",
+   "sort": 4
+  },
+  {
+   "id": "cq_queijo",
+   "contrast_id": "queijo_quer_quero",
+   "item_id": "queijo",
+   "form": "queijo",
+   "syllables": "quei-jo",
+   "respelling": "KAY-zhoo",
+   "ipa": "[ˈkejʒu]",
+   "spelling_highlight": [
+    "qu",
+    "ei",
+    "j"
+   ],
+   "sound_highlight": [
+    "[k]  hard k, silent u",
+    "[ej]  “ay”",
+    "[ʒ]  like the s in measure"
+   ],
+   "note": "“Cheese.” Four sounds, no ‘kw’.",
+   "audio": "queijo.mp3",
+   "sort": 1
+  },
+  {
+   "id": "cq_quer",
+   "contrast_id": "queijo_quer_quero",
+   "item_id": "voce_quer",
+   "form": "quer",
+   "syllables": "quer",
+   "respelling": "KEHR",
+   "ipa": "[ˈkɛɾ]",
+   "spelling_highlight": [
+    "qu",
+    "e"
+   ],
+   "sound_highlight": [
+    "[k]  silent u",
+    "[ɛ]  open “eh”"
+   ],
+   "note": "3rd person of querer (você quer).",
+   "audio": "quer.mp3",
+   "sort": 2
+  },
+  {
+   "id": "cq_quero",
+   "contrast_id": "queijo_quer_quero",
+   "item_id": "eu_quero",
+   "form": "quero",
+   "syllables": "que-ro",
+   "respelling": "KEH-roo",
+   "ipa": "[ˈkɛɾu]",
+   "spelling_highlight": [
+    "qu",
+    "e"
+   ],
+   "sound_highlight": [
+    "[k]  silent u",
+    "[ɛ]  open “eh”"
+   ],
+   "note": "1st person of querer (eu quero). Final -o is [u].",
+   "audio": "quero.mp3",
+   "sort": 3
+  },
+  {
+   "id": "cq_que",
+   "contrast_id": "queijo_quer_quero",
+   "item_id": "que",
+   "form": "que",
+   "syllables": "que",
+   "respelling": "kee",
+   "ipa": "[ki]",
+   "spelling_highlight": [
+    "qu",
+    "e"
+   ],
+   "sound_highlight": [
+    "[k]  silent u",
+    "[i]  unstressed final e sounds like “ee”"
+   ],
+   "note": "“What.” In o que: [u ˈki].",
+   "audio": "que.mp3",
+   "sort": 4
+  },
+  {
+   "id": "vv_vou",
+   "contrast_id": "vou_vai_vamos_vao",
+   "item_id": "vou",
+   "form": "vou",
+   "syllables": "vou",
+   "respelling": "voh",
+   "ipa": "[ˈvow]",
+   "spelling_highlight": [
+    "ou"
+   ],
+   "sound_highlight": [
+    "[ow]  rounded “oh” (often just [o])"
+   ],
+   "note": "1st person: eu vou.",
+   "audio": "vou.mp3",
+   "sort": 1
+  },
+  {
+   "id": "vv_vai",
+   "contrast_id": "vou_vai_vamos_vao",
+   "item_id": "vai",
+   "form": "vai",
+   "syllables": "vai",
+   "respelling": "vye",
+   "ipa": "[ˈvaj]",
+   "spelling_highlight": [
+    "ai"
+   ],
+   "sound_highlight": [
+    "[aj]  like English “eye”"
+   ],
+   "note": "3rd person: você vai.",
+   "audio": "vai.mp3",
+   "sort": 2
+  },
+  {
+   "id": "vv_vamos",
+   "contrast_id": "vou_vai_vamos_vao",
+   "item_id": "vamos",
+   "form": "vamos",
+   "syllables": "va-mos",
+   "respelling": "VAH-moos",
+   "ipa": "[ˈvɐ̃mus]",
+   "spelling_highlight": [
+    "a"
+   ],
+   "sound_highlight": [
+    "[ɐ̃]  nasal a: the m nasalizes it"
+   ],
+   "note": "1st person plural: nós vamos, or ‘Let’s go!’",
+   "audio": "vamos.mp3",
+   "sort": 3
+  },
+  {
+   "id": "vv_vao",
+   "contrast_id": "vou_vai_vamos_vao",
+   "item_id": "vao",
+   "form": "vão",
+   "syllables": "vão",
+   "respelling": "vown",
+   "ipa": "[ˈvɐ̃w̃]",
+   "spelling_highlight": [
+    "ão"
+   ],
+   "sound_highlight": [
+    "[ɐ̃w̃]  nasal “own”"
+   ],
+   "note": "3rd person plural: eles vão.",
+   "audio": "vao.mp3",
+   "sort": 4
   }
  ],
  "comparisons": [
@@ -10548,6 +12725,34 @@
    "tags": [
     "formality",
     "pronoun"
+   ]
+  },
+  {
+   "id": "como_comer",
+   "title": "como (how) and como (I eat)",
+   "explanation": "Same spelling, same sound, two different words. como at the start of a question is ‘how’ (Como vai? How are you?). como after eu is the verb ‘I eat’ (Eu como pão). Position tells you which: if there is a subject before it (eu como), it is the verb; if it opens the question, it is ‘how’. Both come from different Latin words: como (how) from Latin quōmodo, como (I eat) from comedere.",
+   "lemma_ids": [
+    "como",
+    "comer"
+   ],
+   "tags": [
+    "homograph",
+    "question"
+   ]
+  },
+  {
+   "id": "nada_alguma_coisa",
+   "title": "tudo, nada, and alguma coisa",
+   "explanation": "Three ways to say how much of ‘things’: tudo is everything, alguma coisa is something (or anything, in a question), and nada is nothing. Portuguese stacks negatives, so a sentence with nada needs não before the verb: Eu não quero nada. Don’t translate nada as ‘anything’. alguma coisa is not the same as uma coisa: uma coisa is one particular thing, alguma coisa is ‘some thing, I don’t say which’.",
+   "lemma_ids": [
+    "tudo",
+    "nada",
+    "algum",
+    "coisa"
+   ],
+   "tags": [
+    "quantity",
+    "negation"
    ]
   }
  ],
@@ -10740,6 +12945,69 @@
    "example_pt": "O senhor é americano?",
    "example_en": "Are you American? (formal, respectful “you”)",
    "sort": 2
+  },
+  {
+   "id": "cc_como_how",
+   "comparison_id": "como_comer",
+   "lemma_id": "como",
+   "form_id": "como",
+   "example_pt": "Como vai? Como é o hotel?",
+   "example_en": "How are you? What is the hotel like? (como = how, at the start)",
+   "sort": 1
+  },
+  {
+   "id": "cc_comer_eu",
+   "comparison_id": "como_comer",
+   "lemma_id": "comer",
+   "form_id": "eu_como",
+   "example_pt": "Eu como pão de queijo.",
+   "example_en": "I eat cheese bread. (eu como = the verb)",
+   "sort": 2
+  },
+  {
+   "id": "cc_comer_vamos",
+   "comparison_id": "como_comer",
+   "lemma_id": "comer",
+   "form_id": "comer",
+   "example_pt": "Vamos comer!",
+   "example_en": "Let’s eat! (the infinitive is comer, not como)",
+   "sort": 3
+  },
+  {
+   "id": "na_tudo",
+   "comparison_id": "nada_alguma_coisa",
+   "lemma_id": "tudo",
+   "form_id": "tudo",
+   "example_pt": "Eu quero tudo.",
+   "example_en": "I want everything.",
+   "sort": 1
+  },
+  {
+   "id": "na_algum",
+   "comparison_id": "nada_alguma_coisa",
+   "lemma_id": "algum",
+   "form_id": "alguma",
+   "example_pt": "Eu quero alguma coisa.",
+   "example_en": "I want something. (also ‘anything’ in a question: Você quer alguma coisa?)",
+   "sort": 2
+  },
+  {
+   "id": "na_coisa",
+   "comparison_id": "nada_alguma_coisa",
+   "lemma_id": "coisa",
+   "form_id": "coisa",
+   "example_pt": "Eu quero uma coisa.",
+   "example_en": "I want one (particular) thing.",
+   "sort": 3
+  },
+  {
+   "id": "na_nada",
+   "comparison_id": "nada_alguma_coisa",
+   "lemma_id": "nada",
+   "form_id": "nada",
+   "example_pt": "Eu não quero nada.",
+   "example_en": "I don’t want anything. (não + nada: the double negative is correct)",
+   "sort": 4
   }
  ]
 }

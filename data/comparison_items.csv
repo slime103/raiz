@@ -20,3 +20,10 @@ tn_tarde,tarde_noite,tarde,tarde,Boa tarde! É tarde.,"Good afternoon! It’s la
 tn_noite,tarde_noite,noite,noite,Boa noite!,"Good evening / good night. (once it’s dark, or as a goodbye at night)",2
 sv_voce,senhor_voce,voce,voce,Você é americano?,Are you American? (everyday “you”),1
 sv_senhor,senhor_voce,senhor,o_senhor,O senhor é americano?,"Are you American? (formal, respectful “you”)",2
+cc_como_how,como_comer,como,como,Como vai? Como é o hotel?,"How are you? What is the hotel like? (como = how, at the start)",1
+cc_comer_eu,como_comer,comer,eu_como,Eu como pão de queijo.,I eat cheese bread. (eu como = the verb),2
+cc_comer_vamos,como_comer,comer,comer,Vamos comer!,"Let’s eat! (the infinitive is comer, not como)",3
+na_tudo,nada_alguma_coisa,tudo,tudo,Eu quero tudo.,I want everything.,1
+na_algum,nada_alguma_coisa,algum,alguma,Eu quero alguma coisa.,I want something. (also ‘anything’ in a question: Você quer alguma coisa?),2
+na_coisa,nada_alguma_coisa,coisa,coisa,Eu quero uma coisa.,I want one (particular) thing.,3
+na_nada,nada_alguma_coisa,nada,nada,Eu não quero nada.,I don’t want anything. (não + nada: the double negative is correct),4
