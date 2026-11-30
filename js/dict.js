@@ -24,20 +24,21 @@ export function hrefFor(idx, id, kind) {
  * Short grammatical clue for a form of a multi-form lemma, shown on every practice prompt.
  * Verbs: "querer, eu form (I)", "ter, você / ele / ela form".
  * Gender/number: "feminine", "masculine singular", "masculine plural".
- * Contractions: "em + a", "de + os". Bare de/em: "de (not contracted)".
+ * Contractions: "em + a", "de + os". Bare de/em/a: "de (not contracted)".
  * Empty when the lemma has only one form (the caller skips this).
  */
 const CONTRACTION = { no: "em + o", na: "em + a", nos: "em + os", nas: "em + as",
-  do: "de + o", da: "de + a", dos: "de + os", das: "de + as" };
+  do: "de + o", da: "de + a", dos: "de + os", das: "de + as",
+  ao: "a + o", a_crase: "a + a", aos: "a + os", as_crase: "a + as" };
 export function formClue(f, lemma = {}, siblings = []) {
   if (f.id === "cem") return "100, standing alone";
   if (f.id === "cento") return "in 101+, e.g. cento e um";
   if (CONTRACTION[f.id]) return CONTRACTION[f.id];
   if ((f.part_of_speech || "").startsWith("contraction")) {
-    const m = (f.part_of_speech + " " + (f.label || "")).match(/\b(de|em)\s*\+\s*(os|as|o|a)\b/i);
+    const m = (f.part_of_speech + " " + (f.label || "")).match(/\b(de|em|a)\s*\+\s*(os|as|o|a)\b/i);
     if (m) return `${m[1].toLowerCase()} + ${m[2].toLowerCase()}`;
   }
-  if (["de", "em"].includes(f.lemma_id) && !CONTRACTION[f.id]) return `${f.form} (not contracted)`;
+  if (["de", "em", "a_prep"].includes(f.lemma_id) && !CONTRACTION[f.id]) return `${f.form} (not contracted)`;
   if (f.person) {
     let who = "";
     if (/1st/.test(f.person) && /\beu\b/.test(f.person)) who = "eu form (I)";

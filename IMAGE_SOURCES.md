@@ -21,6 +21,11 @@ Crops are 800×600 (4:3), JPEG, for consistent prompts and word-page heroes.
 | pão | `pao.jpg` | Stacy Spensley | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [artisan bread loaf](https://www.flickr.com/photos/21001756@N06/3219575510) (Flickr) |
 | queijo | `queijo.jpg` | Vanabond Tales | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Parmigiano Reggiano Wheel of Parmesan Cheese Italy](https://www.flickr.com/photos/200740808@N03/53755475773) (Flickr) |
 | pão de queijo (phrase) | `pao_de_queijo.jpg` | joyosity | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Pão de Queijo (Brazilian Cheese Bread)](https://www.flickr.com/photos/33993074@N00/10146180196) (Flickr) |
+| água | `agua.jpg` | gromgull | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [A glass of water](https://www.flickr.com/photos/82775126@N00/4258976764) (Flickr) |
+| uma água mineral (phrase) | `agua_mineral.jpg` | Augapfel | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Bottle of Water](https://www.flickr.com/photos/47038415@N00/2943928855) (Flickr) |
+| Eu quero uma água mineral com gelo. (phrase) | `agua_com_gelo.jpg` | StockPhotosforFree.com | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Water Pouring Over Glass of Ice](https://www.flickr.com/photos/79249118@N05/7190209429) (Flickr) |
+| gelo | `gelo.jpg` | nattu | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [What you try, everyday.](https://www.flickr.com/photos/33345813@N00/3165716469) (Flickr) |
+| banheiro | `banheiro.jpg` | Travel Adventures | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Modern Bathroom](https://stocksnap.io/photo/modern-bathroom-F4CZ0LN5OO) (StockSnap) |
 | Brasil | `brasil.jpg` | Witneyx | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Cristo Redentor ao entardecer visto do Corcovado](https://commons.wikimedia.org/wiki/File:Cristo_Redentor_ao_entardecer_visto_do_Corcovado_-_Rio_de_Janeiro.png) (Wikimedia Commons) |
 | Nova York | `nova_york.jpg` | dolbinator1000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Metropolis](https://www.flickr.com/photos/126654539@N08/17154092340) (Flickr) |
 

@@ -27,3 +27,9 @@ na_tudo,nada_alguma_coisa,tudo,tudo,Eu quero tudo.,I want everything.,1
 na_algum,nada_alguma_coisa,algum,alguma,Eu quero alguma coisa.,I want something. (also ‘anything’ in a question: Você quer alguma coisa?),2
 na_coisa,nada_alguma_coisa,coisa,coisa,Eu quero uma coisa.,I want one (particular) thing.,3
 na_nada,nada_alguma_coisa,nada,nada,Eu não quero nada.,I don’t want anything. (não + nada: the double negative is correct),4
+cs_com,com_sem,com,com,Eu quero uma água com gelo.,I want a water with ice.,1
+cs_sem,com_sem,sem,sem,Eu quero uma água sem gelo.,I want a water without ice.,2
+an_ao,ao_no,a_prep,ao,Vamos ao hotel. Vamos ao restaurante.,Let’s go to the hotel / the restaurant. (destination),1
+an_no,ao_no,em,no,Eu fico no hotel. Estou no restaurante.,I’m staying at the hotel. I’m at the restaurant. (location),2
+eo_e,e_ou,e_and,e_and,Quatro e cinco são nove.,Four and five are nine. (together),1
+eo_ou,e_ou,ou,ou,Quatro ou cinco?,Four or five? (one of them),2
