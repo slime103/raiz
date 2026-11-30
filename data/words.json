@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "402ea27622",
+ "data_hash": "fab450fd2c",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -18,6 +18,112 @@
   "question_word": "Question word"
  },
  "words": [
+  {
+   "id": "a_prep",
+   "headword": "a",
+   "word_type": "preposition",
+   "english": "to, at (direction, a time)",
+   "part_of_speech": "preposition",
+   "lesson": 9,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "An arrow leaves a hand and lands on a target: movement toward it.",
+   "root": "Latin ad ‘to, toward’",
+   "source_language": "Latin",
+   "root_image": "Latin ad = to, toward: an arrow flying to its target.",
+   "definition_pt": "Mostra o lugar para onde vamos: “Vamos a Nova York.”",
+   "literal": "“to”",
+   "parts": "single preposition; with the article: a + o = ao, a + a = à, a + os = aos, a + as = às",
+   "parts_meaning": "ad = to, toward",
+   "origin": "Latin ad → Portuguese a (the final -d was lost). Before the articles o, a, os, as it fuses: a + o = ao, a + a = à, a + os = aos, a + as = às. The written accent on à (the crase) marks the two a’s that merged.",
+   "history": [
+    "English link: English at is the Germanic cousin of Latin ad. The Latin prefix survives as ad- in advance, adjacent, advent, admit."
+   ],
+   "cognates": [
+    "English at (Germanic cousin), ad- (advance, adjacent, admit)",
+    "Spanish a",
+    "French à",
+    "Italian a"
+   ],
+   "pt_family": [
+    "ao (a + o)",
+    "à (a + a)",
+    "aos (a + os)",
+    "às (a + as)",
+    "até (until, up to)",
+    "aonde (to where)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "de (from)"
+   ],
+   "culture": [
+    "Às with a number is the clock: às seis = at six o’clock; ao meio-dia = at noon."
+   ],
+   "notes": [
+    "a also means ‘the’ (a mala) and ‘her/it’ in other grammar. This a is the preposition ‘to’.",
+    "Use a / ao for where you are going: Vamos ao hotel. Use em / no for where you are: Estou no hotel.",
+    "In casual speech many Brazilians say Vou no hotel (em + o) instead of Vou ao hotel; the written, standard form is ao."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "agua",
+   "headword": "água",
+   "word_type": "inanimate_noun",
+   "english": "water",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 9,
+   "is_object": true,
+   "photo": "agua.jpg",
+   "photo_credit": "gromgull / CC BY 2.0 / Flickr: https://www.flickr.com/photos/82775126@N00/4258976764",
+   "scene": "A tall glass on a dark table; cold water, clear enough to see the light bend through it.",
+   "root": "Latin aqua ‘water’",
+   "source_language": "Latin",
+   "root_image": "Latin aqua = water: the clear liquid you drink, wash with, and cross by river.",
+   "definition_pt": "O líquido transparente que bebemos.",
+   "literal": "“water”",
+   "parts": "single root",
+   "parts_meaning": "“water”",
+   "origin": "Latin aqua → Portuguese água. The qu between vowels softened to g, so aqua → agua, and the accent á marks the stress: Á-gua. The u stays pronounced in this word, as [gw].",
+   "history": [
+    "Why English split: English water is Germanic. Latin aqua survives in English through learned and French words: aquarium, aquatic, aqueduct (‘water-leading’), aquamarine (‘sea water’), aquifer."
+   ],
+   "cognates": [
+    "English aquarium, aquatic, aqueduct, aquamarine",
+    "Spanish agua",
+    "French eau (from aqua)",
+    "Italian acqua"
+   ],
+   "pt_family": [
+    "águas (waters)",
+    "aquário (aquarium)",
+    "aquático (aquatic)",
+    "água-viva (jellyfish)",
+    "água de coco (coconut water)",
+    "água com gás (sparkling water)",
+    "água sem gás (still water)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "In a restaurant, água mineral comes com gás (fizzy) or sem gás (still). If you just say água, you will often be asked which.",
+    "Tap water is água da torneira, and most Brazilians drink filtered or bottled water."
+   ],
+   "notes": [
+    "Feminine: a água, uma água.",
+    "Stressed á: Á-gua, two syllables.",
+    "Looks like it should be ‘o água’ because it starts with a, but it is feminine: a água, uma água, duas águas."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
   {
    "id": "algum",
    "headword": "algum",
@@ -201,6 +307,57 @@
    "tags": [
     "pimsleur",
     "lesson02"
+   ]
+  },
+  {
+   "id": "banheiro",
+   "headword": "banheiro",
+   "word_type": "inanimate_noun",
+   "english": "bathroom; restroom",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 9,
+   "is_object": true,
+   "photo": "banheiro.jpg",
+   "photo_credit": "Travel Adventures / CC0 1.0 / StockSnap: https://stocksnap.io/photo/modern-bathroom-F4CZ0LN5OO",
+   "scene": "A tiled room with a mirror and a sink; the sound of a tap running.",
+   "root": "Latin balneum ‘bath’ + Portuguese -eiro",
+   "source_language": "Latin",
+   "root_image": "Latin balneum = bath, a room for washing. The suffix -eiro makes the place or person tied to it.",
+   "definition_pt": "O quarto da casa onde tomamos banho e usamos a privada.",
+   "literal": "“bath-place”",
+   "parts": "banh- (bath) + -eiro (place / person associated with)",
+   "parts_meaning": "banho < Latin balneum; -eiro < Latin -ārius",
+   "origin": "Latin balneum → banho: the Latin ln became the sound nh [ɲ], which is why banho and banheiro are spelled with nh. Add -eiro for the room: banheiro.",
+   "history": [
+    "English link: English bath is Germanic. Latin balneum survives in balneology (the study of baths) and, through French, bain-marie. Spanish baño, French bain and Italian bagno are the same word."
+   ],
+   "cognates": [
+    "English balneology, bain-marie",
+    "Spanish baño, cuarto de baño",
+    "French bain",
+    "Italian bagno"
+   ],
+   "pt_family": [
+    "banho (bath)",
+    "banhar (to bathe)",
+    "banheira (bathtub)",
+    "banhista (bather)",
+    "lavabo (small guest toilet)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "banheiro is the everyday word in Brazil for both a bathroom at home and a public restroom. In Portugal it is casa de banho.",
+    "A very small half-bath for guests is a lavabo."
+   ],
+   "notes": [
+    "Masculine: o banheiro.",
+    "The nh is the same sound as in tenho.",
+    "Not to be confused with a banheira (bathtub)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
    ]
   },
   {
@@ -743,6 +900,56 @@
    "tags": [
     "pimsleur",
     "lesson02"
+   ]
+  },
+  {
+   "id": "custar",
+   "headword": "custar",
+   "word_type": "verb",
+   "english": "to cost",
+   "part_of_speech": "verb (regular -ar)",
+   "lesson": 9,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A price tag swings from a suitcase handle while notes are counted out one by one.",
+   "root": "Latin cōnstāre ‘to stand together; to stand at (a price)’",
+   "source_language": "Latin",
+   "root_image": "Latin cōnstāre = to stand firm; of a price, to stand at a certain figure. The tag says where the price stands.",
+   "definition_pt": "Ter um preço: “A mala custa cem reais.”",
+   "literal": "“to stand at (a price)”",
+   "parts": "cust- (cost) + -ar (infinitive)",
+   "parts_meaning": "cōnstāre = com- (together) + stāre (to stand)",
+   "origin": "Latin cōnstāre → Old Portuguese custar. It is the same Latin verb that gave Spanish costar and French coûter. Regular -ar verb: custo, custa, custamos, custam.",
+   "history": [
+    "English link: cost is the same word, borrowed through Old French couster. Its Latin siblings in English are constant (‘standing firm’), constitute and consist."
+   ],
+   "cognates": [
+    "English cost, constant, consist",
+    "Spanish costar",
+    "French coûter",
+    "Italian costare"
+   ],
+   "pt_family": [
+    "custo (cost)",
+    "custoso (costly)",
+    "custar caro (to cost a lot)",
+    "custo de vida (cost of living)",
+    "a custo (barely, with effort)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Quanto custa? is the standard shopping question. A shop assistant answers Custa + the amount: Custa seis reais."
+   ],
+   "notes": [
+    "Used almost entirely in the 3rd person: custa (one thing) and custam (several things): Quanto custa a água? Quanto custam as malas?",
+    "eu custo is grammatical but unusual: ‘I cost’.",
+    "custar a + infinitive also means ‘to be hard to’: Custa acreditar."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
    ]
   },
   {
@@ -1611,6 +1818,56 @@
    ]
   },
   {
+   "id": "gelo",
+   "headword": "gelo",
+   "word_type": "inanimate_noun",
+   "english": "ice",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 9,
+   "is_object": true,
+   "photo": "gelo.jpg",
+   "photo_credit": "nattu / CC BY 2.0 / Flickr: https://www.flickr.com/photos/33345813@N00/3165716469",
+   "scene": "Cubes clink against the sides of a glass as the water goes in; the glass fogs.",
+   "root": "Latin gelū ‘frost, ice’",
+   "source_language": "Latin",
+   "root_image": "Latin gelū = frost, ice; its verb gelāre = to freeze. The cold that fogs the glass.",
+   "definition_pt": "Água congelada, muito fria.",
+   "literal": "“ice, frost”",
+   "parts": "single root",
+   "parts_meaning": "“frost, ice”",
+   "origin": "Latin gelū → Portuguese gelo. Spanish hielo and Italian gelo come from the same word.",
+   "history": [
+    "English link: gelū gives English gelid, gelatin (‘frozen, set’), congeal, jelly and gel. Italian gelato means ‘frozen’."
+   ],
+   "cognates": [
+    "English gelid, gelatin, congeal, jelly, gel",
+    "Spanish hielo",
+    "Italian gelo, gelato",
+    "French gel"
+   ],
+   "pt_family": [
+    "gelar (to freeze)",
+    "gelado (frozen, ice-cold)",
+    "geladeira (refrigerator; the ‘ice-box’)",
+    "geleia (jam)",
+    "gelatina (gelatin)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "geladeira is the everyday word for fridge in Brazil.",
+    "Drinks come with gelo by default in many places; if you don’t want it, say sem gelo."
+   ],
+   "notes": [
+    "Masculine: o gelo.",
+    "The plural gelos is rare; you usually say pedras de gelo (ice cubes) or cubos de gelo."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
    "id": "gentil",
    "headword": "gentil",
    "word_type": "adjective",
@@ -2152,6 +2409,53 @@
    ]
   },
   {
+   "id": "mineral",
+   "headword": "mineral",
+   "word_type": "adjective",
+   "english": "mineral (as in mineral water)",
+   "part_of_speech": "adjective (same for masc. and fem.)",
+   "lesson": 9,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Water rising from a spring out of rock, carrying a faint taste of stone.",
+   "root": "Medieval Latin minerāle ‘of a mine’, from minera ‘mine, ore’",
+   "source_language": "Latin (Medieval)",
+   "root_image": "Medieval Latin minera = a mine, a place where ore is dug out. Mineral water is water that comes up through the rock and carries its salts.",
+   "definition_pt": "Que vem da terra, das pedras. “Água mineral” é água de fonte natural.",
+   "literal": "“of the mine”",
+   "parts": "miner- (mine, ore) + -al (adjective suffix ‘of, relating to’)",
+   "parts_meaning": "-al < Latin -ālis ‘of, relating to’",
+   "origin": "Medieval Latin minerālis → Portuguese mineral. Same form for masculine and feminine: um sal mineral, uma água mineral. The plural drops the l and adds -is: minerais.",
+   "history": [
+    "English link: mineral, mine and miner are the same word family: a mineral is ‘a thing from a mine’."
+   ],
+   "cognates": [
+    "English mineral, mine, miner",
+    "Spanish mineral",
+    "French minéral",
+    "Italian minerale"
+   ],
+   "pt_family": [
+    "mina (mine)",
+    "minério (ore)",
+    "minerar (to mine)",
+    "minerais (minerals; plural)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Same word for masculine and feminine: água mineral, sal mineral.",
+    "Plural: minerais (-al → -ais), like real → reais and animal → animais.",
+    "As a noun, um mineral = a mineral (the stuff in the ground)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
    "id": "muito",
    "headword": "muito",
    "word_type": "adverb",
@@ -2652,6 +2956,49 @@
    "tags": [
     "number",
     "lesson08"
+   ]
+  },
+  {
+   "id": "ou",
+   "headword": "ou",
+   "word_type": "conjunction",
+   "english": "or",
+   "part_of_speech": "conjunction",
+   "lesson": 9,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A fork in the road: one hand points left, the other right.",
+   "root": "Latin aut ‘or’",
+   "source_language": "Latin",
+   "root_image": "Latin aut = or: two paths, take one.",
+   "definition_pt": "Mostra duas escolhas: “café ou água”.",
+   "literal": "“or”",
+   "parts": "single word",
+   "parts_meaning": "“or”",
+   "origin": "Latin aut → Portuguese ou (the au sound became ou). Spanish and Italian shortened it to o.",
+   "history": [
+    "English link: English or is Germanic. Latin aut is visible in the motto Aut Caesar aut nihil (‘either Caesar or nothing’)."
+   ],
+   "cognates": [
+    "Spanish o",
+    "French ou",
+    "Italian o",
+    "Latin aut"
+   ],
+   "pt_family": [],
+   "synonyms": [],
+   "antonyms": [
+    "e (and)"
+   ],
+   "culture": [],
+   "notes": [
+    "Sounds like the letter o in ‘go’ [o]: not a long ‘ow’.",
+    "Don’t confuse with e (and): quatro e cinco = 9 together, quatro ou cinco = one or the other."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
    ]
   },
   {
@@ -3394,6 +3741,54 @@
    ]
   },
   {
+   "id": "sem",
+   "headword": "sem",
+   "word_type": "preposition",
+   "english": "without",
+   "part_of_speech": "preposition",
+   "lesson": 9,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand lifts a glass and shows the empty place where something was.",
+   "root": "Latin sine ‘without’",
+   "source_language": "Latin",
+   "root_image": "Latin sine = without: the same hand-over-the-glass, nothing in it.",
+   "definition_pt": "O contrário de com: sem uma coisa.",
+   "literal": "“without”",
+   "parts": "single preposition",
+   "parts_meaning": "sine = without",
+   "origin": "Latin sine → Portuguese sem (final -e lost, the n nasalized the vowel). Spanish sin comes from the same word without the nasal vowel.",
+   "history": [
+    "English link: sine survives in sine qua non (‘without which nothing’) and sinecure (sine + cura = ‘without care’, a job with no duties)."
+   ],
+   "cognates": [
+    "English sine qua non, sinecure",
+    "Spanish sin",
+    "Catalan sense",
+    "Italian senza (a different Latin word)"
+   ],
+   "pt_family": [
+    "sem gelo (without ice)",
+    "sem gás (still, of water)",
+    "sem querer (by accident)",
+    "sem-vergonha (shameless)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "com (with)"
+   ],
+   "culture": [],
+   "notes": [
+    "Sounds like tem and quem: a nasal diphthong [sẽj̃], not a consonant m.",
+    "sem gelo, sem gás, sem açúcar: the thing after sem needs no article."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
    "id": "senhor",
    "headword": "senhor",
    "word_type": "animate_noun",
@@ -3968,6 +4363,208 @@
  ],
  "forms": [
   {
+   "id": "a_prep",
+   "lemma_id": "a_prep",
+   "form": "a",
+   "label": "a · on its own",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "to, at (direction, a time)",
+   "part_of_speech": "preposition",
+   "audio": "a_prep.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "ao",
+   "lemma_id": "a_prep",
+   "form": "ao",
+   "label": "a + o · masculine",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "to the, at the (masc.)",
+   "part_of_speech": "contraction (a + o)",
+   "audio": "ao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "An arrow landing on one specific target: to that place.",
+   "definition_pt": "A + o: “Vamos ao hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "a (to) + o (the, masc. sing.)",
+   "parts_meaning": "a < Latin ad ‘to’; o < Latin illum ‘that’",
+   "origin": "a + o fused into one word, pronounced like ‘ow’ [aw].",
+   "notes": [
+    "Pimsleur: Vamos ao restaurante, Vamos ao hotel.",
+    "For being in a place, use no: Estou no hotel."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "a_crase",
+   "lemma_id": "a_prep",
+   "form": "à",
+   "label": "a + a · feminine",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "to the, at the (fem.)",
+   "part_of_speech": "contraction (a + a)",
+   "audio": "a_crase.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "A + a: “Vamos à praia.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "a (to) + a (the, fem. sing.)",
+   "parts_meaning": "",
+   "origin": "a + a merged into one long a. The grave accent (crase) shows the merger. It sounds exactly like a.",
+   "notes": [
+    "The accent is only on the page: à and a sound the same.",
+    "Accepts plain a as a close answer."
+   ],
+   "accept_also": [
+    "a"
+   ]
+  },
+  {
+   "id": "aos",
+   "lemma_id": "a_prep",
+   "form": "aos",
+   "label": "a + os · masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "to the, at the (masc. plural)",
+   "part_of_speech": "contraction (a + os)",
+   "audio": "aos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "A + os: “Vamos aos Estados Unidos.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "a (to) + os (the, masc. plural)",
+   "parts_meaning": "",
+   "origin": "a + os fused: ao + -s.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "as_crase",
+   "lemma_id": "a_prep",
+   "form": "às",
+   "label": "a + as · feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "to the, at the (fem. plural); at (a time)",
+   "part_of_speech": "contraction (a + as)",
+   "audio": "as_crase.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "A + as: “às seis horas” = at six o’clock.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "a (to) + as (the, fem. plural)",
+   "parts_meaning": "",
+   "origin": "a + as merged; the accent (crase) marks it.",
+   "notes": [
+    "Used for clock times: às seis, às dez.",
+    "Accepts plain as as a close answer."
+   ],
+   "accept_also": [
+    "as"
+   ]
+  },
+  {
+   "id": "agua",
+   "lemma_id": "agua",
+   "form": "água",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "water",
+   "part_of_speech": "noun (fem.)",
+   "audio": "agua.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "aguas",
+   "lemma_id": "agua",
+   "form": "águas",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "waters; bottles of water",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "aguas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several glasses and bottles of water in a row.",
+   "definition_pt": "Mais de uma água: “duas águas”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "água + -s (plural)",
+   "parts_meaning": "more than one água",
+   "origin": "Regular plural: água + -s. The accent stays on the first a: ÁGUAS.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "algum",
    "lemma_id": "algum",
    "form": "algum",
@@ -4081,9 +4678,9 @@
    "id": "americano",
    "lemma_id": "americano",
    "form": "americano",
-   "label": "",
-   "gender": "",
-   "number": "",
+   "label": "masculine",
+   "gender": "masc",
+   "number": "sing",
    "person": "",
    "tense": "",
    "taught": true,
@@ -4099,6 +4696,87 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "americana",
+   "lemma_id": "americano",
+   "form": "americana",
+   "label": "feminine",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "American (fem.)",
+   "part_of_speech": "adjective / noun",
+   "audio": "americana.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Uma pessoa ou coisa dos Estados Unidos (forma feminina).",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "americ- + -ana (feminine)",
+   "parts_meaning": "",
+   "origin": "Latin -āna (feminine of -ānus).",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "americanos",
+   "lemma_id": "americano",
+   "form": "americanos",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "Americans (masc. or mixed)",
+   "part_of_speech": "adjective / noun (plural)",
+   "audio": "americanos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "americano + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "americanas",
+   "lemma_id": "americano",
+   "form": "americanas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "Americans (fem.)",
+   "part_of_speech": "adjective / noun (plural)",
+   "audio": "americanas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "americana + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -4148,6 +4826,60 @@
    "photo": "",
    "photo_credit": "",
    "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "banheiro",
+   "lemma_id": "banheiro",
+   "form": "banheiro",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "bathroom; restroom",
+   "part_of_speech": "noun (masc.)",
+   "audio": "banheiro.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "banheiros",
+   "lemma_id": "banheiro",
+   "form": "banheiros",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "bathrooms; restrooms",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "banheiros.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A row of bathroom doors, one after another.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -4240,6 +4972,60 @@
    "accept_also": []
   },
   {
+   "id": "bons",
+   "lemma_id": "bom",
+   "form": "bons",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 2,
+   "english": "good (masc. plural)",
+   "part_of_speech": "adjective (masc. plural)",
+   "audio": "bons.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Mais de um, de boa qualidade: “bons dias”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "bom → bon- + -s (m → n before -s)",
+   "parts_meaning": "",
+   "origin": "Words ending in -m change it to -ns in the plural: bom → bons, um → uns, homem → homens.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "boas",
+   "lemma_id": "bom",
+   "form": "boas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 3,
+   "english": "good (fem. plural)",
+   "part_of_speech": "adjective (fem. plural)",
+   "audio": "boas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Mais de uma, de boa qualidade: “boas noites”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "boa + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "brasil",
    "lemma_id": "brasil",
    "form": "Brasil",
@@ -4321,12 +5107,66 @@
    "accept_also": []
   },
   {
+   "id": "brasileiros",
+   "lemma_id": "brasileiro",
+   "form": "brasileiros",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 3,
+   "english": "Brazilians (masc. or mixed)",
+   "part_of_speech": "adjective / noun (plural)",
+   "audio": "brasileiros.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "brasileiro + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "brasileiras",
+   "lemma_id": "brasileiro",
+   "form": "brasileiras",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 3,
+   "english": "Brazilians (fem.)",
+   "part_of_speech": "adjective / noun (plural)",
+   "audio": "brasileiras.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "brasileira + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "carteira",
    "lemma_id": "carteira",
    "form": "carteira",
-   "label": "",
-   "gender": "",
-   "number": "",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
    "person": "",
    "tense": "",
    "taught": true,
@@ -4342,6 +5182,33 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "carteiras",
+   "lemma_id": "carteira",
+   "form": "carteiras",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "wallets",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "carteiras.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several wallets laid side by side.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "carteira + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -4708,6 +5575,116 @@
    "accept_also": []
   },
   {
+   "id": "custo",
+   "lemma_id": "custar",
+   "form": "custo",
+   "label": "eu · I cost",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 9,
+   "english": "I cost",
+   "part_of_speech": "verb (custar), 1st person",
+   "audio": "custo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu tenho um preço.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "cust- (cost) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Rarely used: you normally ask about things, not people."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "custa",
+   "lemma_id": "custar",
+   "form": "custa",
+   "label": "você / ele / ela · costs",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 9,
+   "english": "(it) costs",
+   "part_of_speech": "verb (custar), 3rd person",
+   "audio": "custa.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Tem o preço de: “Quanto custa?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "cust- (cost) + -a (3rd-person present, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "custamos",
+   "lemma_id": "custar",
+   "form": "custamos",
+   "label": "nós · we cost",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 9,
+   "english": "we cost",
+   "part_of_speech": "verb (custar), 1st person plural",
+   "audio": "custamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "cust- (cost) + -amos (we, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "custam",
+   "lemma_id": "custar",
+   "form": "custam",
+   "label": "vocês / eles / elas · cost",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 9,
+   "english": "(they) cost",
+   "part_of_speech": "verb (custar), 3rd person plural",
+   "audio": "custam.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Várias coisas têm o preço de: “Quanto custam as malas?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "cust- (cost) + -am (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "de",
    "lemma_id": "de",
    "form": "de",
@@ -4984,7 +5961,7 @@
    "id": "dia",
    "lemma_id": "dia",
    "form": "dia",
-   "label": "",
+   "label": "singular",
    "gender": "masc",
    "number": "sing",
    "person": "",
@@ -5002,6 +5979,33 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "dias",
+   "lemma_id": "dia",
+   "form": "dias",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 2,
+   "english": "days",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "dias.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "dia + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -5694,7 +6698,7 @@
    "id": "favor",
    "lemma_id": "favor",
    "form": "favor",
-   "label": "",
+   "label": "singular",
    "gender": "masc",
    "number": "sing",
    "person": "",
@@ -5714,6 +6718,33 @@
    "parts": "",
    "parts_meaning": "",
    "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "favores",
+   "lemma_id": "favor",
+   "form": "favores",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "favors",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "favores.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "favor → favor + -es (plural after r)",
+   "parts_meaning": "",
+   "origin": "Words ending in -r add -es: favor → favores, senhor → senhores, prazer → prazeres.",
    "notes": [],
    "accept_also": []
   },
@@ -5826,12 +6857,66 @@
    "accept_also": []
   },
   {
+   "id": "gelo",
+   "lemma_id": "gelo",
+   "form": "gelo",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "ice",
+   "part_of_speech": "noun (masc.)",
+   "audio": "gelo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "gelos",
+   "lemma_id": "gelo",
+   "form": "gelos",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "ice cubes; ices",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "gelos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A handful of ice cubes, more than one, sliding into the glass.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "gentil",
    "lemma_id": "gentil",
    "form": "gentil",
-   "label": "",
+   "label": "singular",
    "gender": "",
-   "number": "",
+   "number": "sing",
    "person": "",
    "tense": "",
    "taught": true,
@@ -5849,6 +6934,33 @@
    "parts": "",
    "parts_meaning": "",
    "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "gentis",
+   "lemma_id": "gentil",
+   "form": "gentis",
+   "label": "plural",
+   "gender": "",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "kind (plural)",
+   "part_of_speech": "adjective (plural)",
+   "audio": "gentis.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gentil → gent- + -is (-il → -is)",
+   "parts_meaning": "",
+   "origin": "Words ending in -il lose the l and add -is: gentil → gentis (stressed -il becomes -is, unstressed -il becomes -eis).",
    "notes": [],
    "accept_also": []
   },
@@ -5878,6 +6990,35 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "os_hoteis",
+   "lemma_id": "hotel",
+   "form": "os hotéis",
+   "label": "os hotéis · plural with the article",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "the hotels",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "os_hoteis.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A row of hotels along one street.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "hotel → hot- + -éis (-el → -éis)",
+   "parts_meaning": "",
+   "origin": "Words ending in -el lose the l and add -éis: hotel → hotéis, papel → papéis.",
+   "notes": [],
+   "accept_also": [
+    "hoteis"
+   ]
   },
   {
    "id": "ingles",
@@ -6131,7 +7272,7 @@
    "id": "licenca",
    "lemma_id": "licenca",
    "form": "licença",
-   "label": "",
+   "label": "singular",
    "gender": "fem",
    "number": "sing",
    "person": "",
@@ -6149,6 +7290,33 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "licencas",
+   "lemma_id": "licenca",
+   "form": "licenças",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "permissions; licenses",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "licencas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "licença + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -6185,9 +7353,9 @@
    "id": "mala",
    "lemma_id": "mala",
    "form": "mala",
-   "label": "",
-   "gender": "",
-   "number": "",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
    "person": "",
    "tense": "",
    "taught": true,
@@ -6203,6 +7371,33 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "malas",
+   "lemma_id": "mala",
+   "form": "malas",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "suitcases",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "malas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several suitcases stacked by the door.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "mala + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -6292,6 +7487,60 @@
    "accept_also": []
   },
   {
+   "id": "meus",
+   "lemma_id": "meu",
+   "form": "meus",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "my (masc. plural)",
+   "part_of_speech": "possessive (masc. plural)",
+   "audio": "meus.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "meu + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "minhas",
+   "lemma_id": "meu",
+   "form": "minhas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "my (fem. plural)",
+   "part_of_speech": "possessive (fem. plural)",
+   "audio": "minhas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "minha + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "mil",
    "lemma_id": "mil",
    "form": "mil",
@@ -6315,6 +7564,60 @@
    "parts": "",
    "parts_meaning": "",
    "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "mineral",
+   "lemma_id": "mineral",
+   "form": "mineral",
+   "label": "singular (masc. and fem.)",
+   "gender": "",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "mineral",
+   "part_of_speech": "adjective",
+   "audio": "mineral.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "minerais",
+   "lemma_id": "mineral",
+   "form": "minerais",
+   "label": "plural (masc. and fem.)",
+   "gender": "",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "mineral (plural)",
+   "part_of_speech": "adjective (plural)",
+   "audio": "minerais.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Mais de um: “duas águas minerais”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "mineral → miner- + -ais (plural of -al)",
+   "parts_meaning": "-al → -ais: the l drops and -is is added",
+   "origin": "Words ending in -al lose the l and add -ais: mineral → minerais, real → reais, animal → animais.",
    "notes": [],
    "accept_also": []
   },
@@ -6404,6 +7707,33 @@
    "accept_also": []
   },
   {
+   "id": "muitas",
+   "lemma_id": "muito",
+   "form": "muitas",
+   "label": "feminine plural · many",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "many (fem.)",
+   "part_of_speech": "adjective (fem. plural)",
+   "audio": "muitas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "muita + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "nada",
    "lemma_id": "nada",
    "form": "nada",
@@ -6463,7 +7793,7 @@
    "id": "noite",
    "lemma_id": "noite",
    "form": "noite",
-   "label": "",
+   "label": "singular",
    "gender": "fem",
    "number": "sing",
    "person": "",
@@ -6481,6 +7811,33 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "noites",
+   "lemma_id": "noite",
+   "form": "noites",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 3,
+   "english": "nights; evenings",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "noites.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "noite + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -6709,6 +8066,60 @@
    "accept_also": []
   },
   {
+   "id": "obrigados",
+   "lemma_id": "obrigado",
+   "form": "obrigados",
+   "label": "masculine plural · said by several men",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 2,
+   "english": "thank you (said by several men or a mixed group)",
+   "part_of_speech": "interjection",
+   "audio": "obrigados.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "obrigadas",
+   "lemma_id": "obrigado",
+   "form": "obrigadas",
+   "label": "feminine plural · said by several women",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 2,
+   "english": "thank you (said by several women)",
+   "part_of_speech": "interjection",
+   "audio": "obrigadas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "oito",
    "lemma_id": "oito",
    "form": "oito",
@@ -6776,6 +8187,33 @@
    "english": "eleven",
    "part_of_speech": "number",
    "audio": "onze.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "ou",
+   "lemma_id": "ou",
+   "form": "ou",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "or",
+   "part_of_speech": "conjunction",
+   "audio": "ou.mp3",
    "photo": "",
    "photo_credit": "",
    "scene": "",
@@ -6901,7 +8339,7 @@
    "id": "pouco",
    "lemma_id": "pouco",
    "form": "pouco",
-   "label": "",
+   "label": "masculine",
    "gender": "masc",
    "number": "sing",
    "person": "",
@@ -6925,10 +8363,91 @@
    "accept_also": []
   },
   {
+   "id": "pouca",
+   "lemma_id": "pouco",
+   "form": "pouca",
+   "label": "feminine",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "little; not much (fem.)",
+   "part_of_speech": "adjective (fem.)",
+   "audio": "pouca.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pouco → pouc- + -a (feminine)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "poucos",
+   "lemma_id": "pouco",
+   "form": "poucos",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "few (masc.)",
+   "part_of_speech": "adjective (masc. plural)",
+   "audio": "poucos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pouco + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "poucas",
+   "lemma_id": "pouco",
+   "form": "poucas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "few (fem.)",
+   "part_of_speech": "adjective (fem. plural)",
+   "audio": "poucas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pouca + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "prazer",
    "lemma_id": "prazer",
    "form": "prazer",
-   "label": "",
+   "label": "singular",
    "gender": "masc",
    "number": "sing",
    "person": "",
@@ -6938,6 +8457,87 @@
    "english": "pleasure",
    "part_of_speech": "noun (masc.)",
    "audio": "prazer.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "prazeres",
+   "lemma_id": "prazer",
+   "form": "prazeres",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "pleasures",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "prazeres.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "prazer + -es (plural after r)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "quanto",
+   "lemma_id": "quanto",
+   "form": "quanto",
+   "label": "masculine singular · how much",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "how much",
+   "part_of_speech": "interrogative adjective / pronoun (masc. sing.)",
+   "audio": "quanto.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "quanta",
+   "lemma_id": "quanto",
+   "form": "quanta",
+   "label": "feminine singular · how much",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "how much (fem.)",
+   "part_of_speech": "interrogative adjective / pronoun (fem. sing.)",
+   "audio": "quanta.mp3",
    "photo": "",
    "photo_credit": "",
    "scene": "",
@@ -6965,6 +8565,33 @@
    "english": "how many",
    "part_of_speech": "interrogative adjective / pronoun (masc. pl.)",
    "audio": "quantos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "quantas",
+   "lemma_id": "quanto",
+   "form": "quantas",
+   "label": "feminine plural · how many",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "how many (fem.)",
+   "part_of_speech": "interrogative adjective / pronoun (fem. pl.)",
+   "audio": "quantas.mp3",
    "photo": "",
    "photo_credit": "",
    "scene": "",
@@ -7340,6 +8967,33 @@
    "accept_also": []
   },
   {
+   "id": "os_restaurantes",
+   "lemma_id": "restaurante",
+   "form": "os restaurantes",
+   "label": "os restaurantes · plural with the article",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 4,
+   "english": "the restaurants",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "os_restaurantes.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several restaurants, awnings and tables in a row.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "restaurante + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "eu_sei",
    "lemma_id": "saber",
    "form": "eu sei",
@@ -7480,6 +9134,33 @@
    "accept_also": []
   },
   {
+   "id": "sem",
+   "lemma_id": "sem",
+   "form": "sem",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 9,
+   "english": "without",
+   "part_of_speech": "preposition",
+   "audio": "sem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "o_senhor",
    "lemma_id": "senhor",
    "form": "o senhor",
@@ -7530,6 +9211,60 @@
    "parts": "a (the, fem.) + senhor + -a (feminine)",
    "parts_meaning": "a < Latin illam (\"that one,\" fem.); -a marks feminine",
    "origin": "a feminine form of senhor. Latin had no special feminine of senior; Romance built one: Spanish señora, Italian signora, French madame uses a different root (ma dame < mea domina).",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "os_senhores",
+   "lemma_id": "senhor",
+   "form": "os senhores",
+   "label": "masculine plural · to several men",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "you all (formal, men); gentlemen",
+   "part_of_speech": "pronoun (formal, plural)",
+   "audio": "os_senhores.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "o senhor → os senhores (-or → -ores)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "as_senhoras",
+   "lemma_id": "senhor",
+   "form": "as senhoras",
+   "label": "feminine plural · to several women",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 1,
+   "english": "you all (formal, women); ladies",
+   "part_of_speech": "pronoun (formal, plural)",
+   "audio": "as_senhoras.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "a senhora → as senhoras",
+   "parts_meaning": "",
+   "origin": "",
    "notes": [],
    "accept_also": []
   },
@@ -7757,10 +9492,64 @@
    "accept_also": []
   },
   {
+   "id": "seus",
+   "lemma_id": "seu",
+   "form": "seus",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "your (masc. plural)",
+   "part_of_speech": "possessive (masc. plural)",
+   "audio": "seus.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "seu + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "suas",
+   "lemma_id": "seu",
+   "form": "suas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 6,
+   "english": "your (fem. plural)",
+   "part_of_speech": "possessive adjective (fem. plural)",
+   "audio": "suas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "sua + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "tarde",
    "lemma_id": "tarde",
    "form": "tarde",
-   "label": "",
+   "label": "singular",
    "gender": "fem",
    "number": "sing",
    "person": "",
@@ -7778,6 +9567,33 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "tardes",
+   "lemma_id": "tarde",
+   "form": "tardes",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 3,
+   "english": "afternoons",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "tardes.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "tarde + -s (plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -8029,6 +9845,60 @@
    "parts": "single numeral / indefinite article (feminine)",
    "parts_meaning": "\"one\" and also \"a / an,\" agreeing with a feminine noun (uma mala, uma senhora)",
    "origin": "Latin ūnam, the feminine of ūnus, became uma. Masculine um < ūnum.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "uns",
+   "lemma_id": "um",
+   "form": "uns",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 5,
+   "english": "some; a few (masc.)",
+   "part_of_speech": "article (masc. plural)",
+   "audio": "uns.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Alguns: “uns dólares”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "um → un- + -s (m → n before -s)",
+   "parts_meaning": "",
+   "origin": "Plural of um: um → uns (like bom → bons).",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "umas",
+   "lemma_id": "um",
+   "form": "umas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 5,
+   "english": "some; a few (fem.)",
+   "part_of_speech": "article (fem. plural)",
+   "audio": "umas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Algumas: “umas malas”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "uma + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
    "notes": [],
    "accept_also": []
   },
@@ -9726,6 +11596,535 @@
     "pimsleur",
     "lesson08"
    ]
+  },
+  {
+   "id": "uma_agua_mineral",
+   "phrase": "uma água mineral",
+   "english": "a mineral water",
+   "part_of_speech": "phrase (noun)",
+   "lesson": 9,
+   "components": [
+    "uma=um#uma",
+    "água=agua#agua",
+    "mineral=mineral#mineral"
+   ],
+   "audio": "uma_agua_mineral.mp3",
+   "photo": "agua_mineral.jpg",
+   "photo_credit": "Augapfel / CC BY 2.0 / Flickr: https://www.flickr.com/photos/47038415@N00/2943928855",
+   "scene": "A bottle of clear water on a stone ledge, beaded with cold.",
+   "root": "uma ‘a’ + água ‘water’ + mineral ‘mineral’",
+   "source_language": "Portuguese",
+   "root_image": "uma água mineral = “a water mineral”. The describing word comes after the noun.",
+   "definition_pt": "Uma garrafa de água de fonte natural.",
+   "literal": "“a water mineral”",
+   "parts": "uma + água + mineral",
+   "parts_meaning": "uma = a (fem.); água = water; mineral = mineral",
+   "origin": "Portuguese puts the describing word after the noun: água mineral, not ‘mineral água’. água is feminine, so the article is uma.",
+   "history": [],
+   "cognates": [
+    "Spanish un agua mineral (agua takes a masculine article here)",
+    "French une eau minérale",
+    "Italian un’acqua minerale"
+   ],
+   "pt_family": [
+    "duas águas minerais",
+    "água com gás",
+    "água sem gás"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Waiters will ask: com gás ou sem gás? (fizzy or still?)."
+   ],
+   "notes": [
+    "mineral is the same for masculine and feminine.",
+    "Plural: duas águas minerais."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "vamos_ao_restaurante",
+   "phrase": "Vamos ao restaurante.",
+   "english": "Let’s go to the restaurant.",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "Vamos=ir#vamos",
+    "ao=a_prep#ao",
+    "restaurante=restaurante#o_restaurante"
+   ],
+   "audio": "vamos_ao_restaurante.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A group stepping through a door toward a table set with glasses and a menu.",
+   "root": "vamos ‘we go / let’s go’ + ao ‘to the’ + restaurante",
+   "source_language": "Portuguese",
+   "root_image": "Vamos ao restaurante = “Go-we to-the restaurant.” An invitation with a destination.",
+   "definition_pt": "Convida alguém para ir ao restaurante com você.",
+   "literal": "“We go to the restaurant”",
+   "parts": "vamos + ao + restaurante",
+   "parts_meaning": "vamos = let’s go; ao = a + o (to the); restaurante = restaurant",
+   "origin": "Vamos (a form of ir) plus a place with a: movement toward it uses a, not em. a + o fuses to ao.",
+   "history": [],
+   "cognates": [
+    "Spanish Vamos al restaurante",
+    "Italian Andiamo al ristorante",
+    "French Allons au restaurant"
+   ],
+   "pt_family": [
+    "Vamos ao hotel",
+    "Vamos comer",
+    "Vou ao restaurante"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Going to a place = a / ao. Being at a place = em / no (Estou no restaurante).",
+    "Casual speech often uses no: Vamos no restaurante. The standard form is ao."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "vamos_ao_hotel",
+   "phrase": "Vamos ao hotel.",
+   "english": "Let’s go to the hotel.",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "Vamos=ir#vamos",
+    "ao=a_prep#ao",
+    "hotel=hotel#o_hotel"
+   ],
+   "audio": "vamos_ao_hotel.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Rolling a suitcase toward a lit entrance and a revolving door.",
+   "root": "vamos ‘let’s go’ + ao ‘to the’ + hotel",
+   "source_language": "Portuguese",
+   "root_image": "Vamos ao hotel = “Go-we to-the hotel.”",
+   "definition_pt": "Convida alguém para ir ao hotel com você.",
+   "literal": "“We go to the hotel”",
+   "parts": "vamos + ao + hotel",
+   "parts_meaning": "vamos = let’s go; ao = to the; hotel = hotel",
+   "origin": "Same pattern as Vamos ao restaurante: a form of ir + a + o + place.",
+   "history": [],
+   "cognates": [
+    "Spanish Vamos al hotel",
+    "Italian Andiamo all’albergo",
+    "French Allons à l’hôtel"
+   ],
+   "pt_family": [
+    "Vamos ao restaurante",
+    "Eu fico no hotel",
+    "Onde fica o hotel?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare Eu fico no hotel (I’m staying at the hotel). Going: ao. Staying: no."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "quanto_custa",
+   "phrase": "Quanto custa?",
+   "english": "How much does it cost?",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "Quanto=quanto#quanto",
+    "custa=custar#custa"
+   ],
+   "audio": "quanto_custa.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A finger on a price tag, eyebrows raised, hand ready on the wallet.",
+   "root": "quanto ‘how much’ + custa ‘costs’",
+   "source_language": "Portuguese",
+   "root_image": "Quanto custa? = “How-much costs?” The thing being asked about is understood.",
+   "definition_pt": "Pergunta o preço de uma coisa.",
+   "literal": "“How much costs?”",
+   "parts": "quanto + custa",
+   "parts_meaning": "quanto = how much; custa = it costs",
+   "origin": "Portuguese needs no ‘it’ or ‘does’: just quanto + the verb. Name the thing after it if you like: Quanto custa a água?",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Cuánto cuesta?",
+    "Italian Quanto costa?",
+    "French Combien ça coûte ?"
+   ],
+   "pt_family": [
+    "Custa seis reais.",
+    "Quanto custa a água?",
+    "Quanto custam as malas?",
+    "Quantos reais?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "The one question every traveler needs. Add isso for a thing you point at: Quanto custa isso?"
+   ],
+   "notes": [
+    "For several things use custam: Quanto custam?",
+    "Answer with Custa + amount: Custa seis reais."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "duas_aguas_minerais",
+   "phrase": "duas águas minerais",
+   "english": "two mineral waters",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "duas=dois#duas",
+    "águas=agua#aguas",
+    "minerais=mineral#minerais"
+   ],
+   "audio": "duas_aguas_minerais.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Two bottles of mineral water set side by side on a table.",
+   "root": "duas ‘two (fem.)’ + águas ‘waters’ + minerais ‘mineral (plural)’",
+   "source_language": "Portuguese",
+   "root_image": "duas águas minerais = “two waters mineral”, with everything plural except the number.",
+   "definition_pt": "Dois copos ou garrafas de água mineral.",
+   "literal": "“two waters mineral”",
+   "parts": "duas + águas + minerais",
+   "parts_meaning": "duas = two (fem.); águas = waters; minerais = mineral (plural)",
+   "origin": "Number, noun and describing word all agree: duas (fem. two), águas (fem. plural), minerais (plural of mineral: -al → -ais).",
+   "history": [],
+   "cognates": [
+    "Spanish dos aguas minerales",
+    "Italian due acque minerali",
+    "French deux eaux minérales"
+   ],
+   "pt_family": [
+    "uma água mineral",
+    "quatro águas",
+    "Quanto custam as águas?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "água is feminine: duas, not dois.",
+    "minerais is the plural of mineral (like real → reais)."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "quatro_ou_cinco",
+   "phrase": "quatro ou cinco",
+   "english": "four or five",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "quatro=quatro#quatro",
+    "ou=ou#ou",
+    "cinco=cinco#cinco"
+   ],
+   "audio": "quatro_ou_cinco.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand holding up four fingers, then five: not sure which.",
+   "root": "quatro ‘four’ + ou ‘or’ + cinco ‘five’",
+   "source_language": "Portuguese",
+   "root_image": "quatro ou cinco = “four or five”: two fingers up, one choice.",
+   "definition_pt": "Um número entre quatro e cinco: não sei qual.",
+   "literal": "“four or five”",
+   "parts": "quatro + ou + cinco",
+   "parts_meaning": "quatro = four; ou = or; cinco = five",
+   "origin": "Two numbers joined by ou. The same pattern works with any list of choices.",
+   "history": [],
+   "cognates": [
+    "Spanish cuatro o cinco",
+    "Italian quattro o cinque",
+    "French quatre ou cinq"
+   ],
+   "pt_family": [
+    "com gelo ou sem gelo",
+    "quatro e cinco (four and five)",
+    "quatro, cinco, seis"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "ou = or; e = and. quatro e cinco is both together (9); quatro ou cinco is one of them."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "com_gelo",
+   "phrase": "com gelo",
+   "english": "with ice",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "com=com#com",
+    "gelo=gelo#gelo"
+   ],
+   "audio": "com_gelo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Ice cubes dropping into a tall glass of water.",
+   "root": "com ‘with’ + gelo ‘ice’",
+   "source_language": "Portuguese",
+   "root_image": "com gelo = “with ice”.",
+   "definition_pt": "Com cubos de gelo na bebida.",
+   "literal": "“with ice”",
+   "parts": "com + gelo",
+   "parts_meaning": "com = with; gelo = ice",
+   "origin": "com + a noun without an article, as with com licença.",
+   "history": [],
+   "cognates": [
+    "Spanish con hielo",
+    "Italian con ghiaccio (gelo)",
+    "French avec des glaçons"
+   ],
+   "pt_family": [
+    "sem gelo",
+    "com gás",
+    "sem gás"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "The opposite is sem gelo (without ice).",
+    "No article needed after com in this fixed pattern."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "eu_quero_uma_agua_mineral_com_gelo",
+   "phrase": "Eu quero uma água mineral com gelo.",
+   "english": "I want a mineral water with ice.",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "Eu=eu#eu",
+    "quero=querer#eu_quero",
+    "uma=um#uma",
+    "água=agua#agua",
+    "mineral=mineral#mineral",
+    "com=com#com",
+    "gelo=gelo#gelo"
+   ],
+   "audio": "eu_quero_uma_agua_mineral_com_gelo.mp3",
+   "photo": "agua_com_gelo.jpg",
+   "photo_credit": "StockPhotosforFree.com / CC BY 2.0 / Flickr: https://www.flickr.com/photos/79249118@N05/7190209429",
+   "scene": "Water pouring over ice in a glass, held out toward the person who ordered it.",
+   "root": "eu ‘I’ + quero ‘want’ + uma água mineral ‘a mineral water’ + com gelo ‘with ice’",
+   "source_language": "Portuguese",
+   "root_image": "Eu quero uma água mineral com gelo = “I want a water mineral with ice.”",
+   "definition_pt": "Peço uma bebida: água de fonte natural com cubos de gelo.",
+   "literal": "“I want a water mineral with ice”",
+   "parts": "eu + quero + uma água mineral + com gelo",
+   "parts_meaning": "eu = I; quero = I want; uma água mineral = a mineral water; com gelo = with ice",
+   "origin": "The order sentence: Eu quero + thing + com + extra. Each piece is already a phrase you know: uma água mineral, com gelo.",
+   "history": [],
+   "cognates": [
+    "Spanish Quiero un agua mineral con hielo",
+    "Italian Voglio un’acqua minerale con ghiaccio",
+    "French Je veux une eau minérale avec des glaçons"
+   ],
+   "pt_family": [
+    "Eu quero uma água mineral",
+    "com gelo ou sem gelo",
+    "Eu não quero nada"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "At a restaurant the polite form is Eu queria… (I would like…) or Quero… with por favor. Eu quero is direct but normal."
+   ],
+   "notes": [
+    "Add por favor to be polite: Eu quero uma água mineral com gelo, por favor."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "custa_seis_reais",
+   "phrase": "Custa seis reais.",
+   "english": "It costs six reais.",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "Custa=custar#custa",
+    "seis=seis#seis",
+    "reais=real#reais"
+   ],
+   "audio": "custa_seis_reais.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand counts six notes onto the counter.",
+   "root": "custa ‘costs’ + seis ‘six’ + reais ‘reais’",
+   "source_language": "Portuguese",
+   "root_image": "Custa seis reais = “Costs six reais.” No ‘it’ in front.",
+   "definition_pt": "Diz o preço: seis reais.",
+   "literal": "“Costs six reais”",
+   "parts": "custa + seis + reais",
+   "parts_meaning": "custa = it costs; seis = six; reais = reais (Brazilian currency)",
+   "origin": "Portuguese drops the subject ‘it’: Custa seis reais. After a number above one, real becomes reais.",
+   "history": [],
+   "cognates": [
+    "Spanish Cuesta seis reales",
+    "Italian Costa sei reais",
+    "French Ça coûte six reais"
+   ],
+   "pt_family": [
+    "Quanto custa?",
+    "Custam vinte reais.",
+    "Custa um real."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Answer to Quanto custa?",
+    "One real is um real; two or more are reais."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "com_gelo_ou_sem_gelo",
+   "phrase": "com gelo ou sem gelo",
+   "english": "with ice or without ice",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "com=com#com",
+    "gelo=gelo#gelo",
+    "ou=ou#ou",
+    "sem=sem#sem",
+    "gelo=gelo#gelo"
+   ],
+   "audio": "com_gelo_ou_sem_gelo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A server holds an empty glass up with one hand and a full ice bucket in the other.",
+   "root": "com gelo ‘with ice’ + ou ‘or’ + sem gelo ‘without ice’",
+   "source_language": "Portuguese",
+   "root_image": "com gelo ou sem gelo = “with ice or without ice”: the server’s question.",
+   "definition_pt": "Pergunta se você quer gelo na bebida ou não.",
+   "literal": "“with ice or without ice”",
+   "parts": "com gelo + ou + sem gelo",
+   "parts_meaning": "com = with; sem = without; ou = or",
+   "origin": "Two opposite choices joined by ou.",
+   "history": [],
+   "cognates": [
+    "Spanish con hielo o sin hielo",
+    "Italian con o senza ghiaccio",
+    "French avec ou sans glaçons"
+   ],
+   "pt_family": [
+    "com gelo",
+    "sem gelo",
+    "com gás ou sem gás"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A waiter will often ask exactly this, or Com gás ou sem gás? for the water itself."
+   ],
+   "notes": [
+    "com and sem are opposites. Repeat gelo after each one, or just answer Com gelo, por favor."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
+  },
+  {
+   "id": "onde_fica_o_banheiro",
+   "phrase": "Onde fica o banheiro?",
+   "english": "Where is the bathroom?",
+   "part_of_speech": "phrase",
+   "lesson": 9,
+   "components": [
+    "Onde=onde#onde",
+    "fica=ficar#fica",
+    "o=o#o",
+    "banheiro=banheiro#banheiro"
+   ],
+   "audio": "onde_fica_o_banheiro.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A traveler glances around a restaurant, then asks a waiter, one hand pointing at a hallway.",
+   "root": "onde ‘where’ + fica ‘is (located)’ + o ‘the’ + banheiro ‘bathroom’",
+   "source_language": "Portuguese",
+   "root_image": "Onde fica o banheiro? = “Where stays the bathroom?” fica is the verb for where a fixed place is.",
+   "definition_pt": "Pergunta o lugar do banheiro.",
+   "literal": "“Where is-located the bathroom?”",
+   "parts": "onde + fica + o + banheiro",
+   "parts_meaning": "onde = where; fica = is located; o = the; banheiro = bathroom",
+   "origin": "Same frame as Onde fica o hotel?: onde + fica + the place.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Dónde está el baño?",
+    "Italian Dov’è il bagno?",
+    "French Où sont les toilettes ?"
+   ],
+   "pt_family": [
+    "Onde fica o hotel?",
+    "Onde fica o restaurante?",
+    "Onde fica?",
+    "Onde está?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A traveler’s essential. In restaurants, also try Onde é o banheiro? or Tem banheiro aqui?"
+   ],
+   "notes": [
+    "Fixed places (hotel, restaurant, bathroom) use fica; people and moving things use está. See ficar and estar."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson09"
+   ]
   }
  ],
  "sentences": [
@@ -11333,6 +13732,629 @@
     "Eu quero comer alguma coisa",
     "eu quero comer alguma coisa"
    ]
+  },
+  {
+   "id": "agua__1",
+   "item_id": "agua",
+   "sentence_pt": "Eu quero uma ___ mineral.",
+   "answer": "água",
+   "sentence_en": "I want a mineral water.",
+   "accept_also": []
+  },
+  {
+   "id": "agua__2",
+   "item_id": "agua",
+   "sentence_pt": "Uma ___, por favor.",
+   "answer": "água",
+   "sentence_en": "A water, please.",
+   "accept_also": []
+  },
+  {
+   "id": "aguas__1",
+   "item_id": "aguas",
+   "sentence_pt": "Duas ___ minerais, por favor.",
+   "answer": "águas",
+   "sentence_en": "Two mineral waters, please.",
+   "accept_also": []
+  },
+  {
+   "id": "aguas__2",
+   "item_id": "aguas",
+   "sentence_pt": "Quanto custam as ___?",
+   "answer": "águas",
+   "sentence_en": "How much do the waters cost?",
+   "accept_also": []
+  },
+  {
+   "id": "mineral__1",
+   "item_id": "mineral",
+   "sentence_pt": "Eu quero uma água ___.",
+   "answer": "mineral",
+   "sentence_en": "I want a mineral water.",
+   "accept_also": []
+  },
+  {
+   "id": "minerais__1",
+   "item_id": "minerais",
+   "sentence_pt": "Duas águas ___.",
+   "answer": "minerais",
+   "sentence_en": "Two mineral waters.",
+   "accept_also": []
+  },
+  {
+   "id": "a_prep__1",
+   "item_id": "a_prep",
+   "sentence_pt": "Vamos ___ Nova York.",
+   "answer": "a",
+   "sentence_en": "Let’s go to New York.",
+   "accept_also": []
+  },
+  {
+   "id": "ao__1",
+   "item_id": "ao",
+   "sentence_pt": "Vamos ___ hotel.",
+   "answer": "ao",
+   "sentence_en": "Let’s go to the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "ao__2",
+   "item_id": "ao",
+   "sentence_pt": "Vamos ___ restaurante.",
+   "answer": "ao",
+   "sentence_en": "Let’s go to the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "a_crase__1",
+   "item_id": "a_crase",
+   "sentence_pt": "Vamos ___ praia.",
+   "answer": "à",
+   "sentence_en": "Let’s go to the beach.",
+   "accept_also": [
+    "a"
+   ]
+  },
+  {
+   "id": "aos__1",
+   "item_id": "aos",
+   "sentence_pt": "Vamos ___ Estados Unidos.",
+   "answer": "aos",
+   "sentence_en": "Let’s go to the United States.",
+   "accept_also": []
+  },
+  {
+   "id": "as_crase__1",
+   "item_id": "as_crase",
+   "sentence_pt": "Vamos ao restaurante ___ seis.",
+   "answer": "às",
+   "sentence_en": "Let’s go to the restaurant at six.",
+   "accept_also": [
+    "as"
+   ]
+  },
+  {
+   "id": "quanto__1",
+   "item_id": "quanto",
+   "sentence_pt": "___ custa?",
+   "answer": "Quanto",
+   "sentence_en": "How much does it cost?",
+   "accept_also": [
+    "quanto"
+   ]
+  },
+  {
+   "id": "quanta__1",
+   "item_id": "quanta",
+   "sentence_pt": "___ água você quer?",
+   "answer": "Quanta",
+   "sentence_en": "How much water do you want?",
+   "accept_also": [
+    "quanta"
+   ]
+  },
+  {
+   "id": "quantas__1",
+   "item_id": "quantas",
+   "sentence_pt": "___ malas você tem?",
+   "answer": "Quantas",
+   "sentence_en": "How many suitcases do you have?",
+   "accept_also": [
+    "quantas"
+   ]
+  },
+  {
+   "id": "custo__1",
+   "item_id": "custo",
+   "sentence_pt": "Eu ___ muito.",
+   "answer": "custo",
+   "sentence_en": "I cost a lot.",
+   "accept_also": []
+  },
+  {
+   "id": "custa__1",
+   "item_id": "custa",
+   "sentence_pt": "Quanto ___ a água?",
+   "answer": "custa",
+   "sentence_en": "How much does the water cost?",
+   "accept_also": []
+  },
+  {
+   "id": "custa__2",
+   "item_id": "custa",
+   "sentence_pt": "Quanto ___ uma mala?",
+   "answer": "custa",
+   "sentence_en": "How much does a suitcase cost?",
+   "accept_also": []
+  },
+  {
+   "id": "custamos__1",
+   "item_id": "custamos",
+   "sentence_pt": "Nós ___ pouco.",
+   "answer": "custamos",
+   "sentence_en": "We cost little.",
+   "accept_also": []
+  },
+  {
+   "id": "custam__1",
+   "item_id": "custam",
+   "sentence_pt": "Quanto ___ as malas?",
+   "answer": "custam",
+   "sentence_en": "How much do the suitcases cost?",
+   "accept_also": []
+  },
+  {
+   "id": "ou__1",
+   "item_id": "ou",
+   "sentence_pt": "Quatro ___ cinco?",
+   "answer": "ou",
+   "sentence_en": "Four or five?",
+   "accept_also": []
+  },
+  {
+   "id": "ou__2",
+   "item_id": "ou",
+   "sentence_pt": "Com gelo ___ sem gelo?",
+   "answer": "ou",
+   "sentence_en": "With ice or without ice?",
+   "accept_also": []
+  },
+  {
+   "id": "sem__1",
+   "item_id": "sem",
+   "sentence_pt": "Uma água mineral ___ gelo, por favor.",
+   "answer": "sem",
+   "sentence_en": "A mineral water without ice, please.",
+   "accept_also": []
+  },
+  {
+   "id": "sem__2",
+   "item_id": "sem",
+   "sentence_pt": "Com gelo ou ___ gelo?",
+   "answer": "sem",
+   "sentence_en": "With ice or without ice?",
+   "accept_also": []
+  },
+  {
+   "id": "gelo__1",
+   "item_id": "gelo",
+   "sentence_pt": "Eu quero uma água com ___.",
+   "answer": "gelo",
+   "sentence_en": "I want a water with ice.",
+   "accept_also": []
+  },
+  {
+   "id": "gelos__1",
+   "item_id": "gelos",
+   "sentence_pt": "Dois ___, por favor.",
+   "answer": "gelos",
+   "sentence_en": "Two ice cubes, please.",
+   "accept_also": []
+  },
+  {
+   "id": "banheiro__1",
+   "item_id": "banheiro",
+   "sentence_pt": "Onde fica o ___?",
+   "answer": "banheiro",
+   "sentence_en": "Where is the bathroom?",
+   "accept_also": []
+  },
+  {
+   "id": "banheiros__1",
+   "item_id": "banheiros",
+   "sentence_pt": "Os ___ ficam lá.",
+   "answer": "banheiros",
+   "sentence_en": "The bathrooms are over there.",
+   "accept_also": []
+  },
+  {
+   "id": "uma_agua_mineral__1",
+   "item_id": "uma_agua_mineral",
+   "sentence_pt": "Eu quero ___.",
+   "answer": "uma água mineral",
+   "sentence_en": "I want a mineral water.",
+   "accept_also": []
+  },
+  {
+   "id": "uma_agua_mineral__2",
+   "item_id": "uma_agua_mineral",
+   "sentence_pt": "No restaurante: ___, por favor.",
+   "answer": "uma água mineral",
+   "sentence_en": "At the restaurant: a mineral water, please.",
+   "accept_also": []
+  },
+  {
+   "id": "vamos_ao_restaurante__1",
+   "item_id": "vamos_ao_restaurante",
+   "sentence_pt": "Eu quero comer alguma coisa. ___",
+   "answer": "Vamos ao restaurante.",
+   "sentence_en": "I want to eat something. Let’s go to the restaurant.",
+   "accept_also": [
+    "Vamos ao restaurante",
+    "vamos ao restaurante"
+   ]
+  },
+  {
+   "id": "vamos_ao_hotel__1",
+   "item_id": "vamos_ao_hotel",
+   "sentence_pt": "Eu tenho uma mala. ___",
+   "answer": "Vamos ao hotel.",
+   "sentence_en": "I have a suitcase. Let’s go to the hotel.",
+   "accept_also": [
+    "Vamos ao hotel",
+    "vamos ao hotel"
+   ]
+  },
+  {
+   "id": "quanto_custa__1",
+   "item_id": "quanto_custa",
+   "sentence_pt": "A água? ___",
+   "answer": "Quanto custa?",
+   "sentence_en": "The water? How much does it cost?",
+   "accept_also": [
+    "Quanto custa",
+    "quanto custa"
+   ]
+  },
+  {
+   "id": "quanto_custa__2",
+   "item_id": "quanto_custa",
+   "sentence_pt": "Com licença, ___",
+   "answer": "Quanto custa?",
+   "sentence_en": "Excuse me, how much does it cost?",
+   "accept_also": [
+    "Quanto custa",
+    "quanto custa"
+   ]
+  },
+  {
+   "id": "duas_aguas_minerais__1",
+   "item_id": "duas_aguas_minerais",
+   "sentence_pt": "Eu quero ___, por favor.",
+   "answer": "duas águas minerais",
+   "sentence_en": "I want two mineral waters, please.",
+   "accept_also": []
+  },
+  {
+   "id": "quatro_ou_cinco__1",
+   "item_id": "quatro_ou_cinco",
+   "sentence_pt": "Quantos reais? — ___ reais.",
+   "answer": "quatro ou cinco",
+   "sentence_en": "How many reais? — Four or five reais.",
+   "accept_also": []
+  },
+  {
+   "id": "com_gelo__1",
+   "item_id": "com_gelo",
+   "sentence_pt": "Eu quero uma água ___.",
+   "answer": "com gelo",
+   "sentence_en": "I want a water with ice.",
+   "accept_also": []
+  },
+  {
+   "id": "eu_quero_uma_agua_mineral_com_gelo__1",
+   "item_id": "eu_quero_uma_agua_mineral_com_gelo",
+   "sentence_pt": "No restaurante: ___",
+   "answer": "Eu quero uma água mineral com gelo.",
+   "sentence_en": "At the restaurant: I want a mineral water with ice.",
+   "accept_also": [
+    "Eu quero uma água mineral com gelo",
+    "eu quero uma água mineral com gelo"
+   ]
+  },
+  {
+   "id": "custa_seis_reais__1",
+   "item_id": "custa_seis_reais",
+   "sentence_pt": "Quanto custa? — ___",
+   "answer": "Custa seis reais.",
+   "sentence_en": "How much does it cost? — Six reais.",
+   "accept_also": [
+    "Custa seis reais",
+    "custa seis reais"
+   ]
+  },
+  {
+   "id": "com_gelo_ou_sem_gelo__1",
+   "item_id": "com_gelo_ou_sem_gelo",
+   "sentence_pt": "Uma água mineral, ___?",
+   "answer": "com gelo ou sem gelo",
+   "sentence_en": "A mineral water, with ice or without?",
+   "accept_also": []
+  },
+  {
+   "id": "onde_fica_o_banheiro__1",
+   "item_id": "onde_fica_o_banheiro",
+   "sentence_pt": "Com licença, ___",
+   "answer": "Onde fica o banheiro?",
+   "sentence_en": "Excuse me, where is the bathroom?",
+   "accept_also": [
+    "Onde fica o banheiro",
+    "onde fica o banheiro"
+   ]
+  },
+  {
+   "id": "americana__1",
+   "item_id": "americana",
+   "sentence_pt": "Ela é ___.",
+   "answer": "americana",
+   "sentence_en": "She is American.",
+   "accept_also": []
+  },
+  {
+   "id": "americanos__1",
+   "item_id": "americanos",
+   "sentence_pt": "Eles são ___.",
+   "answer": "americanos",
+   "sentence_en": "They are American.",
+   "accept_also": []
+  },
+  {
+   "id": "americanas__1",
+   "item_id": "americanas",
+   "sentence_pt": "Elas são ___.",
+   "answer": "americanas",
+   "sentence_en": "They (fem.) are American.",
+   "accept_also": []
+  },
+  {
+   "id": "bons__1",
+   "item_id": "bons",
+   "sentence_pt": "Os hotéis são ___.",
+   "answer": "bons",
+   "sentence_en": "The hotels are good.",
+   "accept_also": []
+  },
+  {
+   "id": "boas__1",
+   "item_id": "boas",
+   "sentence_pt": "As malas são ___.",
+   "answer": "boas",
+   "sentence_en": "The suitcases are good.",
+   "accept_also": []
+  },
+  {
+   "id": "brasileiros__1",
+   "item_id": "brasileiros",
+   "sentence_pt": "Eles são ___.",
+   "answer": "brasileiros",
+   "sentence_en": "They are Brazilian.",
+   "accept_also": []
+  },
+  {
+   "id": "brasileiras__1",
+   "item_id": "brasileiras",
+   "sentence_pt": "Elas são ___.",
+   "answer": "brasileiras",
+   "sentence_en": "They (fem.) are Brazilian.",
+   "accept_also": []
+  },
+  {
+   "id": "obrigados__1",
+   "item_id": "obrigados",
+   "sentence_pt": "Nós dois dizemos: muito ___!",
+   "answer": "obrigados",
+   "sentence_en": "We two (men) say: thank you very much!",
+   "accept_also": []
+  },
+  {
+   "id": "obrigadas__1",
+   "item_id": "obrigadas",
+   "sentence_pt": "Nós duas dizemos: muito ___!",
+   "answer": "obrigadas",
+   "sentence_en": "We two (women) say: thank you very much!",
+   "accept_also": []
+  },
+  {
+   "id": "meus__1",
+   "item_id": "meus",
+   "sentence_pt": "Os ___ dólares estão na mala.",
+   "answer": "meus",
+   "sentence_en": "My dollars are in the suitcase.",
+   "accept_also": []
+  },
+  {
+   "id": "minhas__1",
+   "item_id": "minhas",
+   "sentence_pt": "As ___ malas estão no hotel.",
+   "answer": "minhas",
+   "sentence_en": "My suitcases are at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "seus__1",
+   "item_id": "seus",
+   "sentence_pt": "Os ___ dólares estão aqui.",
+   "answer": "seus",
+   "sentence_en": "Your dollars are here.",
+   "accept_also": []
+  },
+  {
+   "id": "suas__1",
+   "item_id": "suas",
+   "sentence_pt": "As ___ malas estão aqui.",
+   "answer": "suas",
+   "sentence_en": "Your suitcases are here.",
+   "accept_also": []
+  },
+  {
+   "id": "muitas__1",
+   "item_id": "muitas",
+   "sentence_pt": "Eu tenho ___ malas.",
+   "answer": "muitas",
+   "sentence_en": "I have many suitcases.",
+   "accept_also": []
+  },
+  {
+   "id": "uns__1",
+   "item_id": "uns",
+   "sentence_pt": "Eu tenho ___ dólares.",
+   "answer": "uns",
+   "sentence_en": "I have some dollars.",
+   "accept_also": []
+  },
+  {
+   "id": "umas__1",
+   "item_id": "umas",
+   "sentence_pt": "Eu tenho ___ malas.",
+   "answer": "umas",
+   "sentence_en": "I have some suitcases.",
+   "accept_also": []
+  },
+  {
+   "id": "pouca__1",
+   "item_id": "pouca",
+   "sentence_pt": "Eu tenho ___ água.",
+   "answer": "pouca",
+   "sentence_en": "I have little water.",
+   "accept_also": []
+  },
+  {
+   "id": "poucos__1",
+   "item_id": "poucos",
+   "sentence_pt": "Eu tenho ___ dólares.",
+   "answer": "poucos",
+   "sentence_en": "I have few dollars.",
+   "accept_also": []
+  },
+  {
+   "id": "poucas__1",
+   "item_id": "poucas",
+   "sentence_pt": "Eu tenho ___ malas.",
+   "answer": "poucas",
+   "sentence_en": "I have few suitcases.",
+   "accept_also": []
+  },
+  {
+   "id": "os_senhores__1",
+   "item_id": "os_senhores",
+   "sentence_pt": "___ entendem português?",
+   "answer": "Os senhores",
+   "sentence_en": "Do you gentlemen understand Portuguese?",
+   "accept_also": [
+    "os senhores"
+   ]
+  },
+  {
+   "id": "as_senhoras__1",
+   "item_id": "as_senhoras",
+   "sentence_pt": "___ entendem inglês?",
+   "answer": "As senhoras",
+   "sentence_en": "Do you ladies understand English?",
+   "accept_also": [
+    "as senhoras"
+   ]
+  },
+  {
+   "id": "malas__1",
+   "item_id": "malas",
+   "sentence_pt": "Eu tenho duas ___.",
+   "answer": "malas",
+   "sentence_en": "I have two suitcases.",
+   "accept_also": []
+  },
+  {
+   "id": "carteiras__1",
+   "item_id": "carteiras",
+   "sentence_pt": "Eu quero duas ___.",
+   "answer": "carteiras",
+   "sentence_en": "I want two wallets.",
+   "accept_also": []
+  },
+  {
+   "id": "dias__1",
+   "item_id": "dias",
+   "sentence_pt": "Muitos ___ no hotel.",
+   "answer": "dias",
+   "sentence_en": "Many days at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "noites__1",
+   "item_id": "noites",
+   "sentence_pt": "Duas ___ no hotel.",
+   "answer": "noites",
+   "sentence_en": "Two nights at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "tardes__1",
+   "item_id": "tardes",
+   "sentence_pt": "Muitas ___ no restaurante.",
+   "answer": "tardes",
+   "sentence_en": "Many afternoons at the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "favores__1",
+   "item_id": "favores",
+   "sentence_pt": "Dois ___, por favor.",
+   "answer": "favores",
+   "sentence_en": "Two favors, please.",
+   "accept_also": []
+  },
+  {
+   "id": "gentis__1",
+   "item_id": "gentis",
+   "sentence_pt": "Eles são muito ___.",
+   "answer": "gentis",
+   "sentence_en": "They are very kind.",
+   "accept_also": []
+  },
+  {
+   "id": "licencas__1",
+   "item_id": "licencas",
+   "sentence_pt": "Eu tenho duas ___.",
+   "answer": "licenças",
+   "sentence_en": "I have two permissions.",
+   "accept_also": []
+  },
+  {
+   "id": "prazeres__1",
+   "item_id": "prazeres",
+   "sentence_pt": "Muitos ___!",
+   "answer": "prazeres",
+   "sentence_en": "Many pleasures!",
+   "accept_also": []
+  },
+  {
+   "id": "os_hoteis__1",
+   "item_id": "os_hoteis",
+   "sentence_pt": "___ ficam lá.",
+   "answer": "Os hotéis",
+   "sentence_en": "The hotels are over there.",
+   "accept_also": [
+    "os hotéis"
+   ]
+  },
+  {
+   "id": "os_restaurantes__1",
+   "item_id": "os_restaurantes",
+   "sentence_pt": "___ ficam lá.",
+   "answer": "Os restaurantes",
+   "sentence_en": "The restaurants are over there.",
+   "accept_also": [
+    "os restaurantes"
+   ]
   }
  ],
  "id_map": [
@@ -11882,6 +14904,71 @@
     "verb",
     "diphthong",
     "nasal"
+   ]
+  },
+  {
+   "id": "nh_banheiro",
+   "title": "nh in banheiro and tenho",
+   "explanation": "nh is a single sound, the palatal [ɲ], like the ny in canyon or Spanish ñ. It is not an n followed by an h. In banheiro it comes straight from Latin balneum → banho; in tenho it comes from Latin tenēo. Banheiro also has the diphthong ei [ej], “ay”, and a soft Portuguese r [ɾ] before the final -o.",
+   "item_ids": [
+    "nh_banheiro",
+    "nh_tenho",
+    "nh_banheiros"
+   ],
+   "tags": [
+    "nh",
+    "palatal",
+    "diphthong"
+   ]
+  },
+  {
+   "id": "qu_gu_u",
+   "title": "u in quanto, água, and queijo",
+   "explanation": "Sometimes the u after q or g is silent, and sometimes you pronounce it. In que- and qui- it is silent: queijo [ˈkejʒu], quer [ˈkɛɾ], with just a [k]. Before a it is sounded: quanto [ˈkwɐ̃tu] says kw, and água [ˈagwɐ] says gw. Spelling won’t warn you, so learn the words: quanto and água sound the u; queijo and quer don’t.",
+   "item_ids": [
+    "qg_quanto",
+    "qg_agua",
+    "qg_queijo",
+    "qg_quer"
+   ],
+   "tags": [
+    "qu",
+    "gu",
+    "silent-u"
+   ]
+  },
+  {
+   "id": "al_ais",
+   "title": "-al → -ais: mineral/minerais, real/reais, hotel/hotéis",
+   "explanation": "In Brazilian Portuguese a final l is pronounced like a w [w]: mineral sounds like ‘mee-neh-RAHW’, real like ‘heh-AHW’, hotel like ‘oh-TEHW’. To make the plural, drop the l and add -is: mineral → minerais, real → reais, hotel → hotéis (-el becomes -éis, with an accent when the stress is on the e). The w-glide turns into the y-glide of the new ending.",
+   "item_ids": [
+    "la_mineral",
+    "la_minerais",
+    "la_real",
+    "la_reais",
+    "la_hotel",
+    "la_hoteis"
+   ],
+   "tags": [
+    "plural",
+    "final-l"
+   ]
+  },
+  {
+   "id": "a_ao_crase",
+   "title": "a, ao, à, aos, às",
+   "explanation": "a (to) merges with the articles that follow it. a + o = ao, pronounced like ‘ow’ [aw]. a + a = à, with a grave accent called the crase: it is only a mark on the page, and à sounds exactly like a. The plurals add -s: aos [awʃ], às [aʃ]. So you can hear ao and aos, but à and às sound like a and as.",
+   "item_ids": [
+    "aa_a",
+    "aa_ao",
+    "aa_crase",
+    "aa_aos",
+    "aa_as"
+   ],
+   "tags": [
+    "contraction",
+    "crase",
+    "diphthong"
    ]
   }
  ],
@@ -12625,6 +15712,334 @@
    "note": "3rd person plural: eles vão.",
    "audio": "vao.mp3",
    "sort": 4
+  },
+  {
+   "id": "nh_banheiro",
+   "contrast_id": "nh_banheiro",
+   "item_id": "banheiro",
+   "form": "banheiro",
+   "syllables": "ba-nhei-ro",
+   "respelling": "bahn-YAY-roo",
+   "ipa": "[bɐ̃ˈɲejɾu]",
+   "spelling_highlight": [
+    "nh",
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ɲ]  palatal “ny”",
+    "[ej]  “ay” diphthong"
+   ],
+   "note": "“Bathroom.” The vowel before nh is nasal.",
+   "audio": "banheiro.mp3",
+   "sort": 1
+  },
+  {
+   "id": "nh_tenho",
+   "contrast_id": "nh_banheiro",
+   "item_id": "eu_tenho",
+   "form": "tenho",
+   "syllables": "te-nho",
+   "respelling": "TEH-nyoo",
+   "ipa": "[ˈtẽɲu]",
+   "spelling_highlight": [
+    "nh"
+   ],
+   "sound_highlight": [
+    "[ɲ]  the same palatal “ny”"
+   ],
+   "note": "1st person of ter (eu tenho).",
+   "audio": "tenho.mp3",
+   "sort": 2
+  },
+  {
+   "id": "nh_banheiros",
+   "contrast_id": "nh_banheiro",
+   "item_id": "banheiros",
+   "form": "banheiros",
+   "syllables": "ba-nhei-ros",
+   "respelling": "bahn-YAY-roosh",
+   "ipa": "[bɐ̃ˈɲejɾuʃ]",
+   "spelling_highlight": [
+    "nh",
+    "s"
+   ],
+   "sound_highlight": [
+    "[ɲ]  palatal “ny”",
+    "[ʃ]  final s as “sh” (Rio) or [s] (São Paulo)"
+   ],
+   "note": "Plural: just add -s.",
+   "audio": "banheiros.mp3",
+   "sort": 3
+  },
+  {
+   "id": "qg_quanto",
+   "contrast_id": "qu_gu_u",
+   "item_id": "quanto",
+   "form": "quanto",
+   "syllables": "quan-to",
+   "respelling": "KWAHN-too",
+   "ipa": "[ˈkwɐ̃tu]",
+   "spelling_highlight": [
+    "qu"
+   ],
+   "sound_highlight": [
+    "[kw]  the u is pronounced"
+   ],
+   "note": "“How much.” The u sounds before a.",
+   "audio": "quanto.mp3",
+   "sort": 1
+  },
+  {
+   "id": "qg_agua",
+   "contrast_id": "qu_gu_u",
+   "item_id": "agua",
+   "form": "água",
+   "syllables": "á-gua",
+   "respelling": "AH-gwa",
+   "ipa": "[ˈagwɐ]",
+   "spelling_highlight": [
+    "gu"
+   ],
+   "sound_highlight": [
+    "[gw]  the u is pronounced"
+   ],
+   "note": "“Water.” Same: the u sounds before a.",
+   "audio": "agua.mp3",
+   "sort": 2
+  },
+  {
+   "id": "qg_queijo",
+   "contrast_id": "qu_gu_u",
+   "item_id": "queijo",
+   "form": "queijo",
+   "syllables": "quei-jo",
+   "respelling": "KAY-zhoo",
+   "ipa": "[ˈkejʒu]",
+   "spelling_highlight": [
+    "qu"
+   ],
+   "sound_highlight": [
+    "[k]  the u is silent before e"
+   ],
+   "note": "“Cheese.” Before e and i, qu = k.",
+   "audio": "queijo.mp3",
+   "sort": 3
+  },
+  {
+   "id": "qg_quer",
+   "contrast_id": "qu_gu_u",
+   "item_id": "voce_quer",
+   "form": "quer",
+   "syllables": "quer",
+   "respelling": "KEHR",
+   "ipa": "[ˈkɛɾ]",
+   "spelling_highlight": [
+    "qu"
+   ],
+   "sound_highlight": [
+    "[k]  the u is silent before e"
+   ],
+   "note": "3rd person of querer. Before e and i, qu = k.",
+   "audio": "quer.mp3",
+   "sort": 4
+  },
+  {
+   "id": "la_mineral",
+   "contrast_id": "al_ais",
+   "item_id": "mineral",
+   "form": "mineral",
+   "syllables": "mi-ne-ral",
+   "respelling": "mee-neh-RAHW",
+   "ipa": "[mineˈɾaw]",
+   "spelling_highlight": [
+    "al"
+   ],
+   "sound_highlight": [
+    "[aw]  final l sounds like w"
+   ],
+   "note": "Singular. Stress on the last syllable.",
+   "audio": "mineral.mp3",
+   "sort": 1
+  },
+  {
+   "id": "la_minerais",
+   "contrast_id": "al_ais",
+   "item_id": "minerais",
+   "form": "minerais",
+   "syllables": "mi-ne-rais",
+   "respelling": "mee-neh-RICE",
+   "ipa": "[mineˈɾajs]",
+   "spelling_highlight": [
+    "ais"
+   ],
+   "sound_highlight": [
+    "[ajs]  l gone, -ais “eyes”"
+   ],
+   "note": "Plural: -al → -ais.",
+   "audio": "minerais.mp3",
+   "sort": 2
+  },
+  {
+   "id": "la_real",
+   "contrast_id": "al_ais",
+   "item_id": "o_real",
+   "form": "real",
+   "syllables": "real",
+   "respelling": "heh-AHW",
+   "ipa": "[ʁeˈaw]",
+   "spelling_highlight": [
+    "al"
+   ],
+   "sound_highlight": [
+    "[aw]  final l sounds like w"
+   ],
+   "note": "Singular. Initial r sounds like English h (Rio) or a growl.",
+   "audio": "real.mp3",
+   "sort": 3
+  },
+  {
+   "id": "la_reais",
+   "contrast_id": "al_ais",
+   "item_id": "reais",
+   "form": "reais",
+   "syllables": "re-ais",
+   "respelling": "heh-ICE",
+   "ipa": "[ʁeˈajs]",
+   "spelling_highlight": [
+    "ais"
+   ],
+   "sound_highlight": [
+    "[ajs]  l gone, -ais “eyes”"
+   ],
+   "note": "Plural: -al → -ais.",
+   "audio": "reais.mp3",
+   "sort": 4
+  },
+  {
+   "id": "la_hotel",
+   "contrast_id": "al_ais",
+   "item_id": "hotel",
+   "form": "hotel",
+   "syllables": "ho-tel",
+   "respelling": "oh-TEHW",
+   "ipa": "[oˈtɛw]",
+   "spelling_highlight": [
+    "el"
+   ],
+   "sound_highlight": [
+    "[ɛw]  final l sounds like w; h is silent"
+   ],
+   "note": "Singular. h is silent.",
+   "audio": "hotel.mp3",
+   "sort": 5
+  },
+  {
+   "id": "la_hoteis",
+   "contrast_id": "al_ais",
+   "item_id": "os_hoteis",
+   "form": "hotéis",
+   "syllables": "ho-téis",
+   "respelling": "oh-TEH-ees",
+   "ipa": "[oˈtɛjs]",
+   "spelling_highlight": [
+    "éis"
+   ],
+   "sound_highlight": [
+    "[ɛjs]  l gone, -éis “ace”-like"
+   ],
+   "note": "Plural: -el → -éis. The accent marks the stress.",
+   "audio": "hoteis.mp3",
+   "sort": 6
+  },
+  {
+   "id": "aa_a",
+   "contrast_id": "a_ao_crase",
+   "item_id": "a_prep",
+   "form": "a",
+   "syllables": "a",
+   "respelling": "ah",
+   "ipa": "[a]",
+   "spelling_highlight": [
+    "a"
+   ],
+   "sound_highlight": [
+    "[a]  plain “ah”"
+   ],
+   "note": "The preposition ‘to’ on its own.",
+   "audio": "a_prep.mp3",
+   "sort": 1
+  },
+  {
+   "id": "aa_ao",
+   "contrast_id": "a_ao_crase",
+   "item_id": "ao",
+   "form": "ao",
+   "syllables": "ao",
+   "respelling": "ow",
+   "ipa": "[aw]",
+   "spelling_highlight": [
+    "ao"
+   ],
+   "sound_highlight": [
+    "[aw]  “ow” as in cow"
+   ],
+   "note": "a + o. A real diphthong you can hear.",
+   "audio": "ao.mp3",
+   "sort": 2
+  },
+  {
+   "id": "aa_crase",
+   "contrast_id": "a_ao_crase",
+   "item_id": "a_crase",
+   "form": "à",
+   "syllables": "à",
+   "respelling": "ah",
+   "ipa": "[a]",
+   "spelling_highlight": [
+    "à"
+   ],
+   "sound_highlight": [
+    "[a]  same as a; the accent is only on the page"
+   ],
+   "note": "a + a. The crase is a spelling mark, not a sound.",
+   "audio": "a_crase.mp3",
+   "sort": 3
+  },
+  {
+   "id": "aa_aos",
+   "contrast_id": "a_ao_crase",
+   "item_id": "aos",
+   "form": "aos",
+   "syllables": "aos",
+   "respelling": "owss",
+   "ipa": "[awʃ]",
+   "spelling_highlight": [
+    "aos"
+   ],
+   "sound_highlight": [
+    "[awʃ]  “ow” + final s"
+   ],
+   "note": "a + os. Plural of ao.",
+   "audio": "aos.mp3",
+   "sort": 4
+  },
+  {
+   "id": "aa_as",
+   "contrast_id": "a_ao_crase",
+   "item_id": "as_crase",
+   "form": "às",
+   "syllables": "às",
+   "respelling": "ahss",
+   "ipa": "[aʃ]",
+   "spelling_highlight": [
+    "às"
+   ],
+   "sound_highlight": [
+    "[aʃ]  “ah” + final s"
+   ],
+   "note": "a + as, also the clock: às seis.",
+   "audio": "as_crase.mp3",
+   "sort": 5
   }
  ],
  "comparisons": [
@@ -12753,6 +16168,46 @@
    "tags": [
     "quantity",
     "negation"
+   ]
+  },
+  {
+   "id": "com_sem",
+   "title": "com and sem",
+   "explanation": "com is ‘with’ and sem is ‘without’: true opposites, and a pair you will use every time you order. Both are followed by the thing directly, often with no article: com gelo, sem gelo, com gás, sem gás. They sound different too: com [kõ] has a nasal o (like the n in ‘song’), and sem is the nasal diphthong [sẽj̃] — it rhymes with tem and quem.",
+   "lemma_ids": [
+    "com",
+    "sem"
+   ],
+   "tags": [
+    "preposition",
+    "opposite"
+   ]
+  },
+  {
+   "id": "ao_no",
+   "title": "ao and no",
+   "explanation": "Going to a place and being in a place use different prepositions. a + o = ao is for the destination: Vamos ao hotel (let’s go to the hotel). em + o = no is for the location: Eu fico no hotel (I’m staying at the hotel). Many Brazilians say Vou no hotel in casual speech, but in writing and in lessons ao goes with ir.",
+   "lemma_ids": [
+    "a_prep",
+    "em"
+   ],
+   "tags": [
+    "preposition",
+    "direction",
+    "location"
+   ]
+  },
+  {
+   "id": "e_ou",
+   "title": "e (and) and ou (or)",
+   "explanation": "e joins things together; ou offers a choice. quatro e cinco = four and five (both); quatro ou cinco = four or five (one of them). The written accent is the only difference for é (is) versus e (and), but e and ou are different words entirely: e sounds like ‘ee’ [i], ou sounds like ‘oh’ [o].",
+   "lemma_ids": [
+    "e_and",
+    "ou"
+   ],
+   "tags": [
+    "conjunction",
+    "choice"
    ]
   }
  ],
@@ -13008,6 +16463,60 @@
    "example_pt": "Eu não quero nada.",
    "example_en": "I don’t want anything. (não + nada: the double negative is correct)",
    "sort": 4
+  },
+  {
+   "id": "cs_com",
+   "comparison_id": "com_sem",
+   "lemma_id": "com",
+   "form_id": "com",
+   "example_pt": "Eu quero uma água com gelo.",
+   "example_en": "I want a water with ice.",
+   "sort": 1
+  },
+  {
+   "id": "cs_sem",
+   "comparison_id": "com_sem",
+   "lemma_id": "sem",
+   "form_id": "sem",
+   "example_pt": "Eu quero uma água sem gelo.",
+   "example_en": "I want a water without ice.",
+   "sort": 2
+  },
+  {
+   "id": "an_ao",
+   "comparison_id": "ao_no",
+   "lemma_id": "a_prep",
+   "form_id": "ao",
+   "example_pt": "Vamos ao hotel. Vamos ao restaurante.",
+   "example_en": "Let’s go to the hotel / the restaurant. (destination)",
+   "sort": 1
+  },
+  {
+   "id": "an_no",
+   "comparison_id": "ao_no",
+   "lemma_id": "em",
+   "form_id": "no",
+   "example_pt": "Eu fico no hotel. Estou no restaurante.",
+   "example_en": "I’m staying at the hotel. I’m at the restaurant. (location)",
+   "sort": 2
+  },
+  {
+   "id": "eo_e",
+   "comparison_id": "e_ou",
+   "lemma_id": "e_and",
+   "form_id": "e_and",
+   "example_pt": "Quatro e cinco são nove.",
+   "example_en": "Four and five are nine. (together)",
+   "sort": 1
+  },
+  {
+   "id": "eo_ou",
+   "comparison_id": "e_ou",
+   "lemma_id": "ou",
+   "form_id": "ou",
+   "example_pt": "Quatro ou cinco?",
+   "example_en": "Four or five? (one of them)",
+   "sort": 2
   }
  ]
 }

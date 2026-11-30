@@ -190,3 +190,76 @@ pao_de_queijo__2,pao_de_queijo,O ___ é muito bom.,pão de queijo,The cheese bre
 eu_nao_quero_nada__1,eu_nao_quero_nada,Você quer um hotel? — ___,Eu não quero nada.,Do you want a hotel? — I don’t want anything.,Eu não quero nada | eu não quero nada | não quero nada
 eu_nao_quero_nada__2,eu_nao_quero_nada,O que você quer? — ___,Eu não quero nada.,What do you want? — I don’t want anything.,Eu não quero nada | eu não quero nada | não quero nada
 eu_quero_comer_alguma_coisa__1,eu_quero_comer_alguma_coisa,Onde fica o restaurante? ___,Eu quero comer alguma coisa.,Where is the restaurant? I want to eat something.,Eu quero comer alguma coisa | eu quero comer alguma coisa
+agua__1,agua,Eu quero uma ___ mineral.,água,I want a mineral water.,
+agua__2,agua,"Uma ___, por favor.",água,"A water, please.",
+aguas__1,aguas,"Duas ___ minerais, por favor.",águas,"Two mineral waters, please.",
+aguas__2,aguas,Quanto custam as ___?,águas,How much do the waters cost?,
+mineral__1,mineral,Eu quero uma água ___.,mineral,I want a mineral water.,
+minerais__1,minerais,Duas águas ___.,minerais,Two mineral waters.,
+a_prep__1,a_prep,Vamos ___ Nova York.,a,Let’s go to New York.,
+ao__1,ao,Vamos ___ hotel.,ao,Let’s go to the hotel.,
+ao__2,ao,Vamos ___ restaurante.,ao,Let’s go to the restaurant.,
+a_crase__1,a_crase,Vamos ___ praia.,à,Let’s go to the beach.,a
+aos__1,aos,Vamos ___ Estados Unidos.,aos,Let’s go to the United States.,
+as_crase__1,as_crase,Vamos ao restaurante ___ seis.,às,Let’s go to the restaurant at six.,as
+quanto__1,quanto,___ custa?,Quanto,How much does it cost?,quanto
+quanta__1,quanta,___ água você quer?,Quanta,How much water do you want?,quanta
+quantas__1,quantas,___ malas você tem?,Quantas,How many suitcases do you have?,quantas
+custo__1,custo,Eu ___ muito.,custo,I cost a lot.,
+custa__1,custa,Quanto ___ a água?,custa,How much does the water cost?,
+custa__2,custa,Quanto ___ uma mala?,custa,How much does a suitcase cost?,
+custamos__1,custamos,Nós ___ pouco.,custamos,We cost little.,
+custam__1,custam,Quanto ___ as malas?,custam,How much do the suitcases cost?,
+ou__1,ou,Quatro ___ cinco?,ou,Four or five?,
+ou__2,ou,Com gelo ___ sem gelo?,ou,With ice or without ice?,
+sem__1,sem,"Uma água mineral ___ gelo, por favor.",sem,"A mineral water without ice, please.",
+sem__2,sem,Com gelo ou ___ gelo?,sem,With ice or without ice?,
+gelo__1,gelo,Eu quero uma água com ___.,gelo,I want a water with ice.,
+gelos__1,gelos,"Dois ___, por favor.",gelos,"Two ice cubes, please.",
+banheiro__1,banheiro,Onde fica o ___?,banheiro,Where is the bathroom?,
+banheiros__1,banheiros,Os ___ ficam lá.,banheiros,The bathrooms are over there.,
+uma_agua_mineral__1,uma_agua_mineral,Eu quero ___.,uma água mineral,I want a mineral water.,
+uma_agua_mineral__2,uma_agua_mineral,"No restaurante: ___, por favor.",uma água mineral,"At the restaurant: a mineral water, please.",
+vamos_ao_restaurante__1,vamos_ao_restaurante,Eu quero comer alguma coisa. ___,Vamos ao restaurante.,I want to eat something. Let’s go to the restaurant.,Vamos ao restaurante | vamos ao restaurante
+vamos_ao_hotel__1,vamos_ao_hotel,Eu tenho uma mala. ___,Vamos ao hotel.,I have a suitcase. Let’s go to the hotel.,Vamos ao hotel | vamos ao hotel
+quanto_custa__1,quanto_custa,A água? ___,Quanto custa?,The water? How much does it cost?,Quanto custa | quanto custa
+quanto_custa__2,quanto_custa,"Com licença, ___",Quanto custa?,"Excuse me, how much does it cost?",Quanto custa | quanto custa
+duas_aguas_minerais__1,duas_aguas_minerais,"Eu quero ___, por favor.",duas águas minerais,"I want two mineral waters, please.",
+quatro_ou_cinco__1,quatro_ou_cinco,Quantos reais? — ___ reais.,quatro ou cinco,How many reais? — Four or five reais.,
+com_gelo__1,com_gelo,Eu quero uma água ___.,com gelo,I want a water with ice.,
+eu_quero_uma_agua_mineral_com_gelo__1,eu_quero_uma_agua_mineral_com_gelo,No restaurante: ___,Eu quero uma água mineral com gelo.,At the restaurant: I want a mineral water with ice.,Eu quero uma água mineral com gelo | eu quero uma água mineral com gelo
+custa_seis_reais__1,custa_seis_reais,Quanto custa? — ___,Custa seis reais.,How much does it cost? — Six reais.,Custa seis reais | custa seis reais
+com_gelo_ou_sem_gelo__1,com_gelo_ou_sem_gelo,"Uma água mineral, ___?",com gelo ou sem gelo,"A mineral water, with ice or without?",
+onde_fica_o_banheiro__1,onde_fica_o_banheiro,"Com licença, ___",Onde fica o banheiro?,"Excuse me, where is the bathroom?",Onde fica o banheiro | onde fica o banheiro
+americana__1,americana,Ela é ___.,americana,She is American.,
+americanos__1,americanos,Eles são ___.,americanos,They are American.,
+americanas__1,americanas,Elas são ___.,americanas,They (fem.) are American.,
+bons__1,bons,Os hotéis são ___.,bons,The hotels are good.,
+boas__1,boas,As malas são ___.,boas,The suitcases are good.,
+brasileiros__1,brasileiros,Eles são ___.,brasileiros,They are Brazilian.,
+brasileiras__1,brasileiras,Elas são ___.,brasileiras,They (fem.) are Brazilian.,
+obrigados__1,obrigados,Nós dois dizemos: muito ___!,obrigados,We two (men) say: thank you very much!,
+obrigadas__1,obrigadas,Nós duas dizemos: muito ___!,obrigadas,We two (women) say: thank you very much!,
+meus__1,meus,Os ___ dólares estão na mala.,meus,My dollars are in the suitcase.,
+minhas__1,minhas,As ___ malas estão no hotel.,minhas,My suitcases are at the hotel.,
+seus__1,seus,Os ___ dólares estão aqui.,seus,Your dollars are here.,
+suas__1,suas,As ___ malas estão aqui.,suas,Your suitcases are here.,
+muitas__1,muitas,Eu tenho ___ malas.,muitas,I have many suitcases.,
+uns__1,uns,Eu tenho ___ dólares.,uns,I have some dollars.,
+umas__1,umas,Eu tenho ___ malas.,umas,I have some suitcases.,
+pouca__1,pouca,Eu tenho ___ água.,pouca,I have little water.,
+poucos__1,poucos,Eu tenho ___ dólares.,poucos,I have few dollars.,
+poucas__1,poucas,Eu tenho ___ malas.,poucas,I have few suitcases.,
+os_senhores__1,os_senhores,___ entendem português?,Os senhores,Do you gentlemen understand Portuguese?,os senhores
+as_senhoras__1,as_senhoras,___ entendem inglês?,As senhoras,Do you ladies understand English?,as senhoras
+malas__1,malas,Eu tenho duas ___.,malas,I have two suitcases.,
+carteiras__1,carteiras,Eu quero duas ___.,carteiras,I want two wallets.,
+dias__1,dias,Muitos ___ no hotel.,dias,Many days at the hotel.,
+noites__1,noites,Duas ___ no hotel.,noites,Two nights at the hotel.,
+tardes__1,tardes,Muitas ___ no restaurante.,tardes,Many afternoons at the restaurant.,
+favores__1,favores,"Dois ___, por favor.",favores,"Two favors, please.",
+gentis__1,gentis,Eles são muito ___.,gentis,They are very kind.,
+licencas__1,licencas,Eu tenho duas ___.,licenças,I have two permissions.,
+prazeres__1,prazeres,Muitos ___!,prazeres,Many pleasures!,
+os_hoteis__1,os_hoteis,___ ficam lá.,Os hotéis,The hotels are over there.,os hotéis
+os_restaurantes__1,os_restaurantes,___ ficam lá.,Os restaurantes,The restaurants are over there.,os restaurantes

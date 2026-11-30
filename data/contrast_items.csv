@@ -39,3 +39,21 @@ vv_vou,vou_vai_vamos_vao,vou,vou,vou,voh,[ˈvow],ou,[ow]  rounded “oh” (ofte
 vv_vai,vou_vai_vamos_vao,vai,vai,vai,vye,[ˈvaj],ai,[aj]  like English “eye”,3rd person: você vai.,vai.mp3,2
 vv_vamos,vou_vai_vamos_vao,vamos,vamos,va-mos,VAH-moos,[ˈvɐ̃mus],a,[ɐ̃]  nasal a: the m nasalizes it,"1st person plural: nós vamos, or ‘Let’s go!’",vamos.mp3,3
 vv_vao,vou_vai_vamos_vao,vao,vão,vão,vown,[ˈvɐ̃w̃],ão,[ɐ̃w̃]  nasal “own”,3rd person plural: eles vão.,vao.mp3,4
+nh_banheiro,nh_banheiro,banheiro,banheiro,ba-nhei-ro,bahn-YAY-roo,[bɐ̃ˈɲejɾu],nh | ei,[ɲ]  palatal “ny” | [ej]  “ay” diphthong,“Bathroom.” The vowel before nh is nasal.,banheiro.mp3,1
+nh_tenho,nh_banheiro,eu_tenho,tenho,te-nho,TEH-nyoo,[ˈtẽɲu],nh,[ɲ]  the same palatal “ny”,1st person of ter (eu tenho).,tenho.mp3,2
+nh_banheiros,nh_banheiro,banheiros,banheiros,ba-nhei-ros,bahn-YAY-roosh,[bɐ̃ˈɲejɾuʃ],nh | s,[ɲ]  palatal “ny” | [ʃ]  final s as “sh” (Rio) or [s] (São Paulo),Plural: just add -s.,banheiros.mp3,3
+qg_quanto,qu_gu_u,quanto,quanto,quan-to,KWAHN-too,[ˈkwɐ̃tu],qu,[kw]  the u is pronounced,“How much.” The u sounds before a.,quanto.mp3,1
+qg_agua,qu_gu_u,agua,água,á-gua,AH-gwa,[ˈagwɐ],gu,[gw]  the u is pronounced,“Water.” Same: the u sounds before a.,agua.mp3,2
+qg_queijo,qu_gu_u,queijo,queijo,quei-jo,KAY-zhoo,[ˈkejʒu],qu,[k]  the u is silent before e,"“Cheese.” Before e and i, qu = k.",queijo.mp3,3
+qg_quer,qu_gu_u,voce_quer,quer,quer,KEHR,[ˈkɛɾ],qu,[k]  the u is silent before e,"3rd person of querer. Before e and i, qu = k.",quer.mp3,4
+la_mineral,al_ais,mineral,mineral,mi-ne-ral,mee-neh-RAHW,[mineˈɾaw],al,[aw]  final l sounds like w,Singular. Stress on the last syllable.,mineral.mp3,1
+la_minerais,al_ais,minerais,minerais,mi-ne-rais,mee-neh-RICE,[mineˈɾajs],ais,"[ajs]  l gone, -ais “eyes”",Plural: -al → -ais.,minerais.mp3,2
+la_real,al_ais,o_real,real,real,heh-AHW,[ʁeˈaw],al,[aw]  final l sounds like w,Singular. Initial r sounds like English h (Rio) or a growl.,real.mp3,3
+la_reais,al_ais,reais,reais,re-ais,heh-ICE,[ʁeˈajs],ais,"[ajs]  l gone, -ais “eyes”",Plural: -al → -ais.,reais.mp3,4
+la_hotel,al_ais,hotel,hotel,ho-tel,oh-TEHW,[oˈtɛw],el,[ɛw]  final l sounds like w; h is silent,Singular. h is silent.,hotel.mp3,5
+la_hoteis,al_ais,os_hoteis,hotéis,ho-téis,oh-TEH-ees,[oˈtɛjs],éis,"[ɛjs]  l gone, -éis “ace”-like",Plural: -el → -éis. The accent marks the stress.,hoteis.mp3,6
+aa_a,a_ao_crase,a_prep,a,a,ah,[a],a,[a]  plain “ah”,The preposition ‘to’ on its own.,a_prep.mp3,1
+aa_ao,a_ao_crase,ao,ao,ao,ow,[aw],ao,[aw]  “ow” as in cow,a + o. A real diphthong you can hear.,ao.mp3,2
+aa_crase,a_ao_crase,a_crase,à,à,ah,[a],à,[a]  same as a; the accent is only on the page,"a + a. The crase is a spelling mark, not a sound.",a_crase.mp3,3
+aa_aos,a_ao_crase,aos,aos,aos,owss,[awʃ],aos,[awʃ]  “ow” + final s,a + os. Plural of ao.,aos.mp3,4
+aa_as,a_ao_crase,as_crase,às,às,ahss,[aʃ],às,[aʃ]  “ah” + final s,"a + as, also the clock: às seis.",as_crase.mp3,5
