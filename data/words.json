@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "fab450fd2c",
+ "data_hash": "864f3f07e9",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -69,6 +69,55 @@
    "tags": [
     "pimsleur",
     "lesson09"
+   ]
+  },
+  {
+   "id": "acai",
+   "headword": "açaí",
+   "word_type": "inanimate_noun",
+   "english": "açaí (Amazonian palm berry; açaí bowl)",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 10,
+   "is_object": true,
+   "photo": "acai.jpg",
+   "photo_credit": "@rsseattle / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/95869159@N02/13986983819",
+   "scene": "A deep purple bowl, frosted and thick, topped with banana and granola, a spoon standing in it.",
+   "root": "Tupi (Brazilian indigenous language) ïwasa’i, often explained as ‘fruit that cries’",
+   "source_language": "Tupi",
+   "root_image": "The açaí palm of the Amazon: dark purple berries that release their juice when crushed, which the old Tupi name is said to describe as ‘the fruit that cries’.",
+   "definition_pt": "Fruta roxa da Amazônia, servida congelada e batida, em uma tigela.",
+   "literal": "“the fruit that cries” (Tupi, traditional explanation)",
+   "parts": "single Tupi word",
+   "parts_meaning": "Tupi ïwasa’i",
+   "origin": "Borrowed from Tupi, an indigenous Brazilian language, through Portuguese. The ç is a plain [s] and the accented í is stressed: a-ça-Í [asaˈi]. English borrowed the word, with the same spelling.",
+   "history": [
+    "English link: English acai (or açaí) is a direct loan from Brazilian Portuguese, along with other Tupi words such as jaguar, piranha, cashew (caju) and manioc (mandioca)."
+   ],
+   "cognates": [
+    "English açaí, acai (loan)",
+    "Spanish asaí / açaí (loan)",
+    "French açaï",
+    "Tupi ïwasa’i"
+   ],
+   "pt_family": [
+    "açaí na tigela (açaí in the bowl, the dish)",
+    "açaí com granola",
+    "açaizeiro (the açaí palm)",
+    "suco de açaí"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "In the north of Brazil açaí is eaten warm and savory with fish and manioc flour. In the rest of the country açaí na tigela is a cold, sweet snack, often with banana and granola."
+   ],
+   "notes": [
+    "Masculine: o açaí.",
+    "Pronounced a-sa-EE: the stress falls on the last syllable.",
+    "Plural açaís is rare."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -217,6 +266,52 @@
    "tags": [
     "pimsleur",
     "lesson01"
+   ]
+  },
+  {
+   "id": "aonde",
+   "headword": "aonde",
+   "word_type": "question_word",
+   "english": "where to",
+   "part_of_speech": "interrogative adverb",
+   "lesson": 10,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A finger on a map traces an arrow ahead, toward a spot not yet reached.",
+   "root": "Portuguese a ‘to’ + onde ‘where’",
+   "source_language": "Latin",
+   "root_image": "a (Latin ad, ‘to’) + onde (Latin unde, ‘from where’) = ‘to where’: the question about the destination.",
+   "definition_pt": "Para que lugar? “Aonde você vai?”",
+   "literal": "“to where”",
+   "parts": "a (to) + onde (where)",
+   "parts_meaning": "a < Latin ad ‘to’; onde < Latin unde ‘whence’",
+   "origin": "a + onde fused into one word. aonde asks about the destination of a motion (go, come, run), while onde asks about a place where something is.",
+   "history": [
+    "English link: English where to / whither. Whither is the old English word that did the job aonde does."
+   ],
+   "cognates": [
+    "Spanish adónde",
+    "Italian dove (lit. ‘de ubi’)",
+    "French où"
+   ],
+   "pt_family": [
+    "onde (where)",
+    "de onde (from where)",
+    "para onde (to where)",
+    "por onde (which way)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Use aonde with verbs of going: Aonde você vai? Aonde vamos? Use onde with being and location: Onde você está? Onde fica o hotel?",
+    "In everyday speech many Brazilians use onde for both. A single aonde? by itself means ‘Where to?’",
+    "Alternatives: para onde? (to where?)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -1266,6 +1361,56 @@
    "tags": [
     "pimsleur",
     "lesson02"
+   ]
+  },
+  {
+   "id": "dinheiro",
+   "headword": "dinheiro",
+   "word_type": "inanimate_noun",
+   "english": "money",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 10,
+   "is_object": true,
+   "photo": "dinheiro.jpg",
+   "photo_credit": "Unknown photographer / CC0 1.0 / Rawpixel: https://www.rawpixel.com/image/6071294/free-public-domain-cc0-photo",
+   "scene": "A scatter of colorful notes on a table, a hand reaching to count them.",
+   "root": "Latin dēnārius ‘coin worth ten asses’ (from dēnī ‘ten each’)",
+   "source_language": "Latin",
+   "root_image": "Latin dēnārius = the silver Roman coin first worth ten bronze asses. It became the word for coin and then for money in general.",
+   "definition_pt": "O que usamos para comprar e pagar: notas e moedas.",
+   "literal": "“the ten-coin” → “money”",
+   "parts": "dinheir- (money) + -o",
+   "parts_meaning": "dēnārius = of ten, the denarius coin",
+   "origin": "Latin dēnārius → Old Portuguese dinheiro. The -ārius ending became -eiro, as in banheiro, brasileiro and primeiro; the n + ā merged into the nasal sound nh.",
+   "history": [
+    "English link: the same Latin coin gives English denarius and the abbreviation d. (the old British penny, written ‘d’ for denarius). Arabic dinar also comes from denarius."
+   ],
+   "cognates": [
+    "English denarius, dinar, denier",
+    "Spanish dinero",
+    "Italian denaro",
+    "French denier (old coin)"
+   ],
+   "pt_family": [
+    "dinheiros (sums of money)",
+    "dinheiro vivo (cash)",
+    "pagar em dinheiro (to pay cash)",
+    "cartão (card)",
+    "reais (Brazilian money)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "em dinheiro = in cash; no cartão = by card. Shops often ask Dinheiro ou cartão?"
+   ],
+   "notes": [
+    "Singular only in daily use: muito dinheiro, pouco dinheiro, tempo é dinheiro.",
+    "Like English ‘money’, dinheiro is a mass noun: É muito dinheiro.",
+    "Plural dinheiros is rare, for separate sums or funds."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -2456,6 +2601,54 @@
    ]
   },
   {
+   "id": "minuto",
+   "headword": "minuto",
+   "word_type": "inanimate_noun",
+   "english": "minute",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 10,
+   "is_object": true,
+   "photo": "minuto.jpg",
+   "photo_credit": "kyz / CC BY 2.0 / Flickr: https://www.flickr.com/photos/77047514@N00/2729499869",
+   "scene": "A thin red second hand sweeping past the sixty tick marks of a clock face.",
+   "root": "Latin (pars) minūta ‘small (part)’",
+   "source_language": "Latin",
+   "root_image": "Latin pars minūta prīma = ‘the first small part’ of the hour: the hour sliced into sixty small parts.",
+   "definition_pt": "Uma das sessenta partes de uma hora.",
+   "literal": "“small part”",
+   "parts": "minut- (small) + -o",
+   "parts_meaning": "minūtus = made small, tiny",
+   "origin": "Latin minūta (‘small’, past participle of minuere ‘to make smaller’) → Portuguese minuto. In medieval math the hour was divided into small parts (minutes) and then into smaller parts (seconds, ‘second small parts’).",
+   "history": [
+    "English link: minute (time) and minute (my-NOOT, tiny) are the same Latin word. The family includes minus, minor, minuscule, diminish and menu (‘small list’, from French)."
+   ],
+   "cognates": [
+    "English minute, minus, minor, minuscule, diminish",
+    "Spanish minuto",
+    "French minute",
+    "Italian minuto"
+   ],
+   "pt_family": [
+    "minutos (minutes)",
+    "minúsculo (tiny)",
+    "minuto a minuto (minute by minute)",
+    "segundo (second)",
+    "hora (hour)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Masculine: um minuto, oito minutos.",
+    "Stress is on the first syllable: mi-NU-to, with the accent-free spelling.",
+    "um minuto! is also how Brazilians say ‘just a moment!’."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
    "id": "muito",
    "headword": "muito",
    "word_type": "adverb",
@@ -2646,6 +2839,54 @@
    "tags": [
     "pimsleur",
     "lesson03"
+   ]
+  },
+  {
+   "id": "nos_pron",
+   "headword": "nós",
+   "word_type": "pronoun",
+   "english": "we",
+   "part_of_speech": "pronoun (1st person plural)",
+   "lesson": 10,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several people pressed shoulder to shoulder, one hand drawing a circle around everyone, you included.",
+   "root": "Latin nōs ‘we, us’",
+   "source_language": "Latin",
+   "root_image": "Latin nōs = we, us: the circle that includes the speaker.",
+   "definition_pt": "Eu e outras pessoas: “Nós vamos ao restaurante.”",
+   "literal": "“we”",
+   "parts": "single word",
+   "parts_meaning": "nōs = we",
+   "origin": "Latin nōs → Portuguese nós. Same as Spanish nos(otros), French nous, Italian noi. The accent ó marks the open vowel [ɔ] and separates it from nos (the contraction em + os).",
+   "history": [
+    "English link: nōs survives in English nostrum (‘our own’ remedy) and Pater Noster (‘Our Father’). English we is Germanic."
+   ],
+   "cognates": [
+    "English nostrum, Pater Noster",
+    "Spanish nosotros (nos + otros)",
+    "French nous",
+    "Italian noi"
+   ],
+   "pt_family": [
+    "a gente (we, colloquially)",
+    "nosso (our)",
+    "nossa (our, fem.; also ‘wow!’)"
+   ],
+   "synonyms": [
+    "a gente"
+   ],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Takes the nós verb ending: nós vamos, nós temos, nós comemos.",
+    "In speech, a gente (‘the people’) replaces nós and uses a 3rd-person verb: A gente vai.",
+    "Nós vs nos: the accent matters. no / nos are contractions of em + o / em + os."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -2999,6 +3240,59 @@
    "tags": [
     "pimsleur",
     "lesson09"
+   ]
+  },
+  {
+   "id": "pagar",
+   "headword": "pagar",
+   "word_type": "verb",
+   "english": "to pay",
+   "part_of_speech": "verb (regular -ar)",
+   "lesson": 10,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand slides notes across the counter and the clerk nods: settled.",
+   "root": "Latin pācāre ‘to pacify, to satisfy’ (from pāx ‘peace’)",
+   "source_language": "Latin",
+   "root_image": "Latin pācāre = to make peaceful, to calm. Paying a debt calms the creditor: the account is at peace.",
+   "definition_pt": "Dar dinheiro por uma coisa ou serviço.",
+   "literal": "“to pacify (a creditor)” → “to pay”",
+   "parts": "pag- (pay) + -ar (infinitive)",
+   "parts_meaning": "pācāre = to pacify, from pāx ‘peace’",
+   "origin": "Latin pācāre ‘to pacify’ → Portuguese pagar (the c between vowels softened to g). Medieval Latin used it for ‘satisfy a creditor’. Regular -ar verb: pago, paga, pagamos, pagam.",
+   "history": [
+    "English link: English pay is the same word: Latin pācāre → Old French paier → English pay. Its cousins are peace, pacify and Pacific (the ‘peaceful’ ocean)."
+   ],
+   "cognates": [
+    "English pay, peace, pacify, Pacific",
+    "Spanish pagar",
+    "French payer",
+    "Italian pagare"
+   ],
+   "pt_family": [
+    "pagamento (payment)",
+    "pago (paid)",
+    "pagador (payer)",
+    "paz (peace)",
+    "pagar a conta (to pay the bill)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "receber (to receive)"
+   ],
+   "culture": [
+    "pagar a conta is ‘to pay the bill’. Separate checks are called conta separada.",
+    "Você não vai pagar can be a generous host’s line: ‘It’s on me.’"
+   ],
+   "notes": [
+    "Infinitive pagar follows vai: Você vai pagar (you’re going to pay).",
+    "Compare Você paga (you pay): vai + infinitive is the near future.",
+    "Regular -ar verb: eu pago, você paga, nós pagamos, vocês pagam."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -3983,6 +4277,57 @@
    ]
   },
   {
+   "id": "so",
+   "headword": "só",
+   "word_type": "adverb",
+   "english": "only, just",
+   "part_of_speech": "adverb",
+   "lesson": 10,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "One single coin left alone on an empty table.",
+   "root": "Latin sōlus ‘alone, only’",
+   "source_language": "Latin",
+   "root_image": "Latin sōlus = alone, by itself: one thing standing apart from the rest.",
+   "definition_pt": "Apenas, somente: “Só um pouco.”",
+   "literal": "“only”",
+   "parts": "single word",
+   "parts_meaning": "sōlus = alone, only",
+   "origin": "Latin sōlus → Old Portuguese soo → só. The l between vowels dropped out, as in many Portuguese words (Latin dolōrem → dor, salīre → sair). The accent shows the open vowel [ɔ] and separates it from sou (I am).",
+   "history": [
+    "English link: sōlus is behind English sole, solo, solitary, solitude, desolate and solitaire. Everyday English only is Germanic (one-ly)."
+   ],
+   "cognates": [
+    "English sole, solo, solitary, solitude, desolate",
+    "Spanish solo / sólo",
+    "French seul",
+    "Italian solo"
+   ],
+   "pt_family": [
+    "sozinho (alone, by oneself)",
+    "sozinha (alone, fem.)",
+    "solidão (loneliness)",
+    "solteiro (single, unmarried)",
+    "só isso (just that)"
+   ],
+   "synonyms": [
+    "apenas",
+    "somente"
+   ],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "só goes right before the thing it limits: só um pouco (only a little), só dois (only two).",
+    "Don’t confuse só (only) with sou (I am). só sounds like an open ‘saw’ [sɔ].",
+    "só can also mean ‘alone’ after a verb (estou só), but sozinho is the everyday word for ‘by myself’."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
    "id": "tarde",
    "headword": "tarde",
    "word_type": "inanimate_noun",
@@ -4025,6 +4370,56 @@
    "tags": [
     "pimsleur",
     "lesson03"
+   ]
+  },
+  {
+   "id": "tempo",
+   "headword": "tempo",
+   "word_type": "inanimate_noun",
+   "english": "time; weather",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 10,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Sand running through a narrow glass, grain after grain, never pausing.",
+   "root": "Latin tempus ‘time, season’",
+   "source_language": "Latin",
+   "root_image": "Latin tempus = a stretch of time, a season, a moment. The same word covers ‘time’ and ‘weather’ because the season is the weather.",
+   "definition_pt": "O que medimos em horas e minutos. Também o clima: “Que tempo faz?”",
+   "literal": "“time”",
+   "parts": "single root",
+   "parts_meaning": "tempus = time, season",
+   "origin": "Latin tempus (genitive temporis) → Portuguese tempo. The same word means ‘time’ and ‘weather’: Quanto tempo você tem? (how much time) and Como está o tempo? (what’s the weather like).",
+   "history": [
+    "English link: English time is Germanic. Tempus survives in English tempo (borrowed from Italian), temporary, temporal, contemporary, extempore and tense (as in past tense), through Old French tens."
+   ],
+   "cognates": [
+    "English tempo, temporary, temporal, contemporary, tense",
+    "Spanish tiempo",
+    "French temps",
+    "Italian tempo"
+   ],
+   "pt_family": [
+    "tempos (times, tenses)",
+    "temporada (season)",
+    "temporário (temporary)",
+    "contemporâneo (contemporary)",
+    "tempo todo (all the time)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Quanto tempo! is what you say when you haven’t seen someone in ages (‘Long time no see!’)."
+   ],
+   "notes": [
+    "Masculine: o tempo.",
+    "tempo = time and weather. For ‘time’ meaning an occasion (three times), Portuguese uses vez / vezes.",
+    "Quanto tempo você tem? = how much time do you have?"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -4081,6 +4476,54 @@
    "tags": [
     "pimsleur",
     "lesson05"
+   ]
+  },
+  {
+   "id": "tigela",
+   "headword": "tigela",
+   "word_type": "inanimate_noun",
+   "english": "bowl",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 10,
+   "is_object": true,
+   "photo": "tigela.jpg",
+   "photo_credit": "ironheadjane / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/88995347@N00/4646071226",
+   "scene": "A deep ceramic bowl cupped in both hands, still warm.",
+   "root": "Latin tegella (diminutive of tēgula ‘tile, clay’), ‘a little clay vessel’",
+   "source_language": "Latin",
+   "root_image": "Latin tēgula = a baked clay tile. Its diminutive named a small clay vessel: a bowl.",
+   "definition_pt": "Um prato fundo e redondo para comida mole, como sopa ou açaí.",
+   "literal": "“little clay thing” → “bowl”",
+   "parts": "tig- (clay) + -ela (diminutive)",
+   "parts_meaning": "tēgula = tile",
+   "origin": "Latin tēgula ‘clay tile’ → diminutive *tegella → Portuguese tigela (the e before the g closed to i). A bowl is a small baked-clay vessel.",
+   "history": [
+    "English link: tēgula gives English tile (through Old English tigele) and tegula. English bowl is Germanic."
+   ],
+   "cognates": [
+    "English tile (from tēgula)",
+    "Spanish tejado (roof, from tēgula)",
+    "French tuile",
+    "Italian tegola"
+   ],
+   "pt_family": [
+    "tigelas (bowls)",
+    "telha (roof tile; same Latin word)",
+    "tijolo (brick)",
+    "prato (plate)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "na tigela, ‘in the bowl’, is what makes it açaí na tigela: the bowl is the serving style."
+   ],
+   "notes": [
+    "Feminine: a tigela.",
+    "na = em + a (in the): açaí na tigela = açaí in the bowl."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   },
   {
@@ -4511,6 +4954,64 @@
    ]
   },
   {
+   "id": "acai",
+   "lemma_id": "acai",
+   "form": "açaí",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "açaí; an açaí bowl",
+   "part_of_speech": "noun (masc.)",
+   "audio": "acai.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "acai"
+   ]
+  },
+  {
+   "id": "acais",
+   "lemma_id": "acai",
+   "form": "açaís",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "açaís (bowls or servings of açaí)",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "acais.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "acais"
+   ]
+  },
+  {
    "id": "agua",
    "lemma_id": "agua",
    "form": "água",
@@ -4777,6 +5278,33 @@
    "root_image": "",
    "literal": "",
    "parts": "americana + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "aonde",
+   "lemma_id": "aonde",
+   "form": "aonde",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "where to",
+   "part_of_speech": "interrogative adverb",
+   "audio": "aonde.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -6006,6 +6534,60 @@
    "root_image": "",
    "literal": "",
    "parts": "dia + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "dinheiro",
+   "lemma_id": "dinheiro",
+   "form": "dinheiro",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "money",
+   "part_of_speech": "noun (masc.)",
+   "audio": "dinheiro.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "dinheiros",
+   "lemma_id": "dinheiro",
+   "form": "dinheiros",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "sums of money; funds",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "dinheiros.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several separate piles of notes, each a different sum.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -7622,6 +8204,60 @@
    "accept_also": []
   },
   {
+   "id": "minuto",
+   "lemma_id": "minuto",
+   "form": "minuto",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "minute",
+   "part_of_speech": "noun (masc.)",
+   "audio": "minuto.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "minutos",
+   "lemma_id": "minuto",
+   "form": "minutos",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "minutes",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "minutos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A row of clock faces, each with its second hand sweeping.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "muito",
    "lemma_id": "muito",
    "form": "muito",
@@ -7842,6 +8478,35 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "nos_pron",
+   "lemma_id": "nos_pron",
+   "form": "nós",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "we",
+   "part_of_speech": "pronoun",
+   "audio": "nos_pron.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "nos"
+   ]
   },
   {
    "id": "nova_york",
@@ -8222,6 +8887,143 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "pagar",
+   "lemma_id": "pagar",
+   "form": "pagar",
+   "label": "infinitive · to pay",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 10,
+   "english": "to pay",
+   "part_of_speech": "verb (pagar), infinitive",
+   "audio": "pagar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo, depois de vai: “Você vai pagar.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pag- (pay) + -ar (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after vai: vai pagar, vou pagar, vamos pagar."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "pago",
+   "lemma_id": "pagar",
+   "form": "pago",
+   "label": "eu · I pay",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 10,
+   "english": "I pay",
+   "part_of_speech": "verb (pagar), 1st person",
+   "audio": "pago.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu dou dinheiro por uma coisa.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pag- (pay) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "paga",
+   "lemma_id": "pagar",
+   "form": "paga",
+   "label": "você / ele / ela · pays",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 10,
+   "english": "(you/he/she) pay(s)",
+   "part_of_speech": "verb (pagar), 3rd person",
+   "audio": "paga.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Você, ele ou ela dá dinheiro por uma coisa: “Você paga?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pag- (pay) + -a (3rd-person present, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "pagamos",
+   "lemma_id": "pagar",
+   "form": "pagamos",
+   "label": "nós · we pay",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 10,
+   "english": "we pay",
+   "part_of_speech": "verb (pagar), 1st person plural",
+   "audio": "pagamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pag- (pay) + -amos (we, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "pagam",
+   "lemma_id": "pagar",
+   "form": "pagam",
+   "label": "vocês / eles / elas · pay",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 10,
+   "english": "you all pay; they pay",
+   "part_of_speech": "verb (pagar), 3rd person plural",
+   "audio": "pagam.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pag- (pay) + -am (3rd-person plural)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -9546,6 +10348,35 @@
    "accept_also": []
   },
   {
+   "id": "so",
+   "lemma_id": "so",
+   "form": "só",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "only, just",
+   "part_of_speech": "adverb",
+   "audio": "so.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "so"
+   ]
+  },
+  {
    "id": "tarde",
    "lemma_id": "tarde",
    "form": "tarde",
@@ -9594,6 +10425,60 @@
    "root_image": "",
    "literal": "",
    "parts": "tarde + -s (plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "tempo",
+   "lemma_id": "tempo",
+   "form": "tempo",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "time; weather",
+   "part_of_speech": "noun (masc.)",
+   "audio": "tempo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "tempos",
+   "lemma_id": "tempo",
+   "form": "tempos",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "times; tenses",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "tempos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several clocks showing different times.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -9712,6 +10597,60 @@
     "elas têm",
     "vocês tem"
    ]
+  },
+  {
+   "id": "tigela",
+   "lemma_id": "tigela",
+   "form": "tigela",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "bowl",
+   "part_of_speech": "noun (fem.)",
+   "audio": "tigela.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "tigelas",
+   "lemma_id": "tigela",
+   "form": "tigelas",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 10,
+   "english": "bowls",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "tigelas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A stack of bowls, each one nested in the next.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
   },
   {
    "id": "tres",
@@ -9933,9 +10872,9 @@
    "id": "voce",
    "lemma_id": "voce",
    "form": "você",
-   "label": "",
+   "label": "singular",
    "gender": "",
-   "number": "",
+   "number": "sing",
    "person": "",
    "tense": "",
    "taught": true,
@@ -9954,6 +10893,35 @@
    "parts_meaning": "",
    "origin": "",
    "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "voces",
+   "lemma_id": "voce",
+   "form": "vocês",
+   "label": "plural · you all",
+   "gender": "",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 3,
+   "english": "you all (informal plural)",
+   "part_of_speech": "pronoun (plural)",
+   "audio": "voces.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "That same nod, now across a whole table of people.",
+   "definition_pt": "Várias pessoas com quem eu falo.",
+   "root": "você + -s (plural)",
+   "root_image": "",
+   "literal": "",
+   "parts": "você + -s (plural)",
+   "parts_meaning": "more than one você",
+   "origin": "Plural of você: vossas mercês → vocês. Takes the 3rd-person plural verb: vocês querem, vocês têm.",
+   "notes": [
+    "Pairs with the vocês / eles / elas verb form: vocês querem, vocês têm."
+   ],
    "accept_also": []
   }
  ],
@@ -12124,6 +13092,493 @@
    "tags": [
     "pimsleur",
     "lesson09"
+   ]
+  },
+  {
+   "id": "so_um_pouco",
+   "phrase": "Só um pouco.",
+   "english": "Only a little.",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Só=so#so",
+    "um=um#um",
+    "pouco=pouco#pouco"
+   ],
+   "audio": "so_um_pouco.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Thumb and finger held close, almost touching: just a little.",
+   "root": "só ‘only’ + um pouco ‘a little’",
+   "source_language": "Portuguese",
+   "root_image": "Só um pouco = “Only a little.” A modest answer, as to Você entende português?",
+   "definition_pt": "Digo que é uma quantidade pequena.",
+   "literal": "“Only a little”",
+   "parts": "só + um + pouco",
+   "parts_meaning": "só = only; um = a; pouco = little",
+   "origin": "só in front of um pouco makes it even smaller.",
+   "history": [],
+   "cognates": [
+    "Spanish Solo un poco",
+    "Italian Solo un po’",
+    "French Juste un peu"
+   ],
+   "pt_family": [
+    "um pouco",
+    "muito pouco",
+    "só isso"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "A natural answer to Você fala português? — Só um pouco."
+   ],
+   "accept_also": [
+    "so um pouco"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "voce_nao_vai_pagar",
+   "phrase": "Você não vai pagar.",
+   "english": "You’re not going to pay. / You won’t pay.",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Você=voce#voce",
+    "não=nao#nao",
+    "vai=ir#vai",
+    "pagar=pagar#pagar"
+   ],
+   "audio": "voce_nao_vai_pagar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A host waves away a wallet at the end of the meal, smiling.",
+   "root": "você ‘you’ + não ‘not’ + vai ‘goes’ + pagar ‘to pay’",
+   "source_language": "Portuguese",
+   "root_image": "Você não vai pagar = “You not go to-pay.” Going + infinitive is the near future.",
+   "definition_pt": "Digo que a outra pessoa não vai pagar: eu pago.",
+   "literal": "“You are not going to pay”",
+   "parts": "você + não + vai + pagar",
+   "parts_meaning": "você = you; não = not; vai = goes (is going); pagar = to pay",
+   "origin": "ir + infinitive is Portuguese’s everyday future: vai pagar = is going to pay. The não goes before the form of ir: não vai pagar.",
+   "history": [],
+   "cognates": [
+    "Spanish Usted no va a pagar",
+    "Italian Lei non pagherà",
+    "French Vous n’allez pas payer"
+   ],
+   "pt_family": [
+    "Eu vou pagar",
+    "Nós vamos pagar",
+    "Você paga"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A classic host’s line at a restaurant: Você não vai pagar! = ‘It’s on me!’"
+   ],
+   "notes": [
+    "Compare Você paga (you pay) and Você vai pagar (you’re going to pay)."
+   ],
+   "accept_also": [
+    "voce nao vai pagar"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "eu_vou",
+   "phrase": "Eu vou.",
+   "english": "I’m going. / I will.",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Eu=eu#eu",
+    "vou=ir#vou"
+   ],
+   "audio": "eu_vou.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "One person standing up from the table, already stepping toward the door.",
+   "root": "eu ‘I’ + vou ‘go’",
+   "source_language": "Portuguese",
+   "root_image": "Eu vou = “I go.” The answer to an invitation: I’m coming.",
+   "definition_pt": "Digo que eu saio ou aceito ir.",
+   "literal": "“I go”",
+   "parts": "eu + vou",
+   "parts_meaning": "eu = I; vou = I go",
+   "origin": "vou is the 1st person present of ir. On its own it can mean ‘I’m going’ or ‘I’m in / I’ll do it’.",
+   "history": [],
+   "cognates": [
+    "Spanish Voy",
+    "Italian Vado",
+    "French J’y vais"
+   ],
+   "pt_family": [
+    "Eu vou pagar",
+    "Nós vamos",
+    "Você vai?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "A short, complete answer: Vamos ao restaurante? — Eu vou."
+   ],
+   "accept_also": [
+    "eu vou"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "nao_e_nada",
+   "phrase": "Não é nada.",
+   "english": "It’s nothing. / Never mind.",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Não=nao#nao",
+    "é=ser#e",
+    "nada=nada#nada"
+   ],
+   "audio": "nao_e_nada.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A shrug and a small wave of the hand: nothing to worry about.",
+   "root": "não ‘not’ + é ‘is’ + nada ‘nothing’",
+   "source_language": "Portuguese",
+   "root_image": "Não é nada = “Not is nothing.” The double negative is correct.",
+   "definition_pt": "Digo que não tem importância.",
+   "literal": "“It is not nothing”",
+   "parts": "não + é + nada",
+   "parts_meaning": "não = not; é = is; nada = nothing",
+   "origin": "Portuguese keeps não before the verb and nada after it: Não é nada. Both negatives stay.",
+   "history": [],
+   "cognates": [
+    "Spanish No es nada",
+    "Italian Non è niente",
+    "French Ce n’est rien"
+   ],
+   "pt_family": [
+    "De nada",
+    "Eu não quero nada",
+    "Nada!"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Used to wave off thanks or a small problem: Desculpe! — Não é nada."
+   ],
+   "notes": [
+    "Compare Eu não quero nada: the same não + verb + nada pattern."
+   ],
+   "accept_also": [
+    "nao e nada"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "e_muito_dinheiro",
+   "phrase": "É muito dinheiro.",
+   "english": "It’s a lot of money.",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "É=ser#e",
+    "muito=muito#muito",
+    "dinheiro=dinheiro#dinheiro"
+   ],
+   "audio": "e_muito_dinheiro.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A thick stack of notes on a counter, a hand hesitating over it.",
+   "root": "é ‘is’ + muito ‘a lot’ + dinheiro ‘money’",
+   "source_language": "Portuguese",
+   "root_image": "É muito dinheiro = “Is much money.” The price shock.",
+   "definition_pt": "Digo que o preço é alto.",
+   "literal": "“It is much money”",
+   "parts": "é + muito + dinheiro",
+   "parts_meaning": "é = is; muito = a lot; dinheiro = money",
+   "origin": "muito before a noun means ‘a lot of’. dinheiro is a mass noun, so muito stays singular masculine.",
+   "history": [],
+   "cognates": [
+    "Spanish Es mucho dinero",
+    "Italian È molto denaro",
+    "French C’est beaucoup d’argent"
+   ],
+   "pt_family": [
+    "muito dinheiro",
+    "pouco dinheiro",
+    "É muito pouco",
+    "Custa seis reais"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare É muito pouco: the same frame with the opposite meaning."
+   ],
+   "accept_also": [
+    "e muito dinheiro"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "quanto_tempo_voce_tem",
+   "phrase": "Quanto tempo você tem?",
+   "english": "How much time do you have?",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Quanto=quanto#quanto",
+    "tempo=tempo#tempo",
+    "você=voce#voce",
+    "tem=ter#voce_tem"
+   ],
+   "audio": "quanto_tempo_voce_tem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A person glancing at a wrist, a friend asking how long they can stay.",
+   "root": "quanto ‘how much’ + tempo ‘time’ + você ‘you’ + tem ‘have’",
+   "source_language": "Portuguese",
+   "root_image": "Quanto tempo você tem? = “How-much time you have?” Time as a measurable stretch.",
+   "definition_pt": "Pergunta quanto tempo livre a outra pessoa tem.",
+   "literal": "“How much time do you have?”",
+   "parts": "quanto + tempo + você + tem",
+   "parts_meaning": "quanto = how much; tempo = time; você = you; tem = have",
+   "origin": "quanto agrees with the noun: tempo is masculine singular, so quanto. Same frame as Quanto custa?",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Cuánto tiempo tienes?",
+    "Italian Quanto tempo hai?",
+    "French Tu as combien de temps ?"
+   ],
+   "pt_family": [
+    "Quanto custa?",
+    "Quanto tempo?",
+    "Quantos minutos?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Answer with a number and minutos: Eu tenho oito minutos.",
+    "Quanto tempo! alone is ‘Long time no see!’"
+   ],
+   "accept_also": [
+    "quanto tempo voce tem"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "um_minuto",
+   "phrase": "um minuto",
+   "english": "one minute; just a moment",
+   "part_of_speech": "phrase (noun)",
+   "lesson": 10,
+   "components": [
+    "um=um#um",
+    "minuto=minuto#minuto"
+   ],
+   "audio": "um_minuto.mp3",
+   "photo": "minuto.jpg",
+   "photo_credit": "kyz / CC BY 2.0 / Flickr: https://www.flickr.com/photos/77047514@N00/2729499869",
+   "scene": "A raised index finger: one moment, please.",
+   "root": "um ‘one’ + minuto ‘minute’",
+   "source_language": "Portuguese",
+   "root_image": "um minuto = “one minute”, or the polite ‘just a moment!’",
+   "definition_pt": "Sessenta segundos, ou pouco tempo.",
+   "literal": "“one minute”",
+   "parts": "um + minuto",
+   "parts_meaning": "um = one; minuto = minute",
+   "origin": "um + noun. Both words are masculine.",
+   "history": [],
+   "cognates": [
+    "Spanish un minuto",
+    "Italian un minuto",
+    "French une minute"
+   ],
+   "pt_family": [
+    "oito minutos",
+    "um minutinho (a little minute)",
+    "só um minuto"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Um minuto! also means ‘wait a moment’."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "nos_vamos_ao_restaurante",
+   "phrase": "Nós vamos ao restaurante.",
+   "english": "We’re going to the restaurant.",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Nós=nos_pron#nos_pron",
+    "vamos=ir#vamos",
+    "ao=a_prep#ao",
+    "restaurante=restaurante#o_restaurante"
+   ],
+   "audio": "nos_vamos_ao_restaurante.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A group at the door of a restaurant, one pointing at the menu in the window.",
+   "root": "nós ‘we’ + vamos ‘go’ + ao ‘to the’ + restaurante",
+   "source_language": "Portuguese",
+   "root_image": "Nós vamos ao restaurante = “We go to-the restaurant.” A statement, not an invitation.",
+   "definition_pt": "Digo que um grupo, comigo, vai ao restaurante.",
+   "literal": "“We go to the restaurant”",
+   "parts": "nós + vamos + ao + restaurante",
+   "parts_meaning": "nós = we; vamos = we go; ao = a + o; restaurante = restaurant",
+   "origin": "Adding nós turns the invitation Vamos ao restaurante into the statement ‘we are going’. In speech vamos alone is usually enough.",
+   "history": [],
+   "cognates": [
+    "Spanish Nosotros vamos al restaurante",
+    "Italian Noi andiamo al ristorante",
+    "French Nous allons au restaurant"
+   ],
+   "pt_family": [
+    "Vamos ao restaurante",
+    "Nós vamos pagar",
+    "A gente vai ao restaurante"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare Vamos ao restaurante (Let’s go!) with Nós vamos ao restaurante (We are going)."
+   ],
+   "accept_also": [
+    "nos vamos ao restaurante"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "voce_quer_acai_na_tigela",
+   "phrase": "Você quer açaí na tigela?",
+   "english": "Do you want açaí in a bowl?",
+   "part_of_speech": "phrase",
+   "lesson": 10,
+   "components": [
+    "Você=voce#voce",
+    "quer=querer#voce_quer",
+    "açaí=acai#acai",
+    "na=em#na",
+    "tigela=tigela#tigela"
+   ],
+   "audio": "voce_quer_acai_na_tigela.mp3",
+   "photo": "acai.jpg",
+   "photo_credit": "@rsseattle / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/95869159@N02/13986983819",
+   "scene": "A server holds up a deep purple bowl with a spoon standing in it, eyebrows raised: want one?",
+   "root": "você ‘you’ + quer ‘want’ + açaí + na ‘in the’ + tigela ‘bowl’",
+   "source_language": "Portuguese; Tupi",
+   "root_image": "Você quer açaí na tigela? = “You want açaí in-the bowl?”",
+   "definition_pt": "Pergunta se a outra pessoa quer açaí servido em uma tigela.",
+   "literal": "“You want açaí in the bowl?”",
+   "parts": "você + quer + açaí + na + tigela",
+   "parts_meaning": "você = you; quer = want; açaí = açaí; na = em + a (in the); tigela = bowl",
+   "origin": "na = em + a: the bowl is the style. açaí na tigela is the thick cold dish; the other way to have açaí is as a drink, suco de açaí.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Quieres açaí en un bowl?",
+    "Italian Vuoi l’açaí in ciotola?",
+    "French Tu veux un açaí bowl ?"
+   ],
+   "pt_family": [
+    "Você quer?",
+    "açaí com granola",
+    "Eu quero comer alguma coisa"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A common snack in Rio and São Paulo, especially after the beach or the gym."
+   ],
+   "notes": [
+    "Você quer + noun: the same frame as Você quer um hotel?",
+    "na (em + a) because tigela is feminine."
+   ],
+   "accept_also": [
+    "voce quer acai na tigela"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson10"
+   ]
+  },
+  {
+   "id": "oito_minutos",
+   "phrase": "oito minutos",
+   "english": "eight minutes",
+   "part_of_speech": "phrase (noun)",
+   "lesson": 10,
+   "components": [
+    "oito=oito#oito",
+    "minutos=minuto#minutos"
+   ],
+   "audio": "oito_minutos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Eight tick marks counted off on a clock face.",
+   "root": "oito ‘eight’ + minutos ‘minutes’",
+   "source_language": "Portuguese",
+   "root_image": "oito minutos = “eight minutes”: a number and a plural noun.",
+   "definition_pt": "Oito partes de uma hora.",
+   "literal": "“eight minutes”",
+   "parts": "oito + minutos",
+   "parts_meaning": "oito = eight; minutos = minutes",
+   "origin": "After a number above one the noun is plural: oito minutos, like duas águas, vinte reais.",
+   "history": [],
+   "cognates": [
+    "Spanish ocho minutos",
+    "Italian otto minuti",
+    "French huit minutes"
+   ],
+   "pt_family": [
+    "um minuto",
+    "Quanto tempo você tem?",
+    "oito reais"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Answer to Quanto tempo você tem? — Eu tenho oito minutos."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson10"
    ]
   }
  ],
@@ -14355,6 +15810,362 @@
    "accept_also": [
     "os restaurantes"
    ]
+  },
+  {
+   "id": "so__1",
+   "item_id": "so",
+   "sentence_pt": "___ um pouco.",
+   "answer": "Só",
+   "sentence_en": "Only a little.",
+   "accept_also": [
+    "só",
+    "so"
+   ]
+  },
+  {
+   "id": "so__2",
+   "item_id": "so",
+   "sentence_pt": "Eu tenho ___ oito minutos.",
+   "answer": "só",
+   "sentence_en": "I only have eight minutes.",
+   "accept_also": [
+    "so"
+   ]
+  },
+  {
+   "id": "aonde__1",
+   "item_id": "aonde",
+   "sentence_pt": "___ você vai?",
+   "answer": "Aonde",
+   "sentence_en": "Where are you going?",
+   "accept_also": [
+    "aonde"
+   ]
+  },
+  {
+   "id": "aonde__2",
+   "item_id": "aonde",
+   "sentence_pt": "___?",
+   "answer": "Aonde",
+   "sentence_en": "Where to?",
+   "accept_also": [
+    "aonde"
+   ]
+  },
+  {
+   "id": "nos_pron__1",
+   "item_id": "nos_pron",
+   "sentence_pt": "___ vamos ao hotel.",
+   "answer": "Nós",
+   "sentence_en": "We are going to the hotel.",
+   "accept_also": [
+    "nós",
+    "nos"
+   ]
+  },
+  {
+   "id": "nos_pron__2",
+   "item_id": "nos_pron",
+   "sentence_pt": "___ queremos uma água.",
+   "answer": "Nós",
+   "sentence_en": "We want a water.",
+   "accept_also": [
+    "nós",
+    "nos"
+   ]
+  },
+  {
+   "id": "pagar__1",
+   "item_id": "pagar",
+   "sentence_pt": "Você vai ___.",
+   "answer": "pagar",
+   "sentence_en": "You’re going to pay.",
+   "accept_also": []
+  },
+  {
+   "id": "pagar__2",
+   "item_id": "pagar",
+   "sentence_pt": "Eu vou ___ em dinheiro.",
+   "answer": "pagar",
+   "sentence_en": "I’m going to pay in cash.",
+   "accept_also": []
+  },
+  {
+   "id": "pago__1",
+   "item_id": "pago",
+   "sentence_pt": "Eu ___ em dinheiro.",
+   "answer": "pago",
+   "sentence_en": "I pay in cash.",
+   "accept_also": []
+  },
+  {
+   "id": "paga__1",
+   "item_id": "paga",
+   "sentence_pt": "Você ___ a água?",
+   "answer": "paga",
+   "sentence_en": "Do you pay for the water?",
+   "accept_also": []
+  },
+  {
+   "id": "pagamos__1",
+   "item_id": "pagamos",
+   "sentence_pt": "Nós ___ no restaurante.",
+   "answer": "pagamos",
+   "sentence_en": "We pay at the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "pagam__1",
+   "item_id": "pagam",
+   "sentence_pt": "Eles ___ em dinheiro.",
+   "answer": "pagam",
+   "sentence_en": "They pay in cash.",
+   "accept_also": []
+  },
+  {
+   "id": "dinheiro__1",
+   "item_id": "dinheiro",
+   "sentence_pt": "É muito ___.",
+   "answer": "dinheiro",
+   "sentence_en": "It’s a lot of money.",
+   "accept_also": []
+  },
+  {
+   "id": "dinheiro__2",
+   "item_id": "dinheiro",
+   "sentence_pt": "Eu não tenho ___.",
+   "answer": "dinheiro",
+   "sentence_en": "I don’t have money.",
+   "accept_also": []
+  },
+  {
+   "id": "dinheiros__1",
+   "item_id": "dinheiros",
+   "sentence_pt": "Os ___ estão na carteira.",
+   "answer": "dinheiros",
+   "sentence_en": "The sums of money are in the wallet.",
+   "accept_also": []
+  },
+  {
+   "id": "tempo__1",
+   "item_id": "tempo",
+   "sentence_pt": "Quanto ___ você tem?",
+   "answer": "tempo",
+   "sentence_en": "How much time do you have?",
+   "accept_also": []
+  },
+  {
+   "id": "tempo__2",
+   "item_id": "tempo",
+   "sentence_pt": "Eu não tenho ___.",
+   "answer": "tempo",
+   "sentence_en": "I don’t have time.",
+   "accept_also": []
+  },
+  {
+   "id": "tempos__1",
+   "item_id": "tempos",
+   "sentence_pt": "Em todos os ___.",
+   "answer": "tempos",
+   "sentence_en": "In all times.",
+   "accept_also": []
+  },
+  {
+   "id": "minuto__1",
+   "item_id": "minuto",
+   "sentence_pt": "Um ___, por favor.",
+   "answer": "minuto",
+   "sentence_en": "One minute, please.",
+   "accept_also": []
+  },
+  {
+   "id": "minutos__1",
+   "item_id": "minutos",
+   "sentence_pt": "Eu tenho oito ___.",
+   "answer": "minutos",
+   "sentence_en": "I have eight minutes.",
+   "accept_also": []
+  },
+  {
+   "id": "acai__1",
+   "item_id": "acai",
+   "sentence_pt": "Você quer ___ na tigela?",
+   "answer": "açaí",
+   "sentence_en": "Do you want açaí in a bowl?",
+   "accept_also": [
+    "acai"
+   ]
+  },
+  {
+   "id": "acais__1",
+   "item_id": "acais",
+   "sentence_pt": "Dois ___, por favor.",
+   "answer": "açaís",
+   "sentence_en": "Two açaís, please.",
+   "accept_also": [
+    "acais"
+   ]
+  },
+  {
+   "id": "tigela__1",
+   "item_id": "tigela",
+   "sentence_pt": "Açaí na ___.",
+   "answer": "tigela",
+   "sentence_en": "Açaí in the bowl.",
+   "accept_also": []
+  },
+  {
+   "id": "tigelas__1",
+   "item_id": "tigelas",
+   "sentence_pt": "Duas ___, por favor.",
+   "answer": "tigelas",
+   "sentence_en": "Two bowls, please.",
+   "accept_also": []
+  },
+  {
+   "id": "voces__1",
+   "item_id": "voces",
+   "sentence_pt": "___ querem comer?",
+   "answer": "Vocês",
+   "sentence_en": "Do you all want to eat?",
+   "accept_also": [
+    "vocês"
+   ]
+  },
+  {
+   "id": "voces__2",
+   "item_id": "voces",
+   "sentence_pt": "___ vão ao restaurante?",
+   "answer": "Vocês",
+   "sentence_en": "Are you all going to the restaurant?",
+   "accept_also": [
+    "vocês"
+   ]
+  },
+  {
+   "id": "so_um_pouco__1",
+   "item_id": "so_um_pouco",
+   "sentence_pt": "Você entende português? — ___",
+   "answer": "Só um pouco.",
+   "sentence_en": "Do you understand Portuguese? — Only a little.",
+   "accept_also": [
+    "Só um pouco",
+    "só um pouco",
+    "so um pouco"
+   ]
+  },
+  {
+   "id": "voce_nao_vai_pagar__1",
+   "item_id": "voce_nao_vai_pagar",
+   "sentence_pt": "A conta? ___",
+   "answer": "Você não vai pagar.",
+   "sentence_en": "The bill? You’re not going to pay.",
+   "accept_also": [
+    "Você não vai pagar",
+    "você não vai pagar",
+    "voce nao vai pagar"
+   ]
+  },
+  {
+   "id": "eu_vou__1",
+   "item_id": "eu_vou",
+   "sentence_pt": "Vamos ao restaurante? — ___",
+   "answer": "Eu vou.",
+   "sentence_en": "Shall we go to the restaurant? — I’m going.",
+   "accept_also": [
+    "Eu vou",
+    "eu vou"
+   ]
+  },
+  {
+   "id": "nao_e_nada__1",
+   "item_id": "nao_e_nada",
+   "sentence_pt": "Desculpe! — ___",
+   "answer": "Não é nada.",
+   "sentence_en": "Sorry! — It’s nothing.",
+   "accept_also": [
+    "Não é nada",
+    "não é nada",
+    "nao e nada"
+   ]
+  },
+  {
+   "id": "e_muito_dinheiro__1",
+   "item_id": "e_muito_dinheiro",
+   "sentence_pt": "Custa vinte reais. ___",
+   "answer": "É muito dinheiro.",
+   "sentence_en": "It costs twenty reais. That’s a lot of money.",
+   "accept_also": [
+    "É muito dinheiro",
+    "é muito dinheiro",
+    "e muito dinheiro"
+   ]
+  },
+  {
+   "id": "quanto_tempo_voce_tem__1",
+   "item_id": "quanto_tempo_voce_tem",
+   "sentence_pt": "Com licença, ___",
+   "answer": "Quanto tempo você tem?",
+   "sentence_en": "Excuse me, how much time do you have?",
+   "accept_also": [
+    "Quanto tempo você tem",
+    "quanto tempo você tem",
+    "quanto tempo voce tem"
+   ]
+  },
+  {
+   "id": "um_minuto__1",
+   "item_id": "um_minuto",
+   "sentence_pt": "Quanto tempo você tem? — ___",
+   "answer": "Um minuto.",
+   "sentence_en": "How much time do you have? — One minute.",
+   "accept_also": [
+    "um minuto",
+    "Um minuto"
+   ]
+  },
+  {
+   "id": "nos_vamos_ao_restaurante__1",
+   "item_id": "nos_vamos_ao_restaurante",
+   "sentence_pt": "Onde vocês vão? — ___",
+   "answer": "Nós vamos ao restaurante.",
+   "sentence_en": "Where are you going? — We’re going to the restaurant.",
+   "accept_also": [
+    "Nós vamos ao restaurante",
+    "nós vamos ao restaurante",
+    "nos vamos ao restaurante"
+   ]
+  },
+  {
+   "id": "voce_quer_acai_na_tigela__1",
+   "item_id": "voce_quer_acai_na_tigela",
+   "sentence_pt": "No restaurante: ___",
+   "answer": "Você quer açaí na tigela?",
+   "sentence_en": "At the restaurant: Do you want açaí in a bowl?",
+   "accept_also": [
+    "Você quer açaí na tigela",
+    "você quer açaí na tigela",
+    "voce quer acai na tigela"
+   ]
+  },
+  {
+   "id": "oito_minutos__1",
+   "item_id": "oito_minutos",
+   "sentence_pt": "Quanto tempo você tem? — ___",
+   "answer": "Oito minutos.",
+   "sentence_en": "How much time do you have? — Eight minutes.",
+   "accept_also": [
+    "oito minutos",
+    "Oito minutos"
+   ]
+  },
+  {
+   "id": "oito_minutos__2",
+   "item_id": "oito_minutos",
+   "sentence_pt": "Eu tenho só ___.",
+   "answer": "oito minutos",
+   "sentence_en": "I only have eight minutes.",
+   "accept_also": []
   }
  ],
  "id_map": [
@@ -14908,10 +16719,11 @@
   },
   {
    "id": "nh_banheiro",
-   "title": "nh in banheiro and tenho",
-   "explanation": "nh is a single sound, the palatal [ɲ], like the ny in canyon or Spanish ñ. It is not an n followed by an h. In banheiro it comes straight from Latin balneum → banho; in tenho it comes from Latin tenēo. Banheiro also has the diphthong ei [ej], “ay”, and a soft Portuguese r [ɾ] before the final -o.",
+   "title": "nh in banheiro, dinheiro, and tenho",
+   "explanation": "nh is a single sound, the palatal [ɲ], like the ny in canyon or Spanish ñ. It is not an n followed by an h. In banheiro it comes straight from Latin balneum → banho; in tenho it comes from Latin tenēo. Banheiro also has the diphthong ei [ej], “ay”, and a soft Portuguese r [ɾ] before the final -o. dinheiro has the same nh and ei, and also starts with di, where the d sounds like the j in jeep [dʒ] in Rio and São Paulo: jee-NYAY-roo.",
    "item_ids": [
     "nh_banheiro",
+    "nh_dinheiro",
     "nh_tenho",
     "nh_banheiros"
    ],
@@ -14969,6 +16781,39 @@
     "contraction",
     "crase",
     "diphthong"
+   ]
+  },
+  {
+   "id": "acai_c",
+   "title": "ç in açaí, licença, and c in cinco",
+   "explanation": "ç (c with a cedilla) is always the sound [s], like a plain s. It only appears before a, o and u: açaí, licença. Before e and i an ordinary c already sounds [s]: cinco. So ç, c before i/e, and s are three spellings of one sound. In açaí the accent on í also tells you the stress is on the last syllable: a-ça-Í.",
+   "item_ids": [
+    "ac_acai",
+    "ac_licenca",
+    "ac_cinco"
+   ],
+   "tags": [
+    "ç",
+    "c",
+    "s-sound"
+   ]
+  },
+  {
+   "id": "final_m",
+   "title": "Final -m: um, bom, com, tem, bem, sem (and tempo)",
+   "explanation": "An m at the end of a syllable is not a consonant: it only tells you the vowel before it is nasal. um [ũ], bom [bõ] and com [kõ] are simple nasal vowels. At the end of a word, -em is the nasal diphthong [ẽj̃], which is why tem, bem and sem all rhyme. Inside a word, m before p or b does the same job: tempo [ˈtẽpu] has a nasal vowel and no separate m.",
+   "item_ids": [
+    "fm_um",
+    "fm_bom",
+    "fm_com",
+    "fm_tem",
+    "fm_bem",
+    "fm_sem",
+    "fm_tempo"
+   ],
+   "tags": [
+    "nasal",
+    "final-m"
    ]
   }
  ],
@@ -16040,6 +17885,214 @@
    "note": "a + as, also the clock: às seis.",
    "audio": "as_crase.mp3",
    "sort": 5
+  },
+  {
+   "id": "nh_dinheiro",
+   "contrast_id": "nh_banheiro",
+   "item_id": "dinheiro",
+   "form": "dinheiro",
+   "syllables": "di-nhei-ro",
+   "respelling": "jee-NYAY-roo",
+   "ipa": "[dʒĩˈɲejɾu]",
+   "spelling_highlight": [
+    "d",
+    "nh",
+    "ei"
+   ],
+   "sound_highlight": [
+    "[dʒ]  d before i sounds like j",
+    "[ɲ]  palatal “ny”",
+    "[ej]  “ay” diphthong"
+   ],
+   "note": "“Money.” The d softens before i.",
+   "audio": "dinheiro.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ac_acai",
+   "contrast_id": "acai_c",
+   "item_id": "acai",
+   "form": "açaí",
+   "syllables": "a-ça-í",
+   "respelling": "ah-sah-EE",
+   "ipa": "[asaˈi]",
+   "spelling_highlight": [
+    "ç",
+    "í"
+   ],
+   "sound_highlight": [
+    "[s]  plain s",
+    "[i]  stressed “ee”"
+   ],
+   "note": "“Açaí.” The accent marks the stress on the last syllable.",
+   "audio": "acai.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ac_licenca",
+   "contrast_id": "acai_c",
+   "item_id": "licenca",
+   "form": "licença",
+   "syllables": "li-cen-ça",
+   "respelling": "lee-SEN-sah",
+   "ipa": "[liˈsẽsɐ]",
+   "spelling_highlight": [
+    "c",
+    "ç"
+   ],
+   "sound_highlight": [
+    "[s]  c before e = s",
+    "[s]  ç = s"
+   ],
+   "note": "“Permission.” Two different spellings of [s] in one word.",
+   "audio": "licenca.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ac_cinco",
+   "contrast_id": "acai_c",
+   "item_id": "cinco",
+   "form": "cinco",
+   "syllables": "cin-co",
+   "respelling": "SEEN-koo",
+   "ipa": "[ˈsĩku]",
+   "spelling_highlight": [
+    "c",
+    "c"
+   ],
+   "sound_highlight": [
+    "[s]  c before i = s",
+    "[k]  c before o = k"
+   ],
+   "note": "“Five.” The first c is [s]; the second is [k].",
+   "audio": "cinco.mp3",
+   "sort": 3
+  },
+  {
+   "id": "fm_um",
+   "contrast_id": "final_m",
+   "item_id": "um",
+   "form": "um",
+   "syllables": "um",
+   "respelling": "oon",
+   "ipa": "[ũ]",
+   "spelling_highlight": [
+    "um"
+   ],
+   "sound_highlight": [
+    "[ũ]  nasal “oo”; the m is only the nasal mark"
+   ],
+   "note": "“One / a.” Nasal vowel, no m closing.",
+   "audio": "um.mp3",
+   "sort": 1
+  },
+  {
+   "id": "fm_bom",
+   "contrast_id": "final_m",
+   "item_id": "bom",
+   "form": "bom",
+   "syllables": "bom",
+   "respelling": "bohn",
+   "ipa": "[bõ]",
+   "spelling_highlight": [
+    "om"
+   ],
+   "sound_highlight": [
+    "[õ]  nasal “oh”"
+   ],
+   "note": "“Good.” Nasal vowel, no m.",
+   "audio": "bom.mp3",
+   "sort": 2
+  },
+  {
+   "id": "fm_com",
+   "contrast_id": "final_m",
+   "item_id": "com",
+   "form": "com",
+   "syllables": "com",
+   "respelling": "kohn",
+   "ipa": "[kõ]",
+   "spelling_highlight": [
+    "om"
+   ],
+   "sound_highlight": [
+    "[õ]  nasal “oh”"
+   ],
+   "note": "“With.” Same as bom.",
+   "audio": "com.mp3",
+   "sort": 3
+  },
+  {
+   "id": "fm_tem",
+   "contrast_id": "final_m",
+   "item_id": "voce_tem",
+   "form": "tem",
+   "syllables": "tem",
+   "respelling": "tayn",
+   "ipa": "[tẽj̃]",
+   "spelling_highlight": [
+    "em"
+   ],
+   "sound_highlight": [
+    "[ẽj̃]  nasal “ayn”"
+   ],
+   "note": "3rd person of ter.",
+   "audio": "tem.mp3",
+   "sort": 4
+  },
+  {
+   "id": "fm_bem",
+   "contrast_id": "final_m",
+   "item_id": "bem",
+   "form": "bem",
+   "syllables": "bem",
+   "respelling": "bayn",
+   "ipa": "[bẽj̃]",
+   "spelling_highlight": [
+    "em"
+   ],
+   "sound_highlight": [
+    "[ẽj̃]  nasal “ayn”, rhymes with tem"
+   ],
+   "note": "“Well.”",
+   "audio": "bem.mp3",
+   "sort": 5
+  },
+  {
+   "id": "fm_sem",
+   "contrast_id": "final_m",
+   "item_id": "sem",
+   "form": "sem",
+   "syllables": "sem",
+   "respelling": "sayn",
+   "ipa": "[sẽj̃]",
+   "spelling_highlight": [
+    "em"
+   ],
+   "sound_highlight": [
+    "[ẽj̃]  nasal “ayn”, rhymes with tem"
+   ],
+   "note": "“Without.”",
+   "audio": "sem.mp3",
+   "sort": 6
+  },
+  {
+   "id": "fm_tempo",
+   "contrast_id": "final_m",
+   "item_id": "tempo",
+   "form": "tempo",
+   "syllables": "tem-po",
+   "respelling": "TEN-poo",
+   "ipa": "[ˈtẽpu]",
+   "spelling_highlight": [
+    "em"
+   ],
+   "sound_highlight": [
+    "[ẽ]  nasal vowel; the m is not a separate consonant"
+   ],
+   "note": "“Time.” m before p only nasalizes the vowel.",
+   "audio": "tempo.mp3",
+   "sort": 7
   }
  ],
  "comparisons": [
@@ -16208,6 +18261,33 @@
    "tags": [
     "conjunction",
     "choice"
+   ]
+  },
+  {
+   "id": "ir_futuro",
+   "title": "vai + infinitive (going to) and the present",
+   "explanation": "Portuguese makes the near future with ir + infinitive: Você vai pagar means ‘you are going to pay’. Both parts change in the right way: vai takes the person (vou, vai, vamos, vão) and the second verb stays in the infinitive (pagar). The plain present, Você paga, says ‘you pay’ or ‘you are paying now’. Negatives put não before ir: Você não vai pagar.",
+   "lemma_ids": [
+    "ir",
+    "pagar"
+   ],
+   "tags": [
+    "tense",
+    "future"
+   ]
+  },
+  {
+   "id": "onde_aonde",
+   "title": "onde and aonde",
+   "explanation": "onde asks where something is: Onde fica o hotel? Onde você está? aonde asks where you are going to: Aonde você vai? Aonde vamos? The extra a (to) tells you a movement is involved. Many Brazilians use onde for both in casual speech, but aonde is the correct word with ir and vir.",
+   "lemma_ids": [
+    "onde",
+    "aonde"
+   ],
+   "tags": [
+    "where",
+    "motion",
+    "location"
    ]
   }
  ],
@@ -16516,6 +18596,51 @@
    "form_id": "ou",
    "example_pt": "Quatro ou cinco?",
    "example_en": "Four or five? (one of them)",
+   "sort": 2
+  },
+  {
+   "id": "if_ir",
+   "comparison_id": "ir_futuro",
+   "lemma_id": "ir",
+   "form_id": "vai",
+   "example_pt": "Você vai pagar. Eu vou pagar. Nós vamos pagar.",
+   "example_en": "You are going to pay. I’m going to pay. We’re going to pay. (near future: vai + infinitive)",
+   "sort": 1
+  },
+  {
+   "id": "if_pagar_present",
+   "comparison_id": "ir_futuro",
+   "lemma_id": "pagar",
+   "form_id": "paga",
+   "example_pt": "Você paga a conta.",
+   "example_en": "You pay the bill. (present)",
+   "sort": 2
+  },
+  {
+   "id": "if_pagar_inf",
+   "comparison_id": "ir_futuro",
+   "lemma_id": "pagar",
+   "form_id": "pagar",
+   "example_pt": "Você não vai pagar.",
+   "example_en": "You’re not going to pay. (não goes before vai; pagar stays unchanged)",
+   "sort": 3
+  },
+  {
+   "id": "oa_onde",
+   "comparison_id": "onde_aonde",
+   "lemma_id": "onde",
+   "form_id": "onde",
+   "example_pt": "Onde fica o hotel? Onde você está?",
+   "example_en": "Where is the hotel? Where are you? (location)",
+   "sort": 1
+  },
+  {
+   "id": "oa_aonde",
+   "comparison_id": "onde_aonde",
+   "lemma_id": "aonde",
+   "form_id": "aonde",
+   "example_pt": "Aonde você vai? Aonde vamos?",
+   "example_en": "Where are you going to? Where are we going? (destination)",
    "sort": 2
   }
  ]

@@ -57,3 +57,14 @@ aa_ao,a_ao_crase,ao,ao,ao,ow,[aw],ao,[aw]  “ow” as in cow,a + o. A real diph
 aa_crase,a_ao_crase,a_crase,à,à,ah,[a],à,[a]  same as a; the accent is only on the page,"a + a. The crase is a spelling mark, not a sound.",a_crase.mp3,3
 aa_aos,a_ao_crase,aos,aos,aos,owss,[awʃ],aos,[awʃ]  “ow” + final s,a + os. Plural of ao.,aos.mp3,4
 aa_as,a_ao_crase,as_crase,às,às,ahss,[aʃ],às,[aʃ]  “ah” + final s,"a + as, also the clock: às seis.",as_crase.mp3,5
+nh_dinheiro,nh_banheiro,dinheiro,dinheiro,di-nhei-ro,jee-NYAY-roo,[dʒĩˈɲejɾu],d | nh | ei,[dʒ]  d before i sounds like j | [ɲ]  palatal “ny” | [ej]  “ay” diphthong,“Money.” The d softens before i.,dinheiro.mp3,2
+ac_acai,acai_c,acai,açaí,a-ça-í,ah-sah-EE,[asaˈi],ç | í,[s]  plain s | [i]  stressed “ee”,“Açaí.” The accent marks the stress on the last syllable.,acai.mp3,1
+ac_licenca,acai_c,licenca,licença,li-cen-ça,lee-SEN-sah,[liˈsẽsɐ],c | ç,[s]  c before e = s | [s]  ç = s,“Permission.” Two different spellings of [s] in one word.,licenca.mp3,2
+ac_cinco,acai_c,cinco,cinco,cin-co,SEEN-koo,[ˈsĩku],c | c,[s]  c before i = s | [k]  c before o = k,“Five.” The first c is [s]; the second is [k].,cinco.mp3,3
+fm_um,final_m,um,um,um,oon,[ũ],um,[ũ]  nasal “oo”; the m is only the nasal mark,"“One / a.” Nasal vowel, no m closing.",um.mp3,1
+fm_bom,final_m,bom,bom,bom,bohn,[bõ],om,[õ]  nasal “oh”,"“Good.” Nasal vowel, no m.",bom.mp3,2
+fm_com,final_m,com,com,com,kohn,[kõ],om,[õ]  nasal “oh”,“With.” Same as bom.,com.mp3,3
+fm_tem,final_m,voce_tem,tem,tem,tayn,[tẽj̃],em,[ẽj̃]  nasal “ayn”,3rd person of ter.,tem.mp3,4
+fm_bem,final_m,bem,bem,bem,bayn,[bẽj̃],em,"[ẽj̃]  nasal “ayn”, rhymes with tem",“Well.”,bem.mp3,5
+fm_sem,final_m,sem,sem,sem,sayn,[sẽj̃],em,"[ẽj̃]  nasal “ayn”, rhymes with tem",“Without.”,sem.mp3,6
+fm_tempo,final_m,tempo,tempo,tem-po,TEN-poo,[ˈtẽpu],em,[ẽ]  nasal vowel; the m is not a separate consonant,“Time.” m before p only nasalizes the vowel.,tempo.mp3,7
