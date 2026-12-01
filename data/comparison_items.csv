@@ -33,3 +33,8 @@ an_ao,ao_no,a_prep,ao,Vamos ao hotel. Vamos ao restaurante.,Let’s go to the ho
 an_no,ao_no,em,no,Eu fico no hotel. Estou no restaurante.,I’m staying at the hotel. I’m at the restaurant. (location),2
 eo_e,e_ou,e_and,e_and,Quatro e cinco são nove.,Four and five are nine. (together),1
 eo_ou,e_ou,ou,ou,Quatro ou cinco?,Four or five? (one of them),2
+if_ir,ir_futuro,ir,vai,Você vai pagar. Eu vou pagar. Nós vamos pagar.,You are going to pay. I’m going to pay. We’re going to pay. (near future: vai + infinitive),1
+if_pagar_present,ir_futuro,pagar,paga,Você paga a conta.,You pay the bill. (present),2
+if_pagar_inf,ir_futuro,pagar,pagar,Você não vai pagar.,You’re not going to pay. (não goes before vai; pagar stays unchanged),3
+oa_onde,onde_aonde,onde,onde,Onde fica o hotel? Onde você está?,Where is the hotel? Where are you? (location),1
+oa_aonde,onde_aonde,aonde,aonde,Aonde você vai? Aonde vamos?,Where are you going to? Where are we going? (destination),2

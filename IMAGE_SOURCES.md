@@ -26,6 +26,10 @@ Crops are 800×600 (4:3), JPEG, for consistent prompts and word-page heroes.
 | Eu quero uma água mineral com gelo. (phrase) | `agua_com_gelo.jpg` | StockPhotosforFree.com | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Water Pouring Over Glass of Ice](https://www.flickr.com/photos/79249118@N05/7190209429) (Flickr) |
 | gelo | `gelo.jpg` | nattu | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [What you try, everyday.](https://www.flickr.com/photos/33345813@N00/3165716469) (Flickr) |
 | banheiro | `banheiro.jpg` | Travel Adventures | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Modern Bathroom](https://stocksnap.io/photo/modern-bathroom-F4CZ0LN5OO) (StockSnap) |
+| açaí | `acai.jpg` | @rsseattle | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Açaí bowl at Choice in Maui](https://www.flickr.com/photos/95869159@N02/13986983819) (Flickr); cropped to remove the corner watermark |
+| tigela | `tigela.jpg` | ironheadjane | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Raku Ceramic Bowl](https://www.flickr.com/photos/88995347@N00/4646071226) (Flickr) |
+| dinheiro | `dinheiro.jpg` | Unknown photographer | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Brazilian real banknotes](https://www.rawpixel.com/image/6071294/free-public-domain-cc0-photo) (Rawpixel) |
+| minuto | `minuto.jpg` | kyz | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Swiss precision clock](https://www.flickr.com/photos/77047514@N00/2729499869) (Flickr) |
 | Brasil | `brasil.jpg` | Witneyx | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Cristo Redentor ao entardecer visto do Corcovado](https://commons.wikimedia.org/wiki/File:Cristo_Redentor_ao_entardecer_visto_do_Corcovado_-_Rio_de_Janeiro.png) (Wikimedia Commons) |
 | Nova York | `nova_york.jpg` | dolbinator1000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Metropolis](https://www.flickr.com/photos/126654539@N08/17154092340) (Flickr) |
 

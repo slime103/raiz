@@ -263,3 +263,40 @@ licencas__1,licencas,Eu tenho duas ___.,licenças,I have two permissions.,
 prazeres__1,prazeres,Muitos ___!,prazeres,Many pleasures!,
 os_hoteis__1,os_hoteis,___ ficam lá.,Os hotéis,The hotels are over there.,os hotéis
 os_restaurantes__1,os_restaurantes,___ ficam lá.,Os restaurantes,The restaurants are over there.,os restaurantes
+so__1,so,___ um pouco.,Só,Only a little.,só | so
+so__2,so,Eu tenho ___ oito minutos.,só,I only have eight minutes.,so
+aonde__1,aonde,___ você vai?,Aonde,Where are you going?,aonde
+aonde__2,aonde,___?,Aonde,Where to?,aonde
+nos_pron__1,nos_pron,___ vamos ao hotel.,Nós,We are going to the hotel.,nós | nos
+nos_pron__2,nos_pron,___ queremos uma água.,Nós,We want a water.,nós | nos
+pagar__1,pagar,Você vai ___.,pagar,You’re going to pay.,
+pagar__2,pagar,Eu vou ___ em dinheiro.,pagar,I’m going to pay in cash.,
+pago__1,pago,Eu ___ em dinheiro.,pago,I pay in cash.,
+paga__1,paga,Você ___ a água?,paga,Do you pay for the water?,
+pagamos__1,pagamos,Nós ___ no restaurante.,pagamos,We pay at the restaurant.,
+pagam__1,pagam,Eles ___ em dinheiro.,pagam,They pay in cash.,
+dinheiro__1,dinheiro,É muito ___.,dinheiro,It’s a lot of money.,
+dinheiro__2,dinheiro,Eu não tenho ___.,dinheiro,I don’t have money.,
+dinheiros__1,dinheiros,Os ___ estão na carteira.,dinheiros,The sums of money are in the wallet.,
+tempo__1,tempo,Quanto ___ você tem?,tempo,How much time do you have?,
+tempo__2,tempo,Eu não tenho ___.,tempo,I don’t have time.,
+tempos__1,tempos,Em todos os ___.,tempos,In all times.,
+minuto__1,minuto,"Um ___, por favor.",minuto,"One minute, please.",
+minutos__1,minutos,Eu tenho oito ___.,minutos,I have eight minutes.,
+acai__1,acai,Você quer ___ na tigela?,açaí,Do you want açaí in a bowl?,acai
+acais__1,acais,"Dois ___, por favor.",açaís,"Two açaís, please.",acais
+tigela__1,tigela,Açaí na ___.,tigela,Açaí in the bowl.,
+tigelas__1,tigelas,"Duas ___, por favor.",tigelas,"Two bowls, please.",
+voces__1,voces,___ querem comer?,Vocês,Do you all want to eat?,vocês
+voces__2,voces,___ vão ao restaurante?,Vocês,Are you all going to the restaurant?,vocês
+so_um_pouco__1,so_um_pouco,Você entende português? — ___,Só um pouco.,Do you understand Portuguese? — Only a little.,Só um pouco | só um pouco | so um pouco
+voce_nao_vai_pagar__1,voce_nao_vai_pagar,A conta? ___,Você não vai pagar.,The bill? You’re not going to pay.,Você não vai pagar | você não vai pagar | voce nao vai pagar
+eu_vou__1,eu_vou,Vamos ao restaurante? — ___,Eu vou.,Shall we go to the restaurant? — I’m going.,Eu vou | eu vou
+nao_e_nada__1,nao_e_nada,Desculpe! — ___,Não é nada.,Sorry! — It’s nothing.,Não é nada | não é nada | nao e nada
+e_muito_dinheiro__1,e_muito_dinheiro,Custa vinte reais. ___,É muito dinheiro.,It costs twenty reais. That’s a lot of money.,É muito dinheiro | é muito dinheiro | e muito dinheiro
+quanto_tempo_voce_tem__1,quanto_tempo_voce_tem,"Com licença, ___",Quanto tempo você tem?,"Excuse me, how much time do you have?",Quanto tempo você tem | quanto tempo você tem | quanto tempo voce tem
+um_minuto__1,um_minuto,Quanto tempo você tem? — ___,Um minuto.,How much time do you have? — One minute.,um minuto | Um minuto
+nos_vamos_ao_restaurante__1,nos_vamos_ao_restaurante,Onde vocês vão? — ___,Nós vamos ao restaurante.,Where are you going? — We’re going to the restaurant.,Nós vamos ao restaurante | nós vamos ao restaurante | nos vamos ao restaurante
+voce_quer_acai_na_tigela__1,voce_quer_acai_na_tigela,No restaurante: ___,Você quer açaí na tigela?,At the restaurant: Do you want açaí in a bowl?,Você quer açaí na tigela | você quer açaí na tigela | voce quer acai na tigela
+oito_minutos__1,oito_minutos,Quanto tempo você tem? — ___,Oito minutos.,How much time do you have? — Eight minutes.,oito minutos | Oito minutos
+oito_minutos__2,oito_minutos,Eu tenho só ___.,oito minutos,I only have eight minutes.,
