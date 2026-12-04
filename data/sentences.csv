@@ -300,3 +300,55 @@ nos_vamos_ao_restaurante__1,nos_vamos_ao_restaurante,Onde vocês vão? — ___,N
 voce_quer_acai_na_tigela__1,voce_quer_acai_na_tigela,No restaurante: ___,Você quer açaí na tigela?,At the restaurant: Do you want açaí in a bowl?,Você quer açaí na tigela | você quer açaí na tigela | voce quer acai na tigela
 oito_minutos__1,oito_minutos,Quanto tempo você tem? — ___,Oito minutos.,How much time do you have? — Eight minutes.,oito minutos | Oito minutos
 oito_minutos__2,oito_minutos,Eu tenho só ___.,oito minutos,I only have eight minutes.,
+gostar__1,gostar,Você vai ___ de vitaminas.,gostar,You’re going to like vitamins.,
+gostar__2,gostar,Eu quero ___ do hotel.,gostar,I want to like the hotel.,
+gosto__1,gosto,Eu ___ de comer.,gosto,I like to eat.,
+gosto__2,gosto,Eu não ___ de vitaminas.,gosto,I don’t like vitamins.,
+gosta__1,gosta,Você ___ de vitaminas?,gosta,Do you like vitamins?,
+gosta__2,gosta,Ela ___ de água gelada.,gosta,She likes ice-cold water.,
+gostamos__1,gostamos,Nós ___ de água gelada.,gostamos,We like ice-cold water.,
+gostam__1,gostam,Eles ___ de comer no restaurante.,gostam,They like to eat at the restaurant.,
+vitamina__1,vitamina,"Uma ___ de morango, por favor.",vitamina,"A strawberry smoothie, please.",
+vitamina__2,vitamina,Eu quero uma ___ gelada.,vitamina,I want an ice-cold smoothie.,
+vitaminas__1,vitaminas,"Duas ___, por favor.",vitaminas,"Two smoothies, please.",
+vitaminas__2,vitaminas,Eu não gosto de ___.,vitaminas,I don’t like vitamins.,
+oi__1,oi,"___, tudo bem?",Oi,"Hi, how are you?",oi
+oi__2,oi,"___, bom dia!",Oi,"Hi, good morning!",oi
+porque__1,porque,Por quê? — ___ eu não quero.,Porque,Why? — Because I don’t want to.,porque
+porque__2,porque,Eu não gosto ___ é doce.,porque,I don’t like it because it’s sweet.,
+porque_n__1,porque_n,Eu não sei o ___.,porquê,I don’t know the reason.,porque
+porque_n__2,porque_n,Eu quero saber o ___.,porquê,I want to know the reason.,porque
+porques__1,porques,Ele tem muitos ___.,porquês,He has many whys.,porques
+gelado__1,gelado,Eu quero um suco ___.,gelado,I want an ice-cold juice.,
+gelada__1,gelada,"Uma água ___, por favor.",gelada,"An ice-cold water, please.",
+gelada__2,gelada,A vitamina está ___.,gelada,The smoothie is ice-cold.,
+gelados__1,gelados,"Dois sucos ___, por favor.",gelados,"Two ice-cold juices, please.",
+geladas__1,geladas,"Duas águas ___, por favor.",geladas,"Two ice-cold waters, please.",
+que_tonico__1,que_tonico,Você quer o ___?,quê,You want what?,que
+que_tonico__2,que_tonico,Você não gosta. Por ___?,quê,You don’t like it. Why?,que
+ser__1,ser,Eu quero ___ gentil.,ser,I want to be kind.,
+ser__2,ser,Ele vai ___ brasileiro.,ser,He is going to be Brazilian.,
+ter__1,ter,Você vai ___ tempo?,ter,Are you going to have time?,
+ter__2,ter,Eu quero ___ uma água.,ter,I want to have a water.,
+estar__1,estar,Eu quero ___ no hotel.,estar,I want to be at the hotel.,
+estar__2,estar,Nós vamos ___ no restaurante.,estar,We’re going to be at the restaurant.,
+ficar__1,ficar,Eu vou ___ aqui.,ficar,I’m going to stay here.,
+ficar__2,ficar,Nós queremos ___ no hotel.,ficar,We want to stay at the hotel.,
+saber__1,saber,Eu quero ___ onde fica o hotel.,saber,I want to know where the hotel is.,
+saber__2,saber,Você vai ___ o preço.,saber,You’re going to know the price.,
+entender__1,entender,Eu quero ___ português.,entender,I want to understand Portuguese.,
+entender__2,entender,Você vai ___ tudo.,entender,You’re going to understand everything.,
+querer__1,querer,Eu não vou ___ nada.,querer,I’m not going to want anything.,
+querer__2,querer,Você vai ___ uma vitamina?,querer,Are you going to want a smoothie?,
+ir__1,ir,Eu quero ___ ao restaurante.,ir,I want to go to the restaurant.,
+ir__2,ir,Nós queremos ___ ao hotel.,ir,We want to go to the hotel.,
+custar__1,custar,Quanto vai ___?,custar,How much will it cost?,
+custar__2,custar,Duas águas vão ___ seis reais.,custar,Two waters are going to cost six reais.,
+eu_nao_gosto_de_vitaminas__1,eu_nao_gosto_de_vitaminas,Uma vitamina? — ___,Eu não gosto de vitaminas.,A smoothie? — I don’t like vitamins.,Eu não gosto de vitaminas | eu não gosto de vitaminas | eu nao gosto de vitaminas
+eu_gosto_de_comer__1,eu_gosto_de_comer,Você gosta de comer? — ___,Eu gosto de comer.,Do you like eating? — I like eating.,Eu gosto de comer | eu gosto de comer
+duas_vitaminas_nao_custam_nada__1,duas_vitaminas_nao_custam_nada,Quanto custam duas vitaminas? — ___,Duas vitaminas não custam nada.,How much do two smoothies cost? — Two smoothies cost nothing.,Duas vitaminas não custam nada | duas vitaminas não custam nada | duas vitaminas nao custam nada
+de_nada__1,de_nada,Obrigado! — ___,De nada.,Thank you! — You’re welcome.,De nada | de nada
+de_nada__2,de_nada,Obrigada pela água! — ___,De nada.,Thanks for the water! — You’re welcome.,De nada | de nada
+por_que__1,por_que,Eu não gosto de vitaminas. — ___,Por quê?,I don’t like vitamins. — Why?,Por quê | por quê | por que | por que?
+agua_gelada__1,agua_gelada,"Eu quero uma ___, por favor.",água gelada,"I want an ice-cold water, please.",agua gelada
+agua_gelada__2,agua_gelada,"No restaurante: ___, por favor.",água gelada,"At the restaurant: ice-cold water, please.",agua gelada

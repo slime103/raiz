@@ -68,3 +68,16 @@ fm_tem,final_m,voce_tem,tem,tem,tayn,[tẽj̃],em,[ẽj̃]  nasal “ayn”,3rd 
 fm_bem,final_m,bem,bem,bem,bayn,[bẽj̃],em,"[ẽj̃]  nasal “ayn”, rhymes with tem",“Well.”,bem.mp3,5
 fm_sem,final_m,sem,sem,sem,sayn,[sẽj̃],em,"[ẽj̃]  nasal “ayn”, rhymes with tem",“Without.”,sem.mp3,6
 fm_tempo,final_m,tempo,tempo,tem-po,TEN-poo,[ˈtẽpu],em,[ẽ]  nasal vowel; the m is not a separate consonant,“Time.” m before p only nasalizes the vowel.,tempo.mp3,7
+qk_que,que_ke,que,que,que,kee,[ki],e,[i]  unstressed e sounds like “ee”,“What.” Inside a sentence: o que é isso?,que.mp3,1
+qk_que_ton,que_ke,que_tonico,quê,quê,kay,[ke],ê,"[e]  closed “ay”, no glide; the circumflex marks the stress","“What?” at the end of a sentence, and in Por quê?",que_tonico.mp3,2
+qk_voce,que_ke,voce,você,vo-cê,voh-SAY,[voˈse],ê,[e]  the same closed “ay” as quê,The circumflex ê is always stressed and closed.,voce.mp3,3
+qk_e,que_ke,e,é,é,eh,[ɛ],é,"[ɛ]  open “eh” (the acute accent), not the same as ê","“Is.” The acute accent is open, the circumflex is closed.",e.mp3,4
+oi_oi,oi_dois_oito,oi,oi,oi,oy,[oj],oi,"[oj]  “oy” diphthong, like boy",“Hi.” One syllable.,oi.mp3,1
+oi_dois,oi_dois_oito,dois,dois,dois,doys,[dojs],oi | s,"[oj]  “oy” diphthong | [s]  s in São Paulo, sh in Rio",“Two.” The same oi.,dois.mp3,2
+oi_oito,oi_dois_oito,oito,oito,oi-to,OY-too,[ˈojtu],oi,[oj]  “oy” diphthong,“Eight.” oi + to.,oito.mp3,3
+oi_noite,oi_dois_oito,noite,noite,noi-te,NOY-chee,[ˈnojtʃi],oi | t,[oj]  “oy” diphthong | [tʃ]  t before i sounds like ch,“Night.” The t softens before i.,noite.mp3,4
+gg_gostar,g_gostar_gelo,gostar,gostar,gos-tar,gohs-TAR,[gosˈtaɾ],g,"[g]  hard g before o, like go","“To like.” Final r is light; s before t is s in São Paulo, sh in Rio.",gostar.mp3,1
+gg_obrigado,g_gostar_gelo,obrigado,obrigado,o-bri-ga-do,oh-bree-GAH-doo,[obɾiˈgadu],g,[g]  hard g before a,“Thank you.” Hard g before a.,obrigado.mp3,2
+gg_gelo,g_gostar_gelo,gelo,gelo,ge-lo,ZHEH-loo,[ˈʒelu],g,"[ʒ]  soft g before e, like the s in measure",“Ice.” Soft g before e.,gelo.mp3,3
+gg_gelada,g_gostar_gelo,gelada,gelada,ge-la-da,zheh-LAH-dah,[ʒeˈladɐ],g,[ʒ]  soft g before e,“Ice-cold (fem.).” Same g as gelo.,gelada.mp3,4
+gg_gentil,g_gostar_gelo,gentil,gentil,gen-til,zhen-CHEEW,[ʒẽˈtʃiw],g | t,[ʒ]  soft g before e | [tʃ]  t before i sounds like ch,“Kind.” Soft g before e; ending -il sounds like -eew.,gentil.mp3,5

@@ -38,3 +38,11 @@ if_pagar_present,ir_futuro,pagar,paga,Você paga a conta.,You pay the bill. (pre
 if_pagar_inf,ir_futuro,pagar,pagar,Você não vai pagar.,You’re not going to pay. (não goes before vai; pagar stays unchanged),3
 oa_onde,onde_aonde,onde,onde,Onde fica o hotel? Onde você está?,Where is the hotel? Where are you? (location),1
 oa_aonde,onde_aonde,aonde,aonde,Aonde você vai? Aonde vamos?,Where are you going to? Where are we going? (destination),2
+pq_por,por_que_porque,por,por,Por que você não gosta de vitaminas?,"Why don’t you like vitamins? (por que: two words, asks inside a sentence)",1
+pq_que,por_que_porque,que,que_tonico,Eu não gosto de vitaminas. Por quê?,I don’t like vitamins. Why? (por quê: accent on the last word),2
+pq_porque,por_que_porque,porque,porque,Porque é doce.,"Because it’s sweet. (porque: one word, the answer)",3
+pq_porque_n,por_que_porque,porque_n,porque_n,Eu não sei o porquê.,"I don’t know the reason. (porquê: a noun, ‘the why’)",4
+gq_gostar,gostar_querer,gostar,gosto,Eu gosto de comer. Eu gosto do hotel.,"I like eating. I like the hotel. (gostar + de, de joins the article)",1
+gq_querer,gostar_querer,querer,eu_quero,Eu quero comer. Eu quero um hotel.,"I want to eat. I want a hotel. (querer, no de)",2
+gg_gelo,gelo_gelado,gelo,gelo,Eu quero uma água com gelo.,"I want a water with ice. (gelo: the noun, ice cubes in the glass)",1
+gg_gelado,gelo_gelado,gelado,gelada,Eu quero uma água gelada.,I want an ice-cold water. (gelada agrees with água),2
