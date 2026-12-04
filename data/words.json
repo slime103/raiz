@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "864f3f07e9",
+ "data_hash": "ca0bdf75e7",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -1963,6 +1963,60 @@
    ]
   },
   {
+   "id": "gelado",
+   "headword": "gelado",
+   "word_type": "adjective",
+   "english": "ice-cold, cold; frozen",
+   "part_of_speech": "adjective",
+   "lesson": 11,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A glass sweating in a warm hand, droplets running down the sides.",
+   "root": "Latin gelātus ‘frozen’ (past participle of gelāre, from gelū ‘frost’)",
+   "source_language": "Latin",
+   "root_image": "Latin gelāre = to freeze; gelātus = frozen. Gelado is what has been brought to the edge of ice.",
+   "definition_pt": "Muito frio: “água gelada”, “cerveja gelada”.",
+   "literal": "“frozen”",
+   "parts": "gel- (freeze) + -ado (-ed)",
+   "parts_meaning": "gelāre = to freeze; -ado = past participle “-ed”",
+   "origin": "Latin gelātus → Portuguese gelado, from the same root as gelo (ice). The -ado ending is the same as in obrigado.",
+   "history": [
+    "English link: gelātus gives English gelato and gelatin (‘frozen, set’), jelly and congeal."
+   ],
+   "cognates": [
+    "English gelato, gelatin, jelly, congeal",
+    "Spanish helado (ice cream; ice-cold)",
+    "Italian gelato (ice cream)",
+    "French gelé (frozen)"
+   ],
+   "pt_family": [
+    "gelo (ice)",
+    "gelar (to freeze)",
+    "geladeira (refrigerator)",
+    "gelada (a cold beer, slang)",
+    "bem gelada (very cold)"
+   ],
+   "synonyms": [
+    "muito frio"
+   ],
+   "antonyms": [
+    "quente (hot)"
+   ],
+   "culture": [
+    "Brazilians like drinks bem gelados: água bem gelada, cerveja gelada. In Portugal um gelado is an ice cream; in Brazil you say sorvete or picolé."
+   ],
+   "notes": [
+    "Agrees with the noun: água gelada (fem.), suco gelado (masc.), águas geladas (plural).",
+    "gelo is the noun ice and never changes; gelado is the adjective ice-cold: água com gelo / água gelada.",
+    "estar gelado = to be ice-cold (hands, feet, drinks)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
    "id": "gelo",
    "headword": "gelo",
    "word_type": "inanimate_noun",
@@ -2063,6 +2117,60 @@
    "tags": [
     "pimsleur",
     "lesson04"
+   ]
+  },
+  {
+   "id": "gostar",
+   "headword": "gostar",
+   "word_type": "verb",
+   "english": "to like",
+   "part_of_speech": "verb (regular -ar; always with de)",
+   "lesson": 11,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A satisfied nod over a clean plate, one hand resting on the heart: yes, I like this.",
+   "root": "Latin gustāre ‘to taste’ (from gustus ‘taste’)",
+   "source_language": "Latin",
+   "root_image": "Latin gustāre = to taste, to try by mouth. What you like is what tastes good to you.",
+   "definition_pt": "Achar bom, sentir prazer com alguma coisa: “Eu gosto de comer.”",
+   "literal": "“to taste” → “to like”",
+   "parts": "gost- (taste, like) + -ar (infinitive)",
+   "parts_meaning": "gustāre = to taste",
+   "origin": "Latin gustāre → Portuguese gostar (the u softened to o). The meaning moved from ‘taste’ to ‘like’; the noun gosto still means both taste and liking. Regular -ar verb: gosto, gosta, gostamos, gostam.",
+   "history": [
+    "English link: gustāre gave English gusto (through Italian), disgust (‘dis-taste’), gustatory and ragout (‘revive the taste’, through French)."
+   ],
+   "cognates": [
+    "English gusto, disgust, gustatory",
+    "Spanish gustar (works the other way round: me gusta)",
+    "Italian gustare (to taste)",
+    "French goûter (to taste; un goûter is a snack)"
+   ],
+   "pt_family": [
+    "gosto (taste; I like)",
+    "gostoso (tasty, delicious)",
+    "desgosto (grief, displeasure)",
+    "gosto de você (I like you)"
+   ],
+   "synonyms": [
+    "adorar (to love, adore)",
+    "curtir (to enjoy, casual)"
+   ],
+   "antonyms": [
+    "odiar (to hate)",
+    "não gostar (to dislike)"
+   ],
+   "culture": [],
+   "notes": [
+    "gostar always takes de before the thing liked: gostar de comer, gostar de vitaminas. Never gostar + noun alone.",
+    "de joins the article: gosto do hotel, gosto da água, gosto dos pães.",
+    "gostar de = ‘like’, querer = ‘want’: Eu gosto de comer (I like eating) vs Eu quero comer (I want to eat).",
+    "The person who likes is the subject (Eu gosto), unlike Spanish me gusta."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
    ]
   },
   {
@@ -3071,6 +3179,60 @@
    ]
   },
   {
+   "id": "oi",
+   "headword": "oi",
+   "word_type": "interjection",
+   "english": "hi, hello",
+   "part_of_speech": "interjection (informal greeting)",
+   "lesson": 11,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A quick wave across a room, eyebrows up and a smile: hi!",
+   "root": "Brazilian Portuguese exclamation; origin uncertain (a short calling-out sound)",
+   "source_language": "Portuguese",
+   "root_image": "oi = the simplest greeting: a short call and a smile. No longer word behind it, just a friendly sound.",
+   "definition_pt": "Cumprimento informal, usado ao chegar ou ao encontrar alguém.",
+   "literal": "“hi”",
+   "parts": "single word",
+   "parts_meaning": "interjection",
+   "origin": "A short exclamation, not built from a longer Latin word. In Brazil oi is the everyday informal hello at any time of day; in Portugal it is mostly a call for attention (‘hey!’), and olá is used for hello.",
+   "history": [
+    "English link: English hi and hey are the same kind of word: short, old calls with no longer source word behind them."
+   ],
+   "cognates": [
+    "English hi, hey (same job)",
+    "Spanish hola",
+    "French salut",
+    "Italian ciao"
+   ],
+   "pt_family": [
+    "olá (hello, a bit more formal)",
+    "Oi, tudo bem?",
+    "tchau (bye)",
+    "bom dia, boa tarde, boa noite"
+   ],
+   "synonyms": [
+    "olá",
+    "e aí (casual, ‘what’s up’)"
+   ],
+   "antonyms": [
+    "tchau (bye)"
+   ],
+   "culture": [
+    "Oi is the default hello among friends, coworkers and even shop staff in Brazil. It is often followed by tudo bem? (Oi, tudo bem?). More formal greetings: bom dia, boa tarde, boa noite."
+   ],
+   "notes": [
+    "One syllable, like English ‘oy’ [oj].",
+    "Said with rising intonation, Oi? can also mean ‘Sorry, what?’ or ‘Yes?’ when someone calls you.",
+    "Same diphthong as in dois, oito and noite."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
    "id": "oito",
    "headword": "oito",
    "word_type": "number",
@@ -3389,6 +3551,105 @@
    ]
   },
   {
+   "id": "porque",
+   "headword": "porque",
+   "word_type": "conjunction",
+   "english": "because",
+   "part_of_speech": "conjunction",
+   "lesson": 11,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A raised finger and a pause, then the explanation begins: because…",
+   "root": "por ‘for, by’ + que ‘that, what’",
+   "source_language": "Portuguese",
+   "root_image": "porque = “for-what”: the answer that gives the reason.",
+   "definition_pt": "Introduz a razão ou a causa: “Não gosto, porque é doce.”",
+   "literal": "“for that”",
+   "parts": "por (for) + que (that)",
+   "parts_meaning": "por = for; que = that",
+   "origin": "por + que fused into one word when it gives the reason (the answer). When it asks for the reason it stays two words: por que.",
+   "history": [
+    "English link: English because is by + cause (‘by reason of’), the same idea as por + que: ‘for-that’."
+   ],
+   "cognates": [
+    "English because (same idea)",
+    "Spanish porque (por qué asks)",
+    "Italian perché",
+    "French parce que"
+   ],
+   "pt_family": [
+    "por que (why, two words)",
+    "por quê (why, at the end)",
+    "porquê (the reason, a noun)",
+    "pois (since)"
+   ],
+   "synonyms": [
+    "pois",
+    "já que (since)"
+   ],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "porque, one word, no accent, answers: Porque eu não gosto.",
+    "Compare the other three look-alikes: por que? (why, in a question), por quê? (why, last word) and porquê (a noun, ‘the reason’). See the comparison on the page."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
+   "id": "porque_n",
+   "headword": "porquê",
+   "word_type": "inanimate_noun",
+   "english": "the reason, the why",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 11,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A single question mark hanging over a closed door: the reason nobody has explained yet.",
+   "root": "por ‘for’ + quê ‘what’, turned into a noun",
+   "source_language": "Portuguese",
+   "root_image": "porquê = “the for-what”: por quê used as a noun, a thing you can know or not know.",
+   "definition_pt": "A razão ou a causa de uma coisa: “Eu não sei o porquê.”",
+   "literal": "“the why”",
+   "parts": "por (for) + quê (what)",
+   "parts_meaning": "por = for; quê = what",
+   "origin": "por quê (why) used as a noun after an article: o porquê. It keeps the accent because the stressed ê is at the end of the word.",
+   "history": [
+    "English link: English makes nouns from question words too: ‘the whys and wherefores’, ‘the whats and hows’."
+   ],
+   "cognates": [
+    "Spanish el porqué (noun)",
+    "Italian il perché (noun)",
+    "French le pourquoi (noun)"
+   ],
+   "pt_family": [
+    "por que",
+    "por quê",
+    "porque",
+    "o motivo (the reason)",
+    "a razão (the reason)"
+   ],
+   "synonyms": [
+    "o motivo",
+    "a razão"
+   ],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Masculine: o porquê. Plural: os porquês.",
+    "Needs an article or other determiner: Eu não sei o porquê.",
+    "Don’t confuse it with porque (because), which answers a question."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
    "id": "portugues",
    "headword": "português",
    "word_type": "inanimate_noun",
@@ -3651,7 +3912,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "Learn o que as a pair: O que é isso? The bare que also means ‘that’ in other constructions, but the question you want first is o que. Sounds like “kee” [ki], not like quem."
+    "Learn o que as a pair: O que é isso? The bare que also means ‘that’ in other constructions, but the question you want first is o que. Sounds like “kee” [ki], not like quem.",
+    "The stressed form at the end of a sentence is quê (with a circumflex): Você quer o quê? Por quê? See the contrast que and quê."
    ],
    "tags": [
     "pimsleur",
@@ -4753,6 +5015,58 @@
    "tags": [
     "number",
     "lesson08"
+   ]
+  },
+  {
+   "id": "vitamina",
+   "headword": "vitamina",
+   "word_type": "inanimate_noun",
+   "english": "vitamin; fruit-and-milk smoothie",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 11,
+   "is_object": true,
+   "photo": "vitamina.jpg",
+   "photo_credit": "UniversityBlogSpot / CC BY 2.0 / Flickr: https://www.flickr.com/photos/90617638@N04/8356193238",
+   "scene": "A tall glass of frothy pink blended fruit, a strawberry on the rim and a straw leaning in.",
+   "root": "Latin vīta ‘life’ + amine (coined as ‘vitamine’, 1912)",
+   "source_language": "Latin",
+   "root_image": "Latin vīta = life. A vitamin is a ‘vital amine’: a small substance the body needs to stay alive.",
+   "definition_pt": "Bebida de fruta batida com leite. Também a substância de que o corpo precisa: “vitamina C”.",
+   "literal": "“life-amine”",
+   "parts": "vit- (life) + amina (amine) + -a",
+   "parts_meaning": "vīta = life; amine = a chemical family",
+   "origin": "The Polish chemist Casimir Funk coined ‘vitamine’ in 1912 from Latin vīta + amine; the final e was dropped later in English, but Portuguese kept vitamina. In Brazil, juice bars use the same word for a drink: fruit blended with milk, sugar and ice.",
+   "history": [
+    "English link: vīta is behind English vital, vitality, vitamin, viable (through French vie) and curriculum vitae (‘course of life’)."
+   ],
+   "cognates": [
+    "English vitamin, vital, vitality",
+    "Spanish vitamina",
+    "French vitamine",
+    "Italian vitamina"
+   ],
+   "pt_family": [
+    "vida (life)",
+    "vital (vital)",
+    "vitamínico (vitamin-rich)",
+    "vitamina de banana, de abacate, de mamão",
+    "suco (juice)"
+   ],
+   "synonyms": [
+    "batida (blended drink; also a cocktail)"
+   ],
+   "antonyms": [],
+   "culture": [
+    "At a Brazilian lanchonete or casa de suco you can order a vitamina de banana, de abacate (avocado) or de mamão (papaya): fruit blended with milk, sugar and often ice. A suco is thinner, just fruit and water."
+   ],
+   "notes": [
+    "Feminine: a vitamina, duas vitaminas.",
+    "In Brazil the word has two meanings: the nutrient (vitamina C) and the blended fruit-and-milk drink.",
+    "Plural: vitaminas."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
    ]
   },
   {
@@ -6103,6 +6417,35 @@
    "accept_also": []
   },
   {
+   "id": "custar",
+   "lemma_id": "custar",
+   "form": "custar",
+   "label": "infinitive · to cost",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 9,
+   "english": "to cost",
+   "part_of_speech": "verb (custar), infinitive",
+   "audio": "custar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Quanto vai custar?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "cust- + -ar",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Regular -ar verb: custo, custa, custamos, custam. Usually in the 3rd person: custa, custam."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "custo",
    "lemma_id": "custar",
    "form": "custo",
@@ -7003,6 +7346,35 @@
    "accept_also": []
   },
   {
+   "id": "entender",
+   "lemma_id": "entender",
+   "form": "entender",
+   "label": "infinitive · to understand",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 1,
+   "english": "to understand",
+   "part_of_speech": "verb (entender), infinitive",
+   "audio": "entender.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu quero entender português.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "entend- + -er",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Regular -er verb: entendo, entende, entendemos, entendem."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "entendo",
    "lemma_id": "entender",
    "form": "entendo",
@@ -7135,6 +7507,35 @@
    "parts_meaning": "",
    "origin": "",
    "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "estar",
+   "lemma_id": "estar",
+   "form": "estar",
+   "label": "infinitive · to be",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 4,
+   "english": "to be (state, location)",
+   "part_of_speech": "verb (estar), infinitive",
+   "audio": "estar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu quero estar no hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "est- + -ar",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Used for states and places: estou, está, estamos, estão. Compare ser."
+   ],
    "accept_also": []
   },
   {
@@ -7331,6 +7732,35 @@
    "accept_also": []
   },
   {
+   "id": "ficar",
+   "lemma_id": "ficar",
+   "form": "ficar",
+   "label": "infinitive · to stay",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 4,
+   "english": "to stay; to be located",
+   "part_of_speech": "verb (ficar), infinitive",
+   "audio": "ficar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu vou ficar aqui.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "fic- + -ar",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. ficar = to stay (Eu vou ficar aqui) and to be located (O hotel fica na rua…)."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "fico",
    "lemma_id": "ficar",
    "form": "fico",
@@ -7433,6 +7863,116 @@
    "root_image": "",
    "literal": "",
    "parts": "fic- (fix, stay) + -am (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "gelado",
+   "lemma_id": "gelado",
+   "form": "gelado",
+   "label": "masculine",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "ice-cold (masc.)",
+   "part_of_speech": "adjective (masc.)",
+   "audio": "gelado.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "gelada",
+   "lemma_id": "gelado",
+   "form": "gelada",
+   "label": "feminine",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "ice-cold (fem.)",
+   "part_of_speech": "adjective (fem.)",
+   "audio": "gelada.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Muito fria, para um nome feminino: “água gelada”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gel- (freeze) + -ada (feminine -ed)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Goes with feminine nouns: água gelada, cerveja gelada."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "gelados",
+   "lemma_id": "gelado",
+   "form": "gelados",
+   "label": "masculine plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "ice-cold (masc. plural)",
+   "part_of_speech": "adjective (masc. plural)",
+   "audio": "gelados.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "geladas",
+   "lemma_id": "gelado",
+   "form": "geladas",
+   "label": "feminine plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "ice-cold (fem. plural)",
+   "part_of_speech": "adjective (fem. plural)",
+   "audio": "geladas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Two glasses, both beaded with droplets.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -7547,6 +8087,147 @@
    "accept_also": []
   },
   {
+   "id": "gostar",
+   "lemma_id": "gostar",
+   "form": "gostar",
+   "label": "infinitive · to like",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 11,
+   "english": "to like",
+   "part_of_speech": "verb (gostar), infinitive",
+   "audio": "gostar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo, depois de vai, quero, vamos: “Você vai gostar de vitaminas.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gost- (like) + -ar (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb: vou gostar, quero gostar. Always followed by de."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "gosto",
+   "lemma_id": "gostar",
+   "form": "gosto",
+   "label": "eu · I like",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 11,
+   "english": "I like",
+   "part_of_speech": "verb (gostar), 1st person",
+   "audio": "gosto.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "O que eu sinto quando uma coisa me agrada: “Eu gosto de comer.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gost- (like) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Always gosto de + thing: Eu gosto de comer. The noun gosto (taste) is spelled the same."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "gosta",
+   "lemma_id": "gostar",
+   "form": "gosta",
+   "label": "você / ele / ela · likes",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 11,
+   "english": "(you/he/she) like(s)",
+   "part_of_speech": "verb (gostar), 3rd person",
+   "audio": "gosta.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Você, ele ou ela acha bom: “Você gosta de vitaminas?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gost- (like) + -a (3rd-person present, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Gosta de: Você gosta de comer? Ele gosta do hotel."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "gostamos",
+   "lemma_id": "gostar",
+   "form": "gostamos",
+   "label": "nós · we like",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 11,
+   "english": "we like",
+   "part_of_speech": "verb (gostar), 1st person plural",
+   "audio": "gostamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gost- (like) + -amos (we, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "gostam",
+   "lemma_id": "gostar",
+   "form": "gostam",
+   "label": "vocês / eles / elas · like",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 11,
+   "english": "you all like; they like",
+   "part_of_speech": "verb (gostar), 3rd person plural",
+   "audio": "gostam.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "gost- (like) + -am (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "o_hotel",
    "lemma_id": "hotel",
    "form": "o hotel",
@@ -7627,6 +8308,35 @@
    "parts_meaning": "",
    "origin": "",
    "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "ir",
+   "lemma_id": "ir",
+   "form": "ir",
+   "label": "infinitive · to go",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 2,
+   "english": "to go",
+   "part_of_speech": "verb (ir), infinitive",
+   "audio": "ir.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu quero ir ao restaurante.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "ir (irregular)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Irregular: vou, vai, vamos, vão. Used with an infinitive for the near future: vai pagar."
+   ],
    "accept_also": []
   },
   {
@@ -8785,6 +9495,33 @@
    "accept_also": []
   },
   {
+   "id": "oi",
+   "lemma_id": "oi",
+   "form": "oi",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "hi, hello",
+   "part_of_speech": "interjection",
+   "audio": "oi.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "oito",
    "lemma_id": "oito",
    "form": "oito",
@@ -9109,6 +9846,91 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "porque",
+   "lemma_id": "porque",
+   "form": "porque",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "because",
+   "part_of_speech": "conjunction",
+   "audio": "porque.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "porque_n",
+   "lemma_id": "porque_n",
+   "form": "porquê",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "the reason, the why",
+   "part_of_speech": "noun (masc.)",
+   "audio": "porque_n.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "porque"
+   ]
+  },
+  {
+   "id": "porques",
+   "lemma_id": "porque_n",
+   "form": "porquês",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "the reasons, the whys",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "porques.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A row of question marks, each tied to its own reason.",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "porques"
+   ]
   },
   {
    "id": "portugues",
@@ -9438,7 +10260,7 @@
    "id": "que",
    "lemma_id": "que",
    "form": "que",
-   "label": "",
+   "label": "unstressed · what",
    "gender": "",
    "number": "",
    "person": "",
@@ -9460,6 +10282,39 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "que_tonico",
+   "lemma_id": "que",
+   "form": "quê",
+   "label": "stressed · what? (at the end)",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "what? (stressed form, at the end of a sentence)",
+   "part_of_speech": "interrogative pronoun (stressed)",
+   "audio": "que_tonico.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "A forma acentuada de que, no fim da frase: “Você quer o quê?”, “Por quê?”",
+   "root": "Latin quid ‘what’ (stressed form)",
+   "root_image": "The same Latin quid, but now carrying the stress at the end of the sentence, so it is written with a circumflex.",
+   "literal": "",
+   "parts": "qu- + ê (stressed e)",
+   "parts_meaning": "ê = a stressed, closed e",
+   "origin": "que is unstressed inside a sentence and sounds [ki]. At the end of a sentence it carries the stress, so it is written quê and sounds [ke]: closed ‘ay’ without the glide.",
+   "notes": [
+    "Used at the end or on its own: Você quer o quê?",
+    "Por quê? (why?)",
+    "See the contrast que and quê, ê and é."
+   ],
+   "accept_also": [
+    "que"
+   ]
   },
   {
    "id": "queijo",
@@ -9540,6 +10395,35 @@
    "parts_meaning": "",
    "origin": "",
    "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "querer",
+   "lemma_id": "querer",
+   "form": "querer",
+   "label": "infinitive · to want",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 6,
+   "english": "to want",
+   "part_of_speech": "verb (querer), infinitive",
+   "audio": "querer.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu não vou querer nada.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "quer- + -er",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Irregular: eu quero, você quer, nós queremos, vocês querem. Compare gostar de (to like)."
+   ],
    "accept_also": []
   },
   {
@@ -9793,6 +10677,35 @@
    "parts_meaning": "",
    "origin": "",
    "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "saber",
+   "lemma_id": "saber",
+   "form": "saber",
+   "label": "infinitive · to know",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 5,
+   "english": "to know (a fact)",
+   "part_of_speech": "verb (saber), infinitive",
+   "audio": "saber.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu quero saber onde fica o hotel.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "sab- + -er",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Irregular in the eu form (eu sei). saber = to know a fact or how to; for people, Portuguese uses conhecer."
+   ],
    "accept_also": []
   },
   {
@@ -10068,6 +10981,35 @@
    "parts_meaning": "",
    "origin": "",
    "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "ser",
+   "lemma_id": "ser",
+   "form": "ser",
+   "label": "infinitive · to be",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 1,
+   "english": "to be (identity, permanent traits)",
+   "part_of_speech": "verb (ser), infinitive",
+   "audio": "ser.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Eu quero ser gentil.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "ser (irregular)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Irregular: the infinitive ser is the base for eu sou, você é, nós somos, vocês são. Compare estar (to be, for states and places)."
+   ],
    "accept_also": []
   },
   {
@@ -10485,6 +11427,35 @@
    "accept_also": []
   },
   {
+   "id": "ter",
+   "lemma_id": "ter",
+   "form": "ter",
+   "label": "infinitive · to have",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 5,
+   "english": "to have",
+   "part_of_speech": "verb (ter), infinitive",
+   "audio": "ter.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Depois de outro verbo: “Você vai ter tempo?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "ter (irregular)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb. Irregular: eu tenho, você tem, nós temos, vocês têm."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "eu_tenho",
    "lemma_id": "ter",
    "form": "eu tenho",
@@ -10858,6 +11829,60 @@
    "photo": "",
    "photo_credit": "",
    "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "vitamina",
+   "lemma_id": "vitamina",
+   "form": "vitamina",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "vitamin; a fruit-and-milk smoothie",
+   "part_of_speech": "noun (fem.)",
+   "audio": "vitamina.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "vitaminas",
+   "lemma_id": "vitamina",
+   "form": "vitaminas",
+   "label": "plural",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 11,
+   "english": "vitamins; smoothies",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "vitaminas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Three tall glasses side by side, pink, yellow and green, each with a straw.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -13580,6 +14605,303 @@
     "pimsleur",
     "lesson10"
    ]
+  },
+  {
+   "id": "eu_nao_gosto_de_vitaminas",
+   "phrase": "Eu não gosto de vitaminas.",
+   "english": "I don’t like vitamins (smoothies).",
+   "part_of_speech": "phrase",
+   "lesson": 11,
+   "components": [
+    "Eu=eu#eu",
+    "não=nao#nao",
+    "gosto=gostar#gosto",
+    "de=de#de",
+    "vitaminas=vitamina#vitaminas"
+   ],
+   "audio": "eu_nao_gosto_de_vitaminas.mp3",
+   "photo": "vitamina.jpg",
+   "photo_credit": "UniversityBlogSpot / CC BY 2.0 / Flickr: https://www.flickr.com/photos/90617638@N04/8356193238",
+   "scene": "A tall pink glass pushed politely to the side of the table with a small shake of the head.",
+   "root": "eu ‘I’ + não ‘not’ + gosto ‘like’ + de + vitaminas",
+   "source_language": "Portuguese",
+   "root_image": "Eu não gosto de vitaminas = “I not like of vitamins.” The de is built into the verb gostar.",
+   "definition_pt": "Digo que eu não acho boas as vitaminas.",
+   "literal": "“I don’t like (of) vitamins”",
+   "parts": "eu + não + gosto + de + vitaminas",
+   "parts_meaning": "eu = I; não = not; gosto = I like; de = of; vitaminas = vitamins",
+   "origin": "gostar always takes de. The não goes before the verb: Eu não gosto de… Positive: Eu gosto de vitaminas.",
+   "history": [],
+   "cognates": [
+    "Spanish No me gustan las vitaminas",
+    "Italian Non mi piacciono le vitamine",
+    "French Je n’aime pas les vitamines"
+   ],
+   "pt_family": [
+    "Eu gosto de comer",
+    "Eu não quero nada",
+    "Você gosta de vitaminas?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare Eu não quero nada: the same não + verb pattern.",
+    "In Brazil vitaminas are blended fruit-and-milk drinks."
+   ],
+   "accept_also": [
+    "eu nao gosto de vitaminas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
+   "id": "eu_gosto_de_comer",
+   "phrase": "Eu gosto de comer.",
+   "english": "I like to eat. / I like eating.",
+   "part_of_speech": "phrase",
+   "lesson": 11,
+   "components": [
+    "Eu=eu#eu",
+    "gosto=gostar#gosto",
+    "de=de#de",
+    "comer=comer#comer"
+   ],
+   "audio": "eu_gosto_de_comer.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A person leaning happily over a full table, fork already in hand.",
+   "root": "eu ‘I’ + gosto ‘like’ + de ‘of’ + comer ‘to eat’",
+   "source_language": "Portuguese",
+   "root_image": "Eu gosto de comer = “I like of to-eat.” de + infinitive: the same de comes before nouns.",
+   "definition_pt": "Digo que comer me dá prazer.",
+   "literal": "“I like (of) eating”",
+   "parts": "eu + gosto + de + comer",
+   "parts_meaning": "eu = I; gosto = I like; de = of; comer = to eat",
+   "origin": "gostar de + infinitive = ‘like doing’. Compare Eu quero comer (I want to eat), where there is no de.",
+   "history": [],
+   "cognates": [
+    "Spanish Me gusta comer",
+    "Italian Mi piace mangiare",
+    "French J’aime manger"
+   ],
+   "pt_family": [
+    "Eu quero comer",
+    "Eu quero comer alguma coisa",
+    "Eu gosto de vitaminas"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "gostar de + infinitive vs querer + infinitive: gosto de comer / quero comer."
+   ],
+   "accept_also": [
+    "eu gosto de comer"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
+   "id": "duas_vitaminas_nao_custam_nada",
+   "phrase": "Duas vitaminas não custam nada.",
+   "english": "Two vitaminas (smoothies) don’t cost anything.",
+   "part_of_speech": "phrase",
+   "lesson": 11,
+   "components": [
+    "Duas=dois#duas",
+    "vitaminas=vitamina#vitaminas",
+    "não=nao#nao",
+    "custam=custar#custam",
+    "nada=nada#nada"
+   ],
+   "audio": "duas_vitaminas_nao_custam_nada.mp3",
+   "photo": "vitamina.jpg",
+   "photo_credit": "UniversityBlogSpot / CC BY 2.0 / Flickr: https://www.flickr.com/photos/90617638@N04/8356193238",
+   "scene": "Two frothy pink glasses on the counter and a vendor waving the bill away with a smile.",
+   "root": "duas ‘two’ + vitaminas + não ‘not’ + custam ‘cost’ + nada ‘nothing’",
+   "source_language": "Portuguese",
+   "root_image": "Duas vitaminas não custam nada = “Two smoothies not cost nothing.” The double negative is correct.",
+   "definition_pt": "Digo que duas vitaminas são muito baratas, ou de graça.",
+   "literal": "“Two vitaminas do not cost anything”",
+   "parts": "duas + vitaminas + não + custam + nada",
+   "parts_meaning": "duas = two (fem.); vitaminas = vitaminas; não = not; custam = they cost; nada = nothing",
+   "origin": "Plural subject, plural verb: duas vitaminas custam, not custa. Like Quanto custa?, but with the plural form custam. Não before the verb and nada after it, both negatives stay.",
+   "history": [],
+   "cognates": [
+    "Spanish Dos vitaminas no cuestan nada",
+    "Italian Due vitamine non costano niente",
+    "French Deux vitamines ne coûtent rien"
+   ],
+   "pt_family": [
+    "Quanto custa?",
+    "Custa seis reais",
+    "Eu não quero nada"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "custa (one thing) vs custam (several things): Uma água custa, duas águas custam.",
+    "duas, because vitamina is feminine."
+   ],
+   "accept_also": [
+    "duas vitaminas nao custam nada"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
+   "id": "de_nada",
+   "phrase": "De nada.",
+   "english": "You’re welcome. / It’s nothing.",
+   "part_of_speech": "phrase",
+   "lesson": 11,
+   "components": [
+    "De=de#de",
+    "nada=nada#nada"
+   ],
+   "audio": "de_nada.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A small wave of the hand after a thank-you: it was nothing.",
+   "root": "de ‘of’ + nada ‘nothing’",
+   "source_language": "Portuguese",
+   "root_image": "De nada = “Of nothing.” It was nothing, no thanks needed.",
+   "definition_pt": "O que digo quando alguém me agradece.",
+   "literal": "“Of nothing”",
+   "parts": "de + nada",
+   "parts_meaning": "de = of; nada = nothing",
+   "origin": "de + nada, a fixed reply to Obrigado. Spanish says de nada in exactly the same way.",
+   "history": [],
+   "cognates": [
+    "Spanish De nada",
+    "Italian Di niente / Prego",
+    "French De rien"
+   ],
+   "pt_family": [
+    "Obrigado — De nada",
+    "Não é nada",
+    "Eu não quero nada"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "The standard reply to obrigado / obrigada. You will also hear imagina! (don’t mention it) and por nada."
+   ],
+   "notes": [
+    "Compare Não é nada (It’s nothing / never mind): same nada, different frame."
+   ],
+   "accept_also": [
+    "de nada"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
+   "id": "por_que",
+   "phrase": "Por quê?",
+   "english": "Why? (at the end of a sentence, or alone)",
+   "part_of_speech": "phrase",
+   "lesson": 11,
+   "components": [
+    "Por=por#por",
+    "quê=que#que_tonico"
+   ],
+   "audio": "por_que.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A raised eyebrow and open palm after hearing a surprising no: why?",
+   "root": "por ‘for’ + quê ‘what’",
+   "source_language": "Portuguese",
+   "root_image": "Por quê? = “For what?” The reason behind it.",
+   "definition_pt": "Pergunta a razão de uma coisa.",
+   "literal": "“For what?”",
+   "parts": "por + quê",
+   "parts_meaning": "por = for; quê = what (stressed)",
+   "origin": "At the end of a sentence or on its own, the stressed ê carries a circumflex: Por quê? Inside a question it is two words without an accent: Por que você não gosta? One word with no accent, porque, is the answer: because.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Por qué?",
+    "Italian Perché?",
+    "French Pourquoi ?"
+   ],
+   "pt_family": [
+    "porque (because)",
+    "porquê (the reason)",
+    "Por que você…? (why do you…?)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Four look-alikes: por que (in a question), por quê (alone or last), porque (because), porquê (a noun). See the comparison.",
+    "Typical use: Eu não gosto de vitaminas. — Por quê?"
+   ],
+   "accept_also": [
+    "por que",
+    "por que?"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
+  },
+  {
+   "id": "agua_gelada",
+   "phrase": "água gelada",
+   "english": "ice-cold water",
+   "part_of_speech": "phrase (noun)",
+   "lesson": 11,
+   "components": [
+    "água=agua#agua",
+    "gelada=gelado#gelada"
+   ],
+   "audio": "agua_gelada.mp3",
+   "photo": "agua_gelada.jpg",
+   "photo_credit": "Aaron Jacobs / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/34653106@N00/142365303",
+   "scene": "A glass of water beaded with droplets, ice-cold to the touch.",
+   "root": "água ‘water’ + gelada ‘ice-cold’",
+   "source_language": "Portuguese",
+   "root_image": "água gelada = “water iced”: gelada agrees with água (feminine).",
+   "definition_pt": "Água muito fria.",
+   "literal": "“iced water”",
+   "parts": "água + gelada",
+   "parts_meaning": "água = water; gelada = ice-cold (fem.)",
+   "origin": "Adjective after the noun, agreeing with it: água (fem.) → gelada. Compare água com gelo (water with ice cubes in it): gelo is the noun, gelada the adjective.",
+   "history": [],
+   "cognates": [
+    "Spanish agua helada",
+    "Italian acqua gelata",
+    "French eau glacée"
+   ],
+   "pt_family": [
+    "água com gelo",
+    "água mineral",
+    "cerveja gelada"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "In Brazil you can ask for água gelada or água bem gelada; water is often served cold, with or without ice."
+   ],
+   "notes": [
+    "Feminine plural: águas geladas.",
+    "Compare água com gelo: ice in the glass vs cold water."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson11"
+   ]
   }
  ],
  "sentences": [
@@ -16166,6 +17488,464 @@
    "answer": "oito minutos",
    "sentence_en": "I only have eight minutes.",
    "accept_also": []
+  },
+  {
+   "id": "gostar__1",
+   "item_id": "gostar",
+   "sentence_pt": "Você vai ___ de vitaminas.",
+   "answer": "gostar",
+   "sentence_en": "You’re going to like vitamins.",
+   "accept_also": []
+  },
+  {
+   "id": "gostar__2",
+   "item_id": "gostar",
+   "sentence_pt": "Eu quero ___ do hotel.",
+   "answer": "gostar",
+   "sentence_en": "I want to like the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "gosto__1",
+   "item_id": "gosto",
+   "sentence_pt": "Eu ___ de comer.",
+   "answer": "gosto",
+   "sentence_en": "I like to eat.",
+   "accept_also": []
+  },
+  {
+   "id": "gosto__2",
+   "item_id": "gosto",
+   "sentence_pt": "Eu não ___ de vitaminas.",
+   "answer": "gosto",
+   "sentence_en": "I don’t like vitamins.",
+   "accept_also": []
+  },
+  {
+   "id": "gosta__1",
+   "item_id": "gosta",
+   "sentence_pt": "Você ___ de vitaminas?",
+   "answer": "gosta",
+   "sentence_en": "Do you like vitamins?",
+   "accept_also": []
+  },
+  {
+   "id": "gosta__2",
+   "item_id": "gosta",
+   "sentence_pt": "Ela ___ de água gelada.",
+   "answer": "gosta",
+   "sentence_en": "She likes ice-cold water.",
+   "accept_also": []
+  },
+  {
+   "id": "gostamos__1",
+   "item_id": "gostamos",
+   "sentence_pt": "Nós ___ de água gelada.",
+   "answer": "gostamos",
+   "sentence_en": "We like ice-cold water.",
+   "accept_also": []
+  },
+  {
+   "id": "gostam__1",
+   "item_id": "gostam",
+   "sentence_pt": "Eles ___ de comer no restaurante.",
+   "answer": "gostam",
+   "sentence_en": "They like to eat at the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "vitamina__1",
+   "item_id": "vitamina",
+   "sentence_pt": "Uma ___ de morango, por favor.",
+   "answer": "vitamina",
+   "sentence_en": "A strawberry smoothie, please.",
+   "accept_also": []
+  },
+  {
+   "id": "vitamina__2",
+   "item_id": "vitamina",
+   "sentence_pt": "Eu quero uma ___ gelada.",
+   "answer": "vitamina",
+   "sentence_en": "I want an ice-cold smoothie.",
+   "accept_also": []
+  },
+  {
+   "id": "vitaminas__1",
+   "item_id": "vitaminas",
+   "sentence_pt": "Duas ___, por favor.",
+   "answer": "vitaminas",
+   "sentence_en": "Two smoothies, please.",
+   "accept_also": []
+  },
+  {
+   "id": "vitaminas__2",
+   "item_id": "vitaminas",
+   "sentence_pt": "Eu não gosto de ___.",
+   "answer": "vitaminas",
+   "sentence_en": "I don’t like vitamins.",
+   "accept_also": []
+  },
+  {
+   "id": "oi__1",
+   "item_id": "oi",
+   "sentence_pt": "___, tudo bem?",
+   "answer": "Oi",
+   "sentence_en": "Hi, how are you?",
+   "accept_also": [
+    "oi"
+   ]
+  },
+  {
+   "id": "oi__2",
+   "item_id": "oi",
+   "sentence_pt": "___, bom dia!",
+   "answer": "Oi",
+   "sentence_en": "Hi, good morning!",
+   "accept_also": [
+    "oi"
+   ]
+  },
+  {
+   "id": "porque__1",
+   "item_id": "porque",
+   "sentence_pt": "Por quê? — ___ eu não quero.",
+   "answer": "Porque",
+   "sentence_en": "Why? — Because I don’t want to.",
+   "accept_also": [
+    "porque"
+   ]
+  },
+  {
+   "id": "porque__2",
+   "item_id": "porque",
+   "sentence_pt": "Eu não gosto ___ é doce.",
+   "answer": "porque",
+   "sentence_en": "I don’t like it because it’s sweet.",
+   "accept_also": []
+  },
+  {
+   "id": "porque_n__1",
+   "item_id": "porque_n",
+   "sentence_pt": "Eu não sei o ___.",
+   "answer": "porquê",
+   "sentence_en": "I don’t know the reason.",
+   "accept_also": [
+    "porque"
+   ]
+  },
+  {
+   "id": "porque_n__2",
+   "item_id": "porque_n",
+   "sentence_pt": "Eu quero saber o ___.",
+   "answer": "porquê",
+   "sentence_en": "I want to know the reason.",
+   "accept_also": [
+    "porque"
+   ]
+  },
+  {
+   "id": "porques__1",
+   "item_id": "porques",
+   "sentence_pt": "Ele tem muitos ___.",
+   "answer": "porquês",
+   "sentence_en": "He has many whys.",
+   "accept_also": [
+    "porques"
+   ]
+  },
+  {
+   "id": "gelado__1",
+   "item_id": "gelado",
+   "sentence_pt": "Eu quero um suco ___.",
+   "answer": "gelado",
+   "sentence_en": "I want an ice-cold juice.",
+   "accept_also": []
+  },
+  {
+   "id": "gelada__1",
+   "item_id": "gelada",
+   "sentence_pt": "Uma água ___, por favor.",
+   "answer": "gelada",
+   "sentence_en": "An ice-cold water, please.",
+   "accept_also": []
+  },
+  {
+   "id": "gelada__2",
+   "item_id": "gelada",
+   "sentence_pt": "A vitamina está ___.",
+   "answer": "gelada",
+   "sentence_en": "The smoothie is ice-cold.",
+   "accept_also": []
+  },
+  {
+   "id": "gelados__1",
+   "item_id": "gelados",
+   "sentence_pt": "Dois sucos ___, por favor.",
+   "answer": "gelados",
+   "sentence_en": "Two ice-cold juices, please.",
+   "accept_also": []
+  },
+  {
+   "id": "geladas__1",
+   "item_id": "geladas",
+   "sentence_pt": "Duas águas ___, por favor.",
+   "answer": "geladas",
+   "sentence_en": "Two ice-cold waters, please.",
+   "accept_also": []
+  },
+  {
+   "id": "que_tonico__1",
+   "item_id": "que_tonico",
+   "sentence_pt": "Você quer o ___?",
+   "answer": "quê",
+   "sentence_en": "You want what?",
+   "accept_also": [
+    "que"
+   ]
+  },
+  {
+   "id": "que_tonico__2",
+   "item_id": "que_tonico",
+   "sentence_pt": "Você não gosta. Por ___?",
+   "answer": "quê",
+   "sentence_en": "You don’t like it. Why?",
+   "accept_also": [
+    "que"
+   ]
+  },
+  {
+   "id": "ser__1",
+   "item_id": "ser",
+   "sentence_pt": "Eu quero ___ gentil.",
+   "answer": "ser",
+   "sentence_en": "I want to be kind.",
+   "accept_also": []
+  },
+  {
+   "id": "ser__2",
+   "item_id": "ser",
+   "sentence_pt": "Ele vai ___ brasileiro.",
+   "answer": "ser",
+   "sentence_en": "He is going to be Brazilian.",
+   "accept_also": []
+  },
+  {
+   "id": "ter__1",
+   "item_id": "ter",
+   "sentence_pt": "Você vai ___ tempo?",
+   "answer": "ter",
+   "sentence_en": "Are you going to have time?",
+   "accept_also": []
+  },
+  {
+   "id": "ter__2",
+   "item_id": "ter",
+   "sentence_pt": "Eu quero ___ uma água.",
+   "answer": "ter",
+   "sentence_en": "I want to have a water.",
+   "accept_also": []
+  },
+  {
+   "id": "estar__1",
+   "item_id": "estar",
+   "sentence_pt": "Eu quero ___ no hotel.",
+   "answer": "estar",
+   "sentence_en": "I want to be at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "estar__2",
+   "item_id": "estar",
+   "sentence_pt": "Nós vamos ___ no restaurante.",
+   "answer": "estar",
+   "sentence_en": "We’re going to be at the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "ficar__1",
+   "item_id": "ficar",
+   "sentence_pt": "Eu vou ___ aqui.",
+   "answer": "ficar",
+   "sentence_en": "I’m going to stay here.",
+   "accept_also": []
+  },
+  {
+   "id": "ficar__2",
+   "item_id": "ficar",
+   "sentence_pt": "Nós queremos ___ no hotel.",
+   "answer": "ficar",
+   "sentence_en": "We want to stay at the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "saber__1",
+   "item_id": "saber",
+   "sentence_pt": "Eu quero ___ onde fica o hotel.",
+   "answer": "saber",
+   "sentence_en": "I want to know where the hotel is.",
+   "accept_also": []
+  },
+  {
+   "id": "saber__2",
+   "item_id": "saber",
+   "sentence_pt": "Você vai ___ o preço.",
+   "answer": "saber",
+   "sentence_en": "You’re going to know the price.",
+   "accept_also": []
+  },
+  {
+   "id": "entender__1",
+   "item_id": "entender",
+   "sentence_pt": "Eu quero ___ português.",
+   "answer": "entender",
+   "sentence_en": "I want to understand Portuguese.",
+   "accept_also": []
+  },
+  {
+   "id": "entender__2",
+   "item_id": "entender",
+   "sentence_pt": "Você vai ___ tudo.",
+   "answer": "entender",
+   "sentence_en": "You’re going to understand everything.",
+   "accept_also": []
+  },
+  {
+   "id": "querer__1",
+   "item_id": "querer",
+   "sentence_pt": "Eu não vou ___ nada.",
+   "answer": "querer",
+   "sentence_en": "I’m not going to want anything.",
+   "accept_also": []
+  },
+  {
+   "id": "querer__2",
+   "item_id": "querer",
+   "sentence_pt": "Você vai ___ uma vitamina?",
+   "answer": "querer",
+   "sentence_en": "Are you going to want a smoothie?",
+   "accept_also": []
+  },
+  {
+   "id": "ir__1",
+   "item_id": "ir",
+   "sentence_pt": "Eu quero ___ ao restaurante.",
+   "answer": "ir",
+   "sentence_en": "I want to go to the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "ir__2",
+   "item_id": "ir",
+   "sentence_pt": "Nós queremos ___ ao hotel.",
+   "answer": "ir",
+   "sentence_en": "We want to go to the hotel.",
+   "accept_also": []
+  },
+  {
+   "id": "custar__1",
+   "item_id": "custar",
+   "sentence_pt": "Quanto vai ___?",
+   "answer": "custar",
+   "sentence_en": "How much will it cost?",
+   "accept_also": []
+  },
+  {
+   "id": "custar__2",
+   "item_id": "custar",
+   "sentence_pt": "Duas águas vão ___ seis reais.",
+   "answer": "custar",
+   "sentence_en": "Two waters are going to cost six reais.",
+   "accept_also": []
+  },
+  {
+   "id": "eu_nao_gosto_de_vitaminas__1",
+   "item_id": "eu_nao_gosto_de_vitaminas",
+   "sentence_pt": "Uma vitamina? — ___",
+   "answer": "Eu não gosto de vitaminas.",
+   "sentence_en": "A smoothie? — I don’t like vitamins.",
+   "accept_also": [
+    "Eu não gosto de vitaminas",
+    "eu não gosto de vitaminas",
+    "eu nao gosto de vitaminas"
+   ]
+  },
+  {
+   "id": "eu_gosto_de_comer__1",
+   "item_id": "eu_gosto_de_comer",
+   "sentence_pt": "Você gosta de comer? — ___",
+   "answer": "Eu gosto de comer.",
+   "sentence_en": "Do you like eating? — I like eating.",
+   "accept_also": [
+    "Eu gosto de comer",
+    "eu gosto de comer"
+   ]
+  },
+  {
+   "id": "duas_vitaminas_nao_custam_nada__1",
+   "item_id": "duas_vitaminas_nao_custam_nada",
+   "sentence_pt": "Quanto custam duas vitaminas? — ___",
+   "answer": "Duas vitaminas não custam nada.",
+   "sentence_en": "How much do two smoothies cost? — Two smoothies cost nothing.",
+   "accept_also": [
+    "Duas vitaminas não custam nada",
+    "duas vitaminas não custam nada",
+    "duas vitaminas nao custam nada"
+   ]
+  },
+  {
+   "id": "de_nada__1",
+   "item_id": "de_nada",
+   "sentence_pt": "Obrigado! — ___",
+   "answer": "De nada.",
+   "sentence_en": "Thank you! — You’re welcome.",
+   "accept_also": [
+    "De nada",
+    "de nada"
+   ]
+  },
+  {
+   "id": "de_nada__2",
+   "item_id": "de_nada",
+   "sentence_pt": "Obrigada pela água! — ___",
+   "answer": "De nada.",
+   "sentence_en": "Thanks for the water! — You’re welcome.",
+   "accept_also": [
+    "De nada",
+    "de nada"
+   ]
+  },
+  {
+   "id": "por_que__1",
+   "item_id": "por_que",
+   "sentence_pt": "Eu não gosto de vitaminas. — ___",
+   "answer": "Por quê?",
+   "sentence_en": "I don’t like vitamins. — Why?",
+   "accept_also": [
+    "Por quê",
+    "por quê",
+    "por que",
+    "por que?"
+   ]
+  },
+  {
+   "id": "agua_gelada__1",
+   "item_id": "agua_gelada",
+   "sentence_pt": "Eu quero uma ___, por favor.",
+   "answer": "água gelada",
+   "sentence_en": "I want an ice-cold water, please.",
+   "accept_also": [
+    "agua gelada"
+   ]
+  },
+  {
+   "id": "agua_gelada__2",
+   "item_id": "agua_gelada",
+   "sentence_pt": "No restaurante: ___, por favor.",
+   "answer": "água gelada",
+   "sentence_en": "At the restaurant: ice-cold water, please.",
+   "accept_also": [
+    "agua gelada"
+   ]
   }
  ],
  "id_map": [
@@ -16814,6 +18594,54 @@
    "tags": [
     "nasal",
     "final-m"
+   ]
+  },
+  {
+   "id": "que_ke",
+   "title": "que and quê, ê and é",
+   "explanation": "An unstressed final e sounds like ee: que [ki]. When the e is stressed and closed, Portuguese writes a circumflex: ê [e], like the ‘ay’ in day but without the glide. At the end of a sentence que carries the stress, so it becomes quê: Por quê? Você quer o quê? The same ê is in você. An acute accent is a different sound: é [ɛ] is an open ‘eh’, as in bed.",
+   "item_ids": [
+    "qk_que",
+    "qk_que_ton",
+    "qk_voce",
+    "qk_e"
+   ],
+   "tags": [
+    "e",
+    "stress",
+    "circumflex"
+   ]
+  },
+  {
+   "id": "oi_dois_oito",
+   "title": "oi in oi, dois, oito, and noite",
+   "explanation": "oi is a single syllable, the diphthong [oj], like the ‘oy’ in boy. It is the whole word oi (hi), and it sits inside dois, oito and noite. In dois the final s sounds like s in São Paulo and like sh in Rio. In noite the t before i sounds like ch: NOY-chee.",
+   "item_ids": [
+    "oi_oi",
+    "oi_dois",
+    "oi_oito",
+    "oi_noite"
+   ],
+   "tags": [
+    "oi",
+    "diphthong"
+   ]
+  },
+  {
+   "id": "g_gostar_gelo",
+   "title": "g in gostar, obrigado, gelo, gelada, and gentil",
+   "explanation": "g before a, o or u is hard, like the g in go: gostar, obrigado. g before e or i is soft, like the s in measure [ʒ]: gelo, gelada, gentil. The sound follows the letter that comes after g. To keep a hard g before e or i, Portuguese writes gu (guerra, guia).",
+   "item_ids": [
+    "gg_gostar",
+    "gg_obrigado",
+    "gg_gelo",
+    "gg_gelada",
+    "gg_gentil"
+   ],
+   "tags": [
+    "g",
+    "hard-g",
+    "soft-g"
    ]
   }
  ],
@@ -18093,6 +19921,246 @@
    "note": "“Time.” m before p only nasalizes the vowel.",
    "audio": "tempo.mp3",
    "sort": 7
+  },
+  {
+   "id": "qk_que",
+   "contrast_id": "que_ke",
+   "item_id": "que",
+   "form": "que",
+   "syllables": "que",
+   "respelling": "kee",
+   "ipa": "[ki]",
+   "spelling_highlight": [
+    "e"
+   ],
+   "sound_highlight": [
+    "[i]  unstressed e sounds like “ee”"
+   ],
+   "note": "“What.” Inside a sentence: o que é isso?",
+   "audio": "que.mp3",
+   "sort": 1
+  },
+  {
+   "id": "qk_que_ton",
+   "contrast_id": "que_ke",
+   "item_id": "que_tonico",
+   "form": "quê",
+   "syllables": "quê",
+   "respelling": "kay",
+   "ipa": "[ke]",
+   "spelling_highlight": [
+    "ê"
+   ],
+   "sound_highlight": [
+    "[e]  closed “ay”, no glide; the circumflex marks the stress"
+   ],
+   "note": "“What?” at the end of a sentence, and in Por quê?",
+   "audio": "que_tonico.mp3",
+   "sort": 2
+  },
+  {
+   "id": "qk_voce",
+   "contrast_id": "que_ke",
+   "item_id": "voce",
+   "form": "você",
+   "syllables": "vo-cê",
+   "respelling": "voh-SAY",
+   "ipa": "[voˈse]",
+   "spelling_highlight": [
+    "ê"
+   ],
+   "sound_highlight": [
+    "[e]  the same closed “ay” as quê"
+   ],
+   "note": "The circumflex ê is always stressed and closed.",
+   "audio": "voce.mp3",
+   "sort": 3
+  },
+  {
+   "id": "qk_e",
+   "contrast_id": "que_ke",
+   "item_id": "e",
+   "form": "é",
+   "syllables": "é",
+   "respelling": "eh",
+   "ipa": "[ɛ]",
+   "spelling_highlight": [
+    "é"
+   ],
+   "sound_highlight": [
+    "[ɛ]  open “eh” (the acute accent), not the same as ê"
+   ],
+   "note": "“Is.” The acute accent is open, the circumflex is closed.",
+   "audio": "e.mp3",
+   "sort": 4
+  },
+  {
+   "id": "oi_oi",
+   "contrast_id": "oi_dois_oito",
+   "item_id": "oi",
+   "form": "oi",
+   "syllables": "oi",
+   "respelling": "oy",
+   "ipa": "[oj]",
+   "spelling_highlight": [
+    "oi"
+   ],
+   "sound_highlight": [
+    "[oj]  “oy” diphthong, like boy"
+   ],
+   "note": "“Hi.” One syllable.",
+   "audio": "oi.mp3",
+   "sort": 1
+  },
+  {
+   "id": "oi_dois",
+   "contrast_id": "oi_dois_oito",
+   "item_id": "dois",
+   "form": "dois",
+   "syllables": "dois",
+   "respelling": "doys",
+   "ipa": "[dojs]",
+   "spelling_highlight": [
+    "oi",
+    "s"
+   ],
+   "sound_highlight": [
+    "[oj]  “oy” diphthong",
+    "[s]  s in São Paulo, sh in Rio"
+   ],
+   "note": "“Two.” The same oi.",
+   "audio": "dois.mp3",
+   "sort": 2
+  },
+  {
+   "id": "oi_oito",
+   "contrast_id": "oi_dois_oito",
+   "item_id": "oito",
+   "form": "oito",
+   "syllables": "oi-to",
+   "respelling": "OY-too",
+   "ipa": "[ˈojtu]",
+   "spelling_highlight": [
+    "oi"
+   ],
+   "sound_highlight": [
+    "[oj]  “oy” diphthong"
+   ],
+   "note": "“Eight.” oi + to.",
+   "audio": "oito.mp3",
+   "sort": 3
+  },
+  {
+   "id": "oi_noite",
+   "contrast_id": "oi_dois_oito",
+   "item_id": "noite",
+   "form": "noite",
+   "syllables": "noi-te",
+   "respelling": "NOY-chee",
+   "ipa": "[ˈnojtʃi]",
+   "spelling_highlight": [
+    "oi",
+    "t"
+   ],
+   "sound_highlight": [
+    "[oj]  “oy” diphthong",
+    "[tʃ]  t before i sounds like ch"
+   ],
+   "note": "“Night.” The t softens before i.",
+   "audio": "noite.mp3",
+   "sort": 4
+  },
+  {
+   "id": "gg_gostar",
+   "contrast_id": "g_gostar_gelo",
+   "item_id": "gostar",
+   "form": "gostar",
+   "syllables": "gos-tar",
+   "respelling": "gohs-TAR",
+   "ipa": "[gosˈtaɾ]",
+   "spelling_highlight": [
+    "g"
+   ],
+   "sound_highlight": [
+    "[g]  hard g before o, like go"
+   ],
+   "note": "“To like.” Final r is light; s before t is s in São Paulo, sh in Rio.",
+   "audio": "gostar.mp3",
+   "sort": 1
+  },
+  {
+   "id": "gg_obrigado",
+   "contrast_id": "g_gostar_gelo",
+   "item_id": "obrigado",
+   "form": "obrigado",
+   "syllables": "o-bri-ga-do",
+   "respelling": "oh-bree-GAH-doo",
+   "ipa": "[obɾiˈgadu]",
+   "spelling_highlight": [
+    "g"
+   ],
+   "sound_highlight": [
+    "[g]  hard g before a"
+   ],
+   "note": "“Thank you.” Hard g before a.",
+   "audio": "obrigado.mp3",
+   "sort": 2
+  },
+  {
+   "id": "gg_gelo",
+   "contrast_id": "g_gostar_gelo",
+   "item_id": "gelo",
+   "form": "gelo",
+   "syllables": "ge-lo",
+   "respelling": "ZHEH-loo",
+   "ipa": "[ˈʒelu]",
+   "spelling_highlight": [
+    "g"
+   ],
+   "sound_highlight": [
+    "[ʒ]  soft g before e, like the s in measure"
+   ],
+   "note": "“Ice.” Soft g before e.",
+   "audio": "gelo.mp3",
+   "sort": 3
+  },
+  {
+   "id": "gg_gelada",
+   "contrast_id": "g_gostar_gelo",
+   "item_id": "gelada",
+   "form": "gelada",
+   "syllables": "ge-la-da",
+   "respelling": "zheh-LAH-dah",
+   "ipa": "[ʒeˈladɐ]",
+   "spelling_highlight": [
+    "g"
+   ],
+   "sound_highlight": [
+    "[ʒ]  soft g before e"
+   ],
+   "note": "“Ice-cold (fem.).” Same g as gelo.",
+   "audio": "gelada.mp3",
+   "sort": 4
+  },
+  {
+   "id": "gg_gentil",
+   "contrast_id": "g_gostar_gelo",
+   "item_id": "gentil",
+   "form": "gentil",
+   "syllables": "gen-til",
+   "respelling": "zhen-CHEEW",
+   "ipa": "[ʒẽˈtʃiw]",
+   "spelling_highlight": [
+    "g",
+    "t"
+   ],
+   "sound_highlight": [
+    "[ʒ]  soft g before e",
+    "[tʃ]  t before i sounds like ch"
+   ],
+   "note": "“Kind.” Soft g before e; ending -il sounds like -eew.",
+   "audio": "gentil.mp3",
+   "sort": 5
   }
  ],
  "comparisons": [
@@ -18288,6 +20356,50 @@
     "where",
     "motion",
     "location"
+   ]
+  },
+  {
+   "id": "por_que_porque",
+   "title": "por que, por quê, porque, porquê",
+   "explanation": "Portuguese has four look-alikes. por que (two words, no accent) opens a question: Por que você não gosta de vitaminas? por quê (two words, accent) is the stressed form at the end of a sentence or on its own: Eu não gosto. Por quê? porque (one word, no accent) is the answer and means ‘because’: Porque é doce. porquê (one word, accent) is a noun, ‘the reason’: Eu não sei o porquê. Quick test: asks at the start = por que; asks at the end = por quê; answers = porque; ‘the reason’ with an article = porquê.",
+   "lemma_ids": [
+    "por",
+    "que",
+    "porque",
+    "porque_n"
+   ],
+   "tags": [
+    "why",
+    "because",
+    "accents"
+   ]
+  },
+  {
+   "id": "gostar_querer",
+   "title": "gostar de and querer",
+   "explanation": "gostar de means ‘to like’ (a feeling about something): Eu gosto de comer, I like eating. querer means ‘to want’ (a wish): Eu quero comer, I want to eat. gostar always needs de before the thing or the verb. querer takes the thing directly, with no de. Before a noun, de joins the article: gosto do hotel, gosto da água.",
+   "lemma_ids": [
+    "gostar",
+    "querer"
+   ],
+   "tags": [
+    "like",
+    "want",
+    "de"
+   ]
+  },
+  {
+   "id": "gelo_gelado",
+   "title": "gelo and gelado",
+   "explanation": "gelo is a noun, ‘ice’, and never changes: água com gelo (water with ice cubes in it). gelado is an adjective, ‘ice-cold’, and agrees with its noun like bom / boa: água gelada, suco gelado, águas geladas. They share one root: Latin gelū, ‘frost’.",
+   "lemma_ids": [
+    "gelo",
+    "gelado"
+   ],
+   "tags": [
+    "ice",
+    "cold",
+    "adjective"
    ]
   }
  ],
@@ -18641,6 +20753,78 @@
    "form_id": "aonde",
    "example_pt": "Aonde você vai? Aonde vamos?",
    "example_en": "Where are you going to? Where are we going? (destination)",
+   "sort": 2
+  },
+  {
+   "id": "pq_por",
+   "comparison_id": "por_que_porque",
+   "lemma_id": "por",
+   "form_id": "por",
+   "example_pt": "Por que você não gosta de vitaminas?",
+   "example_en": "Why don’t you like vitamins? (por que: two words, asks inside a sentence)",
+   "sort": 1
+  },
+  {
+   "id": "pq_que",
+   "comparison_id": "por_que_porque",
+   "lemma_id": "que",
+   "form_id": "que_tonico",
+   "example_pt": "Eu não gosto de vitaminas. Por quê?",
+   "example_en": "I don’t like vitamins. Why? (por quê: accent on the last word)",
+   "sort": 2
+  },
+  {
+   "id": "pq_porque",
+   "comparison_id": "por_que_porque",
+   "lemma_id": "porque",
+   "form_id": "porque",
+   "example_pt": "Porque é doce.",
+   "example_en": "Because it’s sweet. (porque: one word, the answer)",
+   "sort": 3
+  },
+  {
+   "id": "pq_porque_n",
+   "comparison_id": "por_que_porque",
+   "lemma_id": "porque_n",
+   "form_id": "porque_n",
+   "example_pt": "Eu não sei o porquê.",
+   "example_en": "I don’t know the reason. (porquê: a noun, ‘the why’)",
+   "sort": 4
+  },
+  {
+   "id": "gq_gostar",
+   "comparison_id": "gostar_querer",
+   "lemma_id": "gostar",
+   "form_id": "gosto",
+   "example_pt": "Eu gosto de comer. Eu gosto do hotel.",
+   "example_en": "I like eating. I like the hotel. (gostar + de, de joins the article)",
+   "sort": 1
+  },
+  {
+   "id": "gq_querer",
+   "comparison_id": "gostar_querer",
+   "lemma_id": "querer",
+   "form_id": "eu_quero",
+   "example_pt": "Eu quero comer. Eu quero um hotel.",
+   "example_en": "I want to eat. I want a hotel. (querer, no de)",
+   "sort": 2
+  },
+  {
+   "id": "gg_gelo",
+   "comparison_id": "gelo_gelado",
+   "lemma_id": "gelo",
+   "form_id": "gelo",
+   "example_pt": "Eu quero uma água com gelo.",
+   "example_en": "I want a water with ice. (gelo: the noun, ice cubes in the glass)",
+   "sort": 1
+  },
+  {
+   "id": "gg_gelado",
+   "comparison_id": "gelo_gelado",
+   "lemma_id": "gelado",
+   "form_id": "gelada",
+   "example_pt": "Eu quero uma água gelada.",
+   "example_en": "I want an ice-cold water. (gelada agrees with água)",
    "sort": 2
   }
  ]
