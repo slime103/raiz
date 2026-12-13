@@ -48,7 +48,8 @@ export function formClue(f, lemma = {}, siblings = []) {
     }
     if (f.number === "plur") who = "plural " + who;
     const head = lemma.headword || "";
-    return head ? `${head}, ${who}` : who;
+    const tn = f.tense && !["present", "infinitive"].includes(f.tense) ? `, ${f.tense}` : "";
+    return head ? `${head}, ${who}${tn}` : who + tn;
   }
   const g = f.gender === "fem" ? "feminine" : f.gender === "masc" ? "masculine" : "";
   const hasPlur = siblings.some((s) => s.number === "plur");

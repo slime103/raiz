@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "ca0bdf75e7",
+ "data_hash": "183f633b9b",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -995,6 +995,60 @@
    "tags": [
     "pimsleur",
     "lesson02"
+   ]
+  },
+  {
+   "id": "comprar",
+   "headword": "comprar",
+   "word_type": "verb",
+   "english": "to buy",
+   "part_of_speech": "verb (regular -ar)",
+   "lesson": 13,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Coins slide across a counter and a paper bag slides back: now it is yours.",
+   "root": "Latin comparāre ‘to procure, to acquire’ (com- + parāre ‘to get ready’)",
+   "source_language": "Latin",
+   "root_image": "Latin com- + parāre = to make ready together: to acquire an object by exchange.",
+   "definition_pt": "Dar dinheiro e receber uma coisa: “Eu vou comprar muitas coisas.”",
+   "literal": "“to acquire”",
+   "parts": "compr- (buy) + -ar (infinitive)",
+   "parts_meaning": "comparāre = to procure, acquire",
+   "origin": "Latin comparāre ‘to obtain, procure’ (com- + parāre) → Portuguese comprar. Regular -ar verb: compro, compra, compramos, compram. It is a different Latin word from comparāre ‘to compare’ (com- + par, ‘equal’), though the two fell together in spelling.",
+   "history": [
+    "English link: parāre is behind English prepare, repair, apparatus, imperative and separate. English buy is Germanic (Old English bycgan). Compare in English comes from the other comparāre."
+   ],
+   "cognates": [
+    "English prepare, repair, apparatus (the parāre root)",
+    "Spanish comprar",
+    "Italian comprare",
+    "French acheter (different word)"
+   ],
+   "pt_family": [
+    "compra (purchase; he/she buys)",
+    "compras (shopping)",
+    "comprador (buyer)",
+    "fazer compras (to go shopping)",
+    "vender (to sell)"
+   ],
+   "synonyms": [
+    "adquirir (to acquire, formal)"
+   ],
+   "antonyms": [
+    "vender (to sell)"
+   ],
+   "culture": [
+    "fazer compras = to go shopping. A short shopping trip is uma comprinha; a big grocery trip is a compra do mês."
+   ],
+   "notes": [
+    "Regular -ar verb: eu compro, você compra, nós compramos, vocês compram.",
+    "vai comprar = near future: O que você vai comprar?",
+    "Compro and compra look like the noun compra (a purchase)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
    ]
   },
   {
@@ -2174,6 +2228,165 @@
    ]
   },
   {
+   "id": "haver",
+   "headword": "haver",
+   "word_type": "verb",
+   "english": "to have (formal); há = there is, there are",
+   "part_of_speech": "verb (haver; impersonal há)",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand sweeps over a room and every object in it shows up: it is there, it exists.",
+   "root": "Latin habēre ‘to have, to hold’",
+   "source_language": "Latin",
+   "root_image": "Latin habēre = to hold in the hand. What you hold exists; hence há = something exists.",
+   "definition_pt": "Existir: “Há coisas boas lá.” “Não há muito tempo.”",
+   "literal": "“to have, to hold” → “there is”",
+   "parts": "hav- (have) + -er (infinitive)",
+   "parts_meaning": "habēre = to have, hold",
+   "origin": "Latin habēre → Portuguese haver (b became v between vowels). The 3rd-person há (Latin habet) is used impersonally: it does not agree with a subject, so it never changes: há uma coisa, há muitas coisas. In everyday Brazilian speech, tem replaces it.",
+   "history": [
+    "English link: habēre gives habit (‘how one holds oneself’), habitat, inhabit, exhibit, prohibit and debit. Spanish uses the same verb as haber, Italian as avere, French as avoir."
+   ],
+   "cognates": [
+    "English habit, habitat, inhabit, exhibit, prohibit",
+    "Spanish haber (hay)",
+    "Italian avere",
+    "French avoir (il y a)"
+   ],
+   "pt_family": [
+    "havia (there was)",
+    "houve (there was, there happened)",
+    "há dois dias (two days ago)",
+    "há de (it will surely)",
+    "hábito (habit)",
+    "habitar (to inhabit)"
+   ],
+   "synonyms": [
+    "ter (in speech: Tem coisas boas lá)",
+    "existir (to exist)"
+   ],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Impersonal há has no subject and is always singular: Há uma coisa. Há muitas coisas. Never hão.",
+    "In Brazilian speech tem is the everyday choice for ‘there is/are’; há sounds a little more careful or written. See the comparison.",
+    "há also means ‘ago’: há dois dias.",
+    "há (with accent) vs a (preposition, no accent): the accent separates them; both sound like [a].",
+    "Other persons (hei, hão, havemos) belong to the formal ‘have’ and the future; they are rare."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "hoje",
+   "headword": "hoje",
+   "word_type": "adverb",
+   "english": "today",
+   "part_of_speech": "adverb of time",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Morning light falls on one square of a wall calendar: this one, the day you are standing in.",
+   "root": "Latin hodiē ‘today’ (hoc diē, ‘on this day’)",
+   "source_language": "Latin",
+   "root_image": "Latin hoc diē = “on this day”: the day that is here, now, with you.",
+   "definition_pt": "No dia em que estamos: “Hoje não.”",
+   "literal": "“on this day”",
+   "parts": "single word",
+   "parts_meaning": "hodiē = hoc + diē, ‘on this day’",
+   "origin": "Latin hodiē (hoc diē) → Portuguese hoje. The d before i became the soft j sound, and the h stayed in the spelling although it is silent. Same day-root as dia.",
+   "history": [
+    "English link: hodiē survives in French hui, inside aujourd’hui (‘on the day of this day’); it lives on in Spanish hoy and Italian oggi. English today is Germanic (to + day)."
+   ],
+   "cognates": [
+    "Spanish hoy",
+    "Italian oggi",
+    "French aujourd’hui (hui < hodiē)"
+   ],
+   "pt_family": [
+    "dia (day, same root)",
+    "hoje à noite (tonight)",
+    "hoje em dia (nowadays)",
+    "de hoje (of today)",
+    "hodierno (of today, rare)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "ontem (yesterday)",
+    "amanhã (tomorrow)"
+   ],
+   "culture": [
+    "Hoje não. is a very gentle way to decline: the invitation is still welcome, only today is off. The usual follow-up is Amanhã, talvez? (Tomorrow, maybe?)."
+   ],
+   "notes": [
+    "The h is silent: hoje sounds like OH-zhee [ˈoʒi].",
+    "Closed o, as in go: hoje [ˈoʒi], but hora [ˈɔɾɐ] with an open o.",
+    "Hoje não. is a full answer; no verb needed."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "hora",
+   "headword": "hora",
+   "word_type": "inanimate_noun",
+   "english": "hour; time (of day)",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 12,
+   "is_object": true,
+   "photo": "hora.jpg",
+   "photo_credit": "fw190a8 / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/59043488@N00/1361716418",
+   "scene": "A big golden clock face glows over a dark street; the short hand rests on one number.",
+   "root": "Latin hōra ‘hour, time of day’ (from Greek hṓrā ‘season, period’)",
+   "source_language": "Latin (from Greek)",
+   "root_image": "Greek hṓrā = a fixed period, a season. The day was cut into measured periods: hours.",
+   "definition_pt": "Sessenta minutos; o momento do dia que o relógio mostra.",
+   "literal": "“hour, fixed time”",
+   "parts": "hor- (hour) + -a",
+   "parts_meaning": "hōra = a period of time",
+   "origin": "Greek hṓrā ‘season’ → Latin hōra → Portuguese hora. In Portuguese the plural horas is used for clock time: Que horas são? A que horas? The h is silent.",
+   "history": [
+    "English link: hōra gives English hour (through French), horoscope (‘hour-watcher’), horology and horizon-related words. In Portuguese, agora (now) is hac hōrā, ‘at this hour’."
+   ],
+   "cognates": [
+    "English hour, horoscope, horology",
+    "Spanish hora",
+    "French heure",
+    "Italian ora"
+   ],
+   "pt_family": [
+    "horário (schedule)",
+    "meia hora (half an hour)",
+    "agora (now; ‘at this hour’)",
+    "hora do almoço (lunchtime)",
+    "boas horas (good time)"
+   ],
+   "synonyms": [
+    "momento (moment)"
+   ],
+   "antonyms": [],
+   "culture": [
+    "To ask the time Brazilians say Que horas são? To ask when something happens: A que horas? The answer uses às: às oito (at eight), à uma (at one)."
+   ],
+   "notes": [
+    "Feminine: a hora, as horas.",
+    "Clock time is plural: A que horas? Que horas são? Only 1:00 is singular: É uma hora.",
+    "h is silent; the o is open [ɔ]: hora [ˈɔɾɐ].",
+    "hora = clock time, tempo = duration (see the comparison)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
    "id": "hotel",
    "headword": "hotel",
    "word_type": "inanimate_noun",
@@ -2488,6 +2701,59 @@
    ]
   },
   {
+   "id": "mais",
+   "headword": "mais",
+   "word_type": "adverb",
+   "english": "more",
+   "part_of_speech": "adverb / quantifier",
+   "lesson": 13,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand adds one more coin to a growing stack, and the stack leans a little higher.",
+   "root": "Latin magis ‘more, to a greater degree’",
+   "source_language": "Latin",
+   "root_image": "Latin magis = more, rather: one step further than what is already there.",
+   "definition_pt": "Em maior quantidade: “Eu quero mais água.”",
+   "literal": "“more”",
+   "parts": "single word",
+   "parts_meaning": "magis = more",
+   "origin": "Latin magis → Portuguese mais (the g between vowels dropped, leaving the diphthong ai). It builds comparatives: mais caro (more expensive), mais tempo (more time).",
+   "history": [
+    "English link: magis is related to Latin magnus (great) and maior (bigger); they give English major, magnify, magnitude, maximum and master (from magister, ‘greater one’). English more is Germanic."
+   ],
+   "cognates": [
+    "English major, maximum, magnify, master",
+    "Spanish más",
+    "Italian più (from plus) and mai",
+    "French mais (but; from magis too)"
+   ],
+   "pt_family": [
+    "mas (but)",
+    "maior (bigger, greater)",
+    "máximo (maximum)",
+    "mais ou menos (so-so)",
+    "mais um (one more)",
+    "nunca mais (never again)"
+   ],
+   "synonyms": [
+    "a mais (extra)"
+   ],
+   "antonyms": [
+    "menos (less)"
+   ],
+   "culture": [],
+   "notes": [
+    "mais [majs] has the diphthong ai; mas [mas] (but) is a short a. Don’t mix them up: Eu tenho dois, mas quero mais.",
+    "mais does not change for gender or number: mais coisa, mais coisas.",
+    "mais + adjective makes comparatives: mais bom is replaced by melhor, but mais caro, mais barato work."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
    "id": "mala",
    "headword": "mala",
    "word_type": "inanimate_noun",
@@ -2567,7 +2833,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "Don't confuse mas (\"but\") with mais (\"more\"). They sound similar in some speech, but they are spelled differently and mean different things. Eu tenho dois, mas não é muito vs. eu tenho mais dólares."
+    "Don't confuse mas (\"but\") with mais (\"more\"). They sound similar in some speech, but they are spelled differently and mean different things. Eu tenho dois, mas não é muito vs. eu tenho mais dólares.",
+    "See the comparison mas and mais and the contrast of their sounds."
    ],
    "tags": [
     "pimsleur",
@@ -3509,6 +3776,62 @@
    ]
   },
   {
+   "id": "poder",
+   "headword": "poder",
+   "word_type": "verb",
+   "english": "to be able to, can, may",
+   "part_of_speech": "verb (irregular)",
+   "lesson": 13,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand rests on a closed latch: the door is free to open, and it does.",
+   "root": "Latin potēre (from potis ‘able, powerful’ + esse ‘to be’)",
+   "source_language": "Latin",
+   "root_image": "Latin potis esse = to be able. Power and permission together: what you may do and what you can do.",
+   "definition_pt": "Ter permissão ou capacidade para fazer uma coisa: “Você pode comprar coisas.”",
+   "literal": "“to be able”",
+   "parts": "pod- (be able) + -er (infinitive)",
+   "parts_meaning": "potēre = to be able",
+   "origin": "Vulgar Latin potēre (from classical posse < potis esse) → Portuguese poder. Irregular in the eu form: posso. The stressed o opens: posso [ˈpɔsu], pode [ˈpɔdʒi], podem [ˈpɔdẽj̃]; when the stress moves to the ending (podemos, poder) the o is unstressed.",
+   "history": [
+    "English link: potēre is behind English potent, potential, possible, power (through Old French poeir) and posse. The same stem gives Spanish poder, French pouvoir and Italian potere."
+   ],
+   "cognates": [
+    "English potent, potential, possible, power, posse",
+    "Spanish poder",
+    "French pouvoir",
+    "Italian potere"
+   ],
+   "pt_family": [
+    "posso (I can)",
+    "pode ser (maybe)",
+    "possível (possible)",
+    "poder (power, noun)",
+    "impossível (impossible)",
+    "potência (power)"
+   ],
+   "synonyms": [
+    "conseguir (to manage to)"
+   ],
+   "antonyms": [
+    "não poder (cannot)"
+   ],
+   "culture": [
+    "Posso…? asks permission politely: Posso entrar? (May I come in?) Pode! (Go ahead / You may.) is the cheerful yes."
+   ],
+   "notes": [
+    "poder + infinitive: Você pode comprar, Eu posso pagar. The second verb stays in the infinitive.",
+    "poder = ability or permission in this moment; saber = know how to (see the comparison).",
+    "Pode ser = maybe, it could be.",
+    "Eu posso is irregular; the others are regular: pode, podemos, podem."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
    "id": "por",
    "headword": "por",
    "word_type": "preposition",
@@ -4057,7 +4380,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "Eu quero um hotel = I want a hotel. Followed by a noun, or by an infinitive in later lessons (eu quero ir)."
+    "Eu quero um hotel = I want a hotel. Followed by a noun, or by an infinitive in later lessons (eu quero ir).",
+    "Se você quiser = if you want: quiser is the future subjunctive, used after se. See the form quiser."
    ],
    "tags": [
     "pimsleur",
@@ -4253,6 +4577,56 @@
    "tags": [
     "pimsleur",
     "lesson05"
+   ]
+  },
+  {
+   "id": "se",
+   "headword": "se",
+   "word_type": "conjunction",
+   "english": "if",
+   "part_of_speech": "conjunction",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A door held open on a hinge: if you step through, the room is yours.",
+   "root": "Latin sī ‘if’",
+   "source_language": "Latin",
+   "root_image": "Latin sī = if: the small word that opens a condition, a door that may or may not be used.",
+   "definition_pt": "Introduz uma condição: “Se você quiser.”",
+   "literal": "“if”",
+   "parts": "single word",
+   "parts_meaning": "sī = if",
+   "origin": "Latin sī → Portuguese se. The vowel opened to the unstressed e, pronounced ee [si]. After se, Portuguese uses the future subjunctive for things that may happen: Se você quiser, Se eu puder.",
+   "history": [
+    "English link: Latin sī survives in the loan quasi (quam + sī, ‘as if’). English if is Germanic."
+   ],
+   "cognates": [
+    "Spanish si",
+    "Italian se",
+    "French si",
+    "Latin sī"
+   ],
+   "pt_family": [
+    "senão (otherwise; se + não)",
+    "como se (as if)",
+    "se não (if not)",
+    "mesmo se (even if)",
+    "e se…? (what if…?)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "senão (otherwise)"
+   ],
+   "culture": [],
+   "notes": [
+    "Pronounced like English see [si].",
+    "se + future subjunctive is the polite opener: Se você quiser (if you like), Se você puder (if you can).",
+    "Same spelling as the reflexive pronoun se (se lava, ‘washes oneself’), which comes later."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
    ]
   },
   {
@@ -6417,6 +6791,145 @@
    "accept_also": []
   },
   {
+   "id": "comprar",
+   "lemma_id": "comprar",
+   "form": "comprar",
+   "label": "infinitive · to buy",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 13,
+   "english": "to buy",
+   "part_of_speech": "verb (comprar), infinitive",
+   "audio": "comprar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo, depois de vai, quero, posso: “Eu vou comprar.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "compr- (buy) + -ar (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb: vou comprar, posso comprar, quero comprar."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "compro",
+   "lemma_id": "comprar",
+   "form": "compro",
+   "label": "eu · I buy",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "I buy",
+   "part_of_speech": "verb (comprar), 1st person",
+   "audio": "compro.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu dou dinheiro e recebo uma coisa.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "compr- (buy) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "compra",
+   "lemma_id": "comprar",
+   "form": "compra",
+   "label": "você / ele / ela · buys",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "(you/he/she) buy(s)",
+   "part_of_speech": "verb (comprar), 3rd person",
+   "audio": "compra.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Você, ele ou ela paga por uma coisa: “Você compra pão?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "compr- (buy) + -a (3rd-person present, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Spelled like the noun compra (a purchase): context tells which one."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "compramos",
+   "lemma_id": "comprar",
+   "form": "compramos",
+   "label": "nós · we buy",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "we buy",
+   "part_of_speech": "verb (comprar), 1st person plural",
+   "audio": "compramos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "compr- (buy) + -amos (we, -ar verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "compram",
+   "lemma_id": "comprar",
+   "form": "compram",
+   "label": "vocês / eles / elas · buy",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "you all buy; they buy",
+   "part_of_speech": "verb (comprar), 3rd person plural",
+   "audio": "compram.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "compr- (buy) + -am (3rd-person plural)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "custar",
    "lemma_id": "custar",
    "form": "custar",
@@ -8228,6 +8741,152 @@
    "accept_also": []
   },
   {
+   "id": "haver",
+   "lemma_id": "haver",
+   "form": "haver",
+   "label": "infinitive · to have; there to be",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 12,
+   "english": "to have (formal); there to be",
+   "part_of_speech": "verb (haver), infinitive",
+   "audio": "haver.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo, depois de vai ou de outro verbo: “Vai haver tempo.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "hav- (have) + -er (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb: vai haver, deve haver. Rare in speech; the one form you will meet daily is há."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "ha",
+   "lemma_id": "haver",
+   "form": "há",
+   "label": "impersonal · there is / there are",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "present",
+   "taught": true,
+   "lesson": 12,
+   "english": "there is, there are",
+   "part_of_speech": "verb (haver), impersonal",
+   "audio": "ha.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand sweeps over a shelf and everything on it appears: there are things there.",
+   "definition_pt": "Existe, existem: “Há coisas boas lá.”",
+   "root": "Latin habet ‘he/she/it has’",
+   "root_image": "Latin habet = it holds: what is held exists.",
+   "literal": "“it has” → “there is / there are”",
+   "parts": "há (impersonal 3rd person of haver)",
+   "parts_meaning": "habet = it has, there is",
+   "origin": "Latin habet → há. It is impersonal: it has no subject, so it never changes for singular or plural: Há uma coisa. Há muitas coisas. The accent separates it from the preposition a.",
+   "notes": [
+    "Same for one or many: Há uma coisa. Há coisas.",
+    "Negative: Não há muito tempo.",
+    "In speech Brazilians usually say tem instead: Tem coisas boas lá.",
+    "há + time = ago: há dois dias."
+   ],
+   "accept_also": [
+    "ha"
+   ]
+  },
+  {
+   "id": "hoje",
+   "lemma_id": "hoje",
+   "form": "hoje",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "today",
+   "part_of_speech": "adverb of time",
+   "audio": "hoje.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "hora",
+   "lemma_id": "hora",
+   "form": "hora",
+   "label": "singular",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "hour; time (of day)",
+   "part_of_speech": "noun (fem.)",
+   "audio": "hora.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "horas",
+   "lemma_id": "hora",
+   "form": "horas",
+   "label": "plural · also clock time",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "hours; clock time (A que horas?)",
+   "part_of_speech": "noun (fem. plural)",
+   "audio": "horas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Several clock faces in a row, each showing a different hour.",
+   "definition_pt": "Mais de uma hora; também a hora do relógio: “A que horas?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Clock time is always plural: Que horas são? A que horas? Only 1:00 is singular: É uma hora."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "o_hotel",
    "lemma_id": "hotel",
    "form": "o hotel",
@@ -8628,6 +9287,33 @@
    "english": "soon; therefore",
    "part_of_speech": "adverb",
    "audio": "logo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "mais",
+   "lemma_id": "mais",
+   "form": "mais",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 13,
+   "english": "more",
+   "part_of_speech": "adverb / quantifier",
+   "audio": "mais.mp3",
    "photo": "",
    "photo_credit": "",
    "scene": "",
@@ -9821,6 +10507,149 @@
    "accept_also": []
   },
   {
+   "id": "poder",
+   "lemma_id": "poder",
+   "form": "poder",
+   "label": "infinitive · to be able to",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 13,
+   "english": "to be able to, can, may",
+   "part_of_speech": "verb (poder), infinitive",
+   "audio": "poder.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo, depois de outro verbo: “Eu quero poder comprar.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pod- (be able) + -er (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "After poder itself, the second verb is also infinitive: pode comprar, posso pagar."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "posso",
+   "lemma_id": "poder",
+   "form": "posso",
+   "label": "eu · I can",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "I can, I may",
+   "part_of_speech": "verb (poder), 1st person",
+   "audio": "posso.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu tenho permissão ou capacidade: “Posso entrar?”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "poss- (irregular stem) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Irregular: the eu form is posso, not podo. Open o: [ˈpɔsu]."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "pode",
+   "lemma_id": "poder",
+   "form": "pode",
+   "label": "você / ele / ela · can",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "(you/he/she) can, may",
+   "part_of_speech": "verb (poder), 3rd person",
+   "audio": "pode.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Você, ele ou ela tem permissão ou capacidade: “Você pode comprar coisas.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pod- (be able) + -e (3rd-person present, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Pode ser = maybe. Pode! = Go ahead!"
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "podemos",
+   "lemma_id": "poder",
+   "form": "podemos",
+   "label": "nós · we can",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "we can, we may",
+   "part_of_speech": "verb (poder), 1st person plural",
+   "audio": "podemos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pod- (be able) + -emos (we, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Here the stress is on -de-: po-DEH-mos, so the first o is unstressed."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "podem",
+   "lemma_id": "poder",
+   "form": "podem",
+   "label": "vocês / eles / elas · can",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "you all can; they can",
+   "part_of_speech": "verb (poder), 3rd person plural",
+   "audio": "podem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "pod- (be able) + -em (3rd-person plural, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "por",
    "lemma_id": "por",
    "form": "por",
@@ -10542,6 +11371,37 @@
    ]
   },
   {
+   "id": "quiser",
+   "lemma_id": "querer",
+   "form": "quiser",
+   "label": "você / ele / ela · future subjunctive (after se)",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "future subjunctive",
+   "taught": true,
+   "lesson": 12,
+   "english": "(if) you/he/she want(s)",
+   "part_of_speech": "verb (querer), future subjunctive, 3rd person",
+   "audio": "quiser.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "An open palm held out, leaving the choice to the other person: only if you like.",
+   "definition_pt": "Forma do futuro do subjuntivo, usada depois de se: “Se você quiser.”",
+   "root": "Latin quaerere ‘to seek’, irregular stem quis-",
+   "root_image": "The same seeking root as quero and quer, but the stem changes to quis-, as in eu quis (I wanted).",
+   "literal": "“if you (ever) want”",
+   "parts": "quis- (irregular stem) + -er (future subjunctive, 3rd person)",
+   "parts_meaning": "quis- = the stem of the past ‘wanted’; -er = future subjunctive ending",
+   "origin": "The future subjunctive comes from Latin future-perfect forms. Portuguese still uses it after se, quando and assim que for things that have not happened yet: Se você quiser, Quando você quiser. Irregular stem quis- is shared with the past: eu quis.",
+   "notes": [
+    "Used after se: Se você quiser (if you want, whenever you like). A polite, open offer that leaves the choice to the other person.",
+    "Not the same as quer (you want, present). quer = a fact now; quiser = a possibility.",
+    "Other persons: se eu quiser, se nós quisermos, se vocês quiserem."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "quinze",
    "lemma_id": "quinze",
    "form": "quinze",
@@ -10820,6 +11680,33 @@
     "eles sabem",
     "elas sabem"
    ]
+  },
+  {
+   "id": "se",
+   "lemma_id": "se",
+   "form": "se",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "if",
+   "part_of_speech": "conjunction",
+   "audio": "se.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
   },
   {
    "id": "seis",
@@ -14902,6 +15789,759 @@
     "pimsleur",
     "lesson11"
    ]
+  },
+  {
+   "id": "hoje_nao",
+   "phrase": "Hoje não.",
+   "english": "Not today.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Hoje=hoje#hoje",
+    "Não=nao#nao"
+   ],
+   "audio": "hoje_nao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A palm raised, a warm smile, a head shaking gently: the invitation is welcome, today is not the day.",
+   "root": "hoje ‘today’ + não ‘not’",
+   "source_language": "Portuguese",
+   "root_image": "Hoje não = “Today not.” A short, polite refusal that leaves tomorrow open.",
+   "definition_pt": "Digo que hoje não posso ou não quero.",
+   "literal": "“Today, no.”",
+   "parts": "hoje + não",
+   "parts_meaning": "hoje = today; não = no, not",
+   "origin": "Two words, no verb: Portuguese answers with the time word plus não. Compare Eu não (not me) and Por que não? (why not?).",
+   "history": [],
+   "cognates": [
+    "Spanish Hoy no",
+    "Italian Oggi no",
+    "French Pas aujourd’hui"
+   ],
+   "pt_family": [
+    "Hoje não",
+    "Amanhã sim",
+    "Eu não",
+    "Agora não"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A gentle way to decline: the idea is fine, just not today."
+   ],
+   "notes": [
+    "Often followed by Amanhã? (Tomorrow?).",
+    "hoje has a silent h: OH-zhee."
+   ],
+   "accept_also": [
+    "hoje nao"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "se_voce_quiser",
+   "phrase": "Se você quiser.",
+   "english": "If you want. / If you like.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Se=se#se",
+    "você=voce#voce",
+    "quiser=querer#quiser"
+   ],
+   "audio": "se_voce_quiser.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "An open palm held out toward someone, leaving the choice entirely with them.",
+   "root": "se ‘if’ + você ‘you’ + quiser ‘(you) want’",
+   "source_language": "Portuguese",
+   "root_image": "Se você quiser = “If you want.” A polite offer: no pressure, the choice is yours.",
+   "definition_pt": "Ofereço algo e deixo a decisão para a outra pessoa.",
+   "literal": "“If you want”",
+   "parts": "se + você + quiser",
+   "parts_meaning": "se = if; você = you; quiser = (you) want (future subjunctive)",
+   "origin": "After se, Portuguese uses the future subjunctive for things that have not happened yet: quiser, not quer. Quer = want now; quiser = if you ever want.",
+   "history": [],
+   "cognates": [
+    "Spanish Si quieres / si usted quiere",
+    "Italian Se vuole",
+    "French Si vous voulez"
+   ],
+   "pt_family": [
+    "Se você quiser",
+    "Se você puder",
+    "O que você quer?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Brazilians often tack this on to invitations and offers: Vamos ao restaurante, se você quiser."
+   ],
+   "notes": [
+    "Compare Você quer? (do you want, now) with Se você quiser (if you want).",
+    "quiser is the future subjunctive of querer, used after se."
+   ],
+   "accept_also": [
+    "se voce quiser"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "a_que_horas",
+   "phrase": "A que horas?",
+   "english": "At what time?",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "A=a_prep#a_prep",
+    "que=que#que",
+    "horas=hora#horas"
+   ],
+   "audio": "a_que_horas.mp3",
+   "photo": "hora.jpg",
+   "photo_credit": "fw190a8 / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/59043488@N00/1361716418",
+   "scene": "A finger tapping the face of a clock: when does it happen?",
+   "root": "a ‘at’ + que ‘what’ + horas ‘hours’",
+   "source_language": "Portuguese",
+   "root_image": "A que horas? = “At what hours?” The clock face is plural in Portuguese.",
+   "definition_pt": "Pergunta o momento do dia em que uma coisa acontece.",
+   "literal": "“At what hours?”",
+   "parts": "a + que + horas",
+   "parts_meaning": "a = at; que = what; horas = hours",
+   "origin": "a (at) + que (what) + horas. Time words are plural for clock time, as in Que horas são? The answer uses às: às oito.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿A qué hora?",
+    "Italian A che ora?",
+    "French À quelle heure ?"
+   ],
+   "pt_family": [
+    "Que horas são?",
+    "Às oito",
+    "Quanto tempo?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "The standard way to ask when: A que horas é o restaurante? Answer with às (at the hours): às oito (at eight)."
+   ],
+   "notes": [
+    "Compare Quanto tempo? (how long) with A que horas? (at what time). See the comparison hora and tempo.",
+    "The a here is the preposition (a_prep), not the article."
+   ],
+   "accept_also": [
+    "a que horas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "nao_ha_muito_tempo",
+   "phrase": "Não há muito tempo.",
+   "english": "There isn’t much time.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Não=nao#nao",
+    "há=haver#ha",
+    "muito=muito#muito",
+    "tempo=tempo#tempo"
+   ],
+   "audio": "nao_ha_muito_tempo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Sand running thin in an hourglass, only a thin stream left in the top.",
+   "root": "não ‘not’ + há ‘there is’ + muito ‘much’ + tempo ‘time’",
+   "source_language": "Portuguese",
+   "root_image": "Não há muito tempo = “Not there-is much time.” há is impersonal: something simply exists, or does not.",
+   "definition_pt": "Digo que o tempo livre é pouco.",
+   "literal": "“There is not much time”",
+   "parts": "não + há + muito + tempo",
+   "parts_meaning": "não = not; há = there is; muito = much; tempo = time",
+   "origin": "Impersonal há stays singular. muito is masculine singular here to agree with tempo. In speech the same idea is Não tem muito tempo.",
+   "history": [],
+   "cognates": [
+    "Spanish No hay mucho tiempo",
+    "Italian Non c’è molto tempo",
+    "French Il n’y a pas beaucoup de temps"
+   ],
+   "pt_family": [
+    "Não há problema",
+    "Quanto tempo você tem?",
+    "Eu não tenho tempo"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare Eu não tenho muito tempo (I don’t have much time): personal vs impersonal.",
+    "See the comparison há and tem."
+   ],
+   "accept_also": [
+    "nao ha muito tempo"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "por_que_nao",
+   "phrase": "Por que não?",
+   "english": "Why not?",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Por=por#por",
+    "que=que#que",
+    "não=nao#nao"
+   ],
+   "audio": "por_que_nao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A raised eyebrow and a half-smile after hearing no: why not?",
+   "root": "por ‘for’ + que ‘what’ + não ‘not’",
+   "source_language": "Portuguese",
+   "root_image": "Por que não? = “For what not?” The question, and also a cheerful ‘sure, why not!’",
+   "definition_pt": "Pergunto a razão de um não, ou aceito: “Por que não?”",
+   "literal": "“Why not?”",
+   "parts": "por + que + não",
+   "parts_meaning": "por = for; que = what; não = not",
+   "origin": "por que is two words, no accent, because it asks inside the sentence. Compare Por quê? (the accent when it is last) and porque (because). See the comparison.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Por qué no?",
+    "Italian Perché no?",
+    "French Pourquoi pas ?"
+   ],
+   "pt_family": [
+    "Por quê?",
+    "Porque…",
+    "Hoje não"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Also a friendly yes, said with a smile: Vamos ao restaurante? — Por que não?"
+   ],
+   "notes": [
+    "Two words, no accent: por que não? (not porque, not por quê).",
+    "Typical answer: Porque… (because…)."
+   ],
+   "accept_also": [
+    "por que nao",
+    "porque nao"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "eu_nao",
+   "phrase": "Eu não.",
+   "english": "Not me. / I don’t.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Eu=eu#eu",
+    "não=nao#nao"
+   ],
+   "audio": "eu_nao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "One hand on the chest, one palm turned outward, a small shake of the head: not me.",
+   "root": "eu ‘I’ + não ‘not’",
+   "source_language": "Portuguese",
+   "root_image": "Eu não = “I not.” The whole answer, with the verb understood.",
+   "definition_pt": "Digo que eu não faço, não quero ou não sou.",
+   "literal": "“Me, no.”",
+   "parts": "eu + não",
+   "parts_meaning": "eu = I; não = not",
+   "origin": "Portuguese leaves the verb out in short answers: Quem quer? — Eu não. Compare Eu não sei and Eu não quero nada, where the verb is spoken.",
+   "history": [],
+   "cognates": [
+    "Spanish Yo no",
+    "Italian Io no",
+    "French Moi non"
+   ],
+   "pt_family": [
+    "Eu não sei",
+    "Eu não quero nada",
+    "Hoje não"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Used to answer a question about you: Você gosta de vitaminas? — Eu não."
+   ],
+   "accept_also": [
+    "eu nao"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "o_que_voce_vai_comprar",
+   "phrase": "O que você vai comprar?",
+   "english": "What are you going to buy?",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "O=o#o",
+    "que=que#que",
+    "você=voce#voce",
+    "vai=ir#vai",
+    "comprar=comprar#comprar"
+   ],
+   "audio": "o_que_voce_vai_comprar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Someone at a stall holding an empty bag, eyes on the shelves: what will it be?",
+   "root": "o que ‘what’ + você ‘you’ + vai ‘go’ + comprar ‘to buy’",
+   "source_language": "Portuguese",
+   "root_image": "O que você vai comprar? = “What you go to-buy?” The near future: ir + infinitive.",
+   "definition_pt": "Pergunta o que a outra pessoa vai comprar.",
+   "literal": "“What are you going to buy?”",
+   "parts": "o que + você + vai + comprar",
+   "parts_meaning": "o que = what; você = you; vai = goes; comprar = to buy",
+   "origin": "ir + infinitive is the near future: vai comprar = is going to buy. Same frame as Você vai pagar and O que você quer?",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Qué vas a comprar?",
+    "Italian Che cosa compri?",
+    "French Qu’est-ce que vous allez acheter ?"
+   ],
+   "pt_family": [
+    "O que você quer?",
+    "O que é isso?",
+    "Eu vou comprar muitas coisas"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Answer with Eu vou comprar + the thing.",
+    "Compare O que você quer? (what do you want) with O que você vai comprar? (what will you buy)."
+   ],
+   "accept_also": [
+    "o que voce vai comprar"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "eu_vou_comprar_muitas_coisas",
+   "phrase": "Eu vou comprar muitas coisas.",
+   "english": "I’m going to buy a lot of things.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Eu=eu#eu",
+    "vou=ir#vou",
+    "comprar=comprar#comprar",
+    "muitas=muito#muitas",
+    "coisas=coisa#coisas"
+   ],
+   "audio": "eu_vou_comprar_muitas_coisas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Arms full of paper bags, a person grinning at the open door of a shop.",
+   "root": "eu ‘I’ + vou ‘go’ + comprar ‘to buy’ + muitas ‘many’ + coisas ‘things’",
+   "source_language": "Portuguese",
+   "root_image": "Eu vou comprar muitas coisas = “I go to-buy many things.” ir + infinitive, and muitas agrees with coisas.",
+   "definition_pt": "Digo que vou comprar uma quantidade grande de coisas.",
+   "literal": "“I’m going to buy many things”",
+   "parts": "eu + vou + comprar + muitas + coisas",
+   "parts_meaning": "eu = I; vou = I go; comprar = to buy; muitas = many (fem. plural); coisas = things",
+   "origin": "muito agrees with the noun it quantifies: muitas coisas (fem. plural). The near future is vou + infinitive.",
+   "history": [],
+   "cognates": [
+    "Spanish Voy a comprar muchas cosas",
+    "Italian Comprerò molte cose",
+    "French Je vais acheter beaucoup de choses"
+   ],
+   "pt_family": [
+    "Eu vou pagar",
+    "Eu quero comprar",
+    "muitos dólares"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare muitas coisas (many things; agrees) with muito boas (very good; does not change). See the comparison."
+   ],
+   "accept_also": [
+    "eu vou comprar muitas coisas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "voce_pode_comprar_coisas",
+   "phrase": "Você pode comprar coisas.",
+   "english": "You can buy things.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Você=voce#voce",
+    "pode=poder#pode",
+    "comprar=comprar#comprar",
+    "coisas=coisa#coisas"
+   ],
+   "audio": "voce_pode_comprar_coisas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A shopkeeper opening both hands toward the shelves: help yourself, everything is available.",
+   "root": "você ‘you’ + pode ‘can’ + comprar ‘to buy’ + coisas ‘things’",
+   "source_language": "Portuguese",
+   "root_image": "Você pode comprar coisas = “You can to-buy things.” poder + infinitive.",
+   "definition_pt": "Digo que a outra pessoa pode, ou tem permissão para, comprar coisas.",
+   "literal": "“You can buy things”",
+   "parts": "você + pode + comprar + coisas",
+   "parts_meaning": "você = you; pode = can; comprar = to buy; coisas = things",
+   "origin": "poder is followed by the infinitive: pode comprar. The same pattern as quero comprar and vai comprar.",
+   "history": [],
+   "cognates": [
+    "Spanish Usted puede comprar cosas",
+    "Italian Puoi comprare cose",
+    "French Vous pouvez acheter des choses"
+   ],
+   "pt_family": [
+    "Eu posso pagar",
+    "Você pode ir",
+    "Pode ser"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "pode = may / can: here it means it is allowed or possible.",
+    "Pode! on its own = Go ahead!"
+   ],
+   "accept_also": [
+    "voce pode comprar coisas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "ha_coisas_boas_la",
+   "phrase": "Há coisas boas lá.",
+   "english": "There are good things there.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Há=haver#ha",
+    "coisas=coisa#coisas",
+    "boas=bom#boas",
+    "lá=la#la"
+   ],
+   "audio": "ha_coisas_boas_la.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A pointing finger sweeping across a distant market stall full of bright things.",
+   "root": "há ‘there are’ + coisas ‘things’ + boas ‘good’ + lá ‘there’",
+   "source_language": "Portuguese",
+   "root_image": "Há coisas boas lá = “There-are things good there.” boas agrees with coisas (fem. plural); há stays singular.",
+   "definition_pt": "Digo que existem coisas boas em um lugar, longe de mim.",
+   "literal": "“There are good things there”",
+   "parts": "há + coisas + boas + lá",
+   "parts_meaning": "há = there is/are; coisas = things; boas = good (fem. plural); lá = there",
+   "origin": "Impersonal há never changes. The adjective boas agrees with coisas: feminine plural. In speech, Tem coisas boas lá says the same.",
+   "history": [],
+   "cognates": [
+    "Spanish Hay cosas buenas allí",
+    "Italian Ci sono cose buone là",
+    "French Il y a de bonnes choses là-bas"
+   ],
+   "pt_family": [
+    "Há vitaminas muito boas",
+    "Tem coisas boas aqui",
+    "Não há muito tempo"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare aqui (here) and lá (there). See the comparison.",
+    "boas is the feminine plural of bom."
+   ],
+   "accept_also": [
+    "ha coisas boas la"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "nao_muitos",
+   "phrase": "Não muitos.",
+   "english": "Not many.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Não=nao#nao",
+    "muitos=muito#muitos"
+   ],
+   "audio": "nao_muitos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand held out with only two or three fingers raised: not many.",
+   "root": "não ‘not’ + muitos ‘many’",
+   "source_language": "Portuguese",
+   "root_image": "Não muitos = “Not many.” A short answer: the noun is understood.",
+   "definition_pt": "Digo que a quantidade é pequena, e a pergunta já diz o que é.",
+   "literal": "“Not many”",
+   "parts": "não + muitos",
+   "parts_meaning": "não = not; muitos = many (masc. plural)",
+   "origin": "muitos stands for a plural masculine noun left out: Quantos? — Não muitos. Compare Não muito, where muito is an adverb (‘not very’).",
+   "history": [],
+   "cognates": [
+    "Spanish No muchos",
+    "Italian Non molti",
+    "French Pas beaucoup"
+   ],
+   "pt_family": [
+    "Não muito",
+    "Não é muito",
+    "muitos dólares"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "muitos agrees with the noun that is understood: coisas → muitas, dólares → muitos.",
+    "Compare Não muito (not very)."
+   ],
+   "accept_also": [
+    "nao muitos"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "ha_vitaminas_muito_boas",
+   "phrase": "Há vitaminas muito boas.",
+   "english": "There are very good smoothies.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Há=haver#ha",
+    "vitaminas=vitamina#vitaminas",
+    "muito=muito#muito",
+    "boas=bom#boas"
+   ],
+   "audio": "ha_vitaminas_muito_boas.mp3",
+   "photo": "vitamina.jpg",
+   "photo_credit": "UniversityBlogSpot / CC BY 2.0 / Flickr: https://www.flickr.com/photos/90617638@N04/8356193238",
+   "scene": "A juice-bar counter lined with tall frothy glasses, and a hand pointing to the best ones.",
+   "root": "há ‘there are’ + vitaminas + muito ‘very’ + boas ‘good’",
+   "source_language": "Portuguese",
+   "root_image": "Há vitaminas muito boas = “There-are smoothies very good.” muito before an adjective stays unchanged.",
+   "definition_pt": "Digo que existem vitaminas excelentes.",
+   "literal": "“There are very good smoothies”",
+   "parts": "há + vitaminas + muito + boas",
+   "parts_meaning": "há = there are; vitaminas = smoothies; muito = very; boas = good (fem. plural)",
+   "origin": "muito before an adjective is an adverb (‘very’) and never changes, while boas agrees with vitaminas: muito boas, not muitas boas.",
+   "history": [],
+   "cognates": [
+    "Spanish Hay batidos muy buenos",
+    "Italian Ci sono frullati molto buoni",
+    "French Il y a de très bons smoothies"
+   ],
+   "pt_family": [
+    "Eu gosto de vitaminas",
+    "Há coisas boas lá",
+    "muito bom"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare muitas coisas (many things) with muito boas (very good).",
+    "In Brazil vitaminas are blended fruit-and-milk drinks."
+   ],
+   "accept_also": [
+    "ha vitaminas muito boas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "quantas_coisas",
+   "phrase": "Quantas coisas?",
+   "english": "How many things?",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Quantas=quanto#quantas",
+    "coisas=coisa#coisas"
+   ],
+   "audio": "quantas_coisas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A pair of hands lifting items off a counter one by one while someone counts out loud.",
+   "root": "quantas ‘how many’ + coisas ‘things’",
+   "source_language": "Portuguese",
+   "root_image": "Quantas coisas? = “How-many things?” quantas agrees with coisas (feminine plural).",
+   "definition_pt": "Pergunta o número de coisas.",
+   "literal": "“How many things?”",
+   "parts": "quantas + coisas",
+   "parts_meaning": "quantas = how many (fem. plural); coisas = things",
+   "origin": "quanto agrees with the noun it counts: coisas is feminine plural, so quantas. Compare Quanto custa? (how much) and Quanto tempo? (how much time, masculine).",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Cuántas cosas?",
+    "Italian Quante cose?",
+    "French Combien de choses ?"
+   ],
+   "pt_family": [
+    "Quanto custa?",
+    "Quantos dólares?",
+    "Eu vou comprar muitas coisas"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Natural reply to Eu vou comprar muitas coisas: Quantas coisas?",
+    "quantas is the feminine plural of quanto."
+   ],
+   "accept_also": [
+    "quantas coisas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "mas_eu_pago",
+   "phrase": "Mas eu pago.",
+   "english": "But I’ll pay. / But I pay.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Mas=mas#mas",
+    "eu=eu#eu",
+    "pago=pagar#pago"
+   ],
+   "audio": "mas_eu_pago.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand slides a wallet across the table, one finger raised: wait, this one is on me.",
+   "root": "mas ‘but’ + eu ‘I’ + pago ‘(I) pay’",
+   "source_language": "Portuguese",
+   "root_image": "Mas eu pago = “But I pay.” A small turn in the conversation: whatever you said, I’m covering it.",
+   "definition_pt": "Digo que eu pago a conta, apesar do que foi dito.",
+   "literal": "“But I pay”",
+   "parts": "mas + eu + pago",
+   "parts_meaning": "mas = but; eu = I; pago = I pay",
+   "origin": "mas (but, from Latin magis) turns the sentence around. The present tense pago also covers the near future here: ‘I’ll pay’. Compare Você não vai pagar (You’re not going to pay) and Eu vou pagar (I’m going to pay).",
+   "history": [],
+   "cognates": [
+    "Spanish Pero yo pago",
+    "Italian Ma pago io",
+    "French Mais je paie"
+   ],
+   "pt_family": [
+    "Você não vai pagar",
+    "Eu vou pagar",
+    "mas não",
+    "mas eu quero"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "The classic answer in a restaurant when someone says A conta? Você não vai pagar!: Mas eu pago! A friendly argument over the bill."
+   ],
+   "notes": [
+    "mas (but) is spelled with one s and no i; mais (more) has an i. See the comparison mas and mais.",
+    "Eu pago = I pay / I will pay: the eu is added for emphasis, ‘I’ll be the one.’"
+   ],
+   "accept_also": [
+    "mas eu pago"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "eu_posso_pagar",
+   "phrase": "Eu posso pagar.",
+   "english": "I can pay.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Eu=eu#eu",
+    "posso=poder#posso",
+    "pagar=pagar#pagar"
+   ],
+   "audio": "eu_posso_pagar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand resting on a wallet, a calm nod: the money is there, it can be done.",
+   "root": "eu ‘I’ + posso ‘(I) can’ + pagar ‘to pay’",
+   "source_language": "Portuguese",
+   "root_image": "Eu posso pagar = “I can to-pay.” poder + infinitive: able, and free, to pay.",
+   "definition_pt": "Digo que tenho dinheiro, ou permissão, para pagar.",
+   "literal": "“I can pay”",
+   "parts": "eu + posso + pagar",
+   "parts_meaning": "eu = I; posso = I can; pagar = to pay",
+   "origin": "poder is followed by the infinitive: posso pagar, like pode comprar and vai pagar. posso is the irregular eu form of poder (not podo); the stressed o is open [ˈpɔsu].",
+   "history": [],
+   "cognates": [
+    "Spanish Puedo pagar",
+    "Italian Posso pagare",
+    "French Je peux payer"
+   ],
+   "pt_family": [
+    "Você pode comprar coisas",
+    "Eu vou pagar",
+    "Mas eu pago",
+    "Você não vai pagar"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A polite offer when the bill arrives: Eu posso pagar. Compare the firmer Mas eu pago."
+   ],
+   "notes": [
+    "Compare Eu pago (I pay, I’ll pay) with Eu posso pagar (I am able to pay / I may pay).",
+    "The second verb stays in the infinitive: posso pagar, not posso pago."
+   ],
+   "accept_also": [
+    "eu posso pagar"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
   }
  ],
  "sentences": [
@@ -17946,6 +19586,455 @@
    "accept_also": [
     "agua gelada"
    ]
+  },
+  {
+   "id": "hoje__1",
+   "item_id": "hoje",
+   "sentence_pt": "___ não.",
+   "answer": "Hoje",
+   "sentence_en": "Not today.",
+   "accept_also": [
+    "hoje"
+   ]
+  },
+  {
+   "id": "hoje__2",
+   "item_id": "hoje",
+   "sentence_pt": "Eu quero comer ___.",
+   "answer": "hoje",
+   "sentence_en": "I want to eat today.",
+   "accept_also": []
+  },
+  {
+   "id": "se__1",
+   "item_id": "se",
+   "sentence_pt": "Eu vou, ___ você quiser.",
+   "answer": "se",
+   "sentence_en": "I’ll go, if you want.",
+   "accept_also": []
+  },
+  {
+   "id": "se__2",
+   "item_id": "se",
+   "sentence_pt": "___ você quiser.",
+   "answer": "Se",
+   "sentence_en": "If you want.",
+   "accept_also": [
+    "se"
+   ]
+  },
+  {
+   "id": "hora__1",
+   "item_id": "hora",
+   "sentence_pt": "Eu tenho uma ___.",
+   "answer": "hora",
+   "sentence_en": "I have an hour.",
+   "accept_also": []
+  },
+  {
+   "id": "hora__2",
+   "item_id": "hora",
+   "sentence_pt": "Meia ___, por favor.",
+   "answer": "hora",
+   "sentence_en": "Half an hour, please.",
+   "accept_also": []
+  },
+  {
+   "id": "horas__1",
+   "item_id": "horas",
+   "sentence_pt": "Eu tenho duas ___.",
+   "answer": "horas",
+   "sentence_en": "I have two hours.",
+   "accept_also": []
+  },
+  {
+   "id": "horas__2",
+   "item_id": "horas",
+   "sentence_pt": "A que ___?",
+   "answer": "horas",
+   "sentence_en": "At what time?",
+   "accept_also": []
+  },
+  {
+   "id": "haver__1",
+   "item_id": "haver",
+   "sentence_pt": "Não vai ___ muito tempo.",
+   "answer": "haver",
+   "sentence_en": "There won’t be much time.",
+   "accept_also": []
+  },
+  {
+   "id": "haver__2",
+   "item_id": "haver",
+   "sentence_pt": "Vai ___ vitaminas lá?",
+   "answer": "haver",
+   "sentence_en": "Will there be smoothies there?",
+   "accept_also": []
+  },
+  {
+   "id": "ha__1",
+   "item_id": "ha",
+   "sentence_pt": "___ coisas boas lá.",
+   "answer": "Há",
+   "sentence_en": "There are good things there.",
+   "accept_also": [
+    "há",
+    "ha"
+   ]
+  },
+  {
+   "id": "ha__2",
+   "item_id": "ha",
+   "sentence_pt": "Não ___ muito tempo.",
+   "answer": "há",
+   "sentence_en": "There isn’t much time.",
+   "accept_also": [
+    "ha"
+   ]
+  },
+  {
+   "id": "poder__1",
+   "item_id": "poder",
+   "sentence_pt": "Eu quero ___ comprar coisas.",
+   "answer": "poder",
+   "sentence_en": "I want to be able to buy things.",
+   "accept_also": []
+  },
+  {
+   "id": "poder__2",
+   "item_id": "poder",
+   "sentence_pt": "Você vai ___ comer aqui.",
+   "answer": "poder",
+   "sentence_en": "You’ll be able to eat here.",
+   "accept_also": []
+  },
+  {
+   "id": "posso__1",
+   "item_id": "posso",
+   "sentence_pt": "Eu ___ comprar muitas coisas.",
+   "answer": "posso",
+   "sentence_en": "I can buy many things.",
+   "accept_also": []
+  },
+  {
+   "id": "posso__2",
+   "item_id": "posso",
+   "sentence_pt": "Eu não ___ pagar.",
+   "answer": "posso",
+   "sentence_en": "I can’t pay.",
+   "accept_also": []
+  },
+  {
+   "id": "pode__1",
+   "item_id": "pode",
+   "sentence_pt": "Você ___ comprar coisas.",
+   "answer": "pode",
+   "sentence_en": "You can buy things.",
+   "accept_also": []
+  },
+  {
+   "id": "pode__2",
+   "item_id": "pode",
+   "sentence_pt": "Ela ___ comer aqui.",
+   "answer": "pode",
+   "sentence_en": "She can eat here.",
+   "accept_also": []
+  },
+  {
+   "id": "podemos__1",
+   "item_id": "podemos",
+   "sentence_pt": "Nós ___ ir ao restaurante.",
+   "answer": "podemos",
+   "sentence_en": "We can go to the restaurant.",
+   "accept_also": []
+  },
+  {
+   "id": "podem__1",
+   "item_id": "podem",
+   "sentence_pt": "Eles ___ pagar em dinheiro.",
+   "answer": "podem",
+   "sentence_en": "They can pay in cash.",
+   "accept_also": []
+  },
+  {
+   "id": "podem__2",
+   "item_id": "podem",
+   "sentence_pt": "Vocês ___ ficar aqui.",
+   "answer": "podem",
+   "sentence_en": "You all can stay here.",
+   "accept_also": []
+  },
+  {
+   "id": "comprar__1",
+   "item_id": "comprar",
+   "sentence_pt": "Eu vou ___ uma água.",
+   "answer": "comprar",
+   "sentence_en": "I’m going to buy a water.",
+   "accept_also": []
+  },
+  {
+   "id": "comprar__2",
+   "item_id": "comprar",
+   "sentence_pt": "Você quer ___ vitaminas?",
+   "answer": "comprar",
+   "sentence_en": "Do you want to buy smoothies?",
+   "accept_also": []
+  },
+  {
+   "id": "compro__1",
+   "item_id": "compro",
+   "sentence_pt": "Eu ___ pão.",
+   "answer": "compro",
+   "sentence_en": "I buy bread.",
+   "accept_also": []
+  },
+  {
+   "id": "compro__2",
+   "item_id": "compro",
+   "sentence_pt": "Eu não ___ nada.",
+   "answer": "compro",
+   "sentence_en": "I don’t buy anything.",
+   "accept_also": []
+  },
+  {
+   "id": "compra__1",
+   "item_id": "compra",
+   "sentence_pt": "Você ___ uma água?",
+   "answer": "compra",
+   "sentence_en": "Do you buy a water?",
+   "accept_also": []
+  },
+  {
+   "id": "compra__2",
+   "item_id": "compra",
+   "sentence_pt": "Ela ___ pão de queijo.",
+   "answer": "compra",
+   "sentence_en": "She buys cheese bread.",
+   "accept_also": []
+  },
+  {
+   "id": "compramos__1",
+   "item_id": "compramos",
+   "sentence_pt": "Nós ___ pães.",
+   "answer": "compramos",
+   "sentence_en": "We buy bread rolls.",
+   "accept_also": []
+  },
+  {
+   "id": "compram__1",
+   "item_id": "compram",
+   "sentence_pt": "Eles ___ muitas coisas.",
+   "answer": "compram",
+   "sentence_en": "They buy many things.",
+   "accept_also": []
+  },
+  {
+   "id": "quiser__1",
+   "item_id": "quiser",
+   "sentence_pt": "Eu vou, se você ___.",
+   "answer": "quiser",
+   "sentence_en": "I’ll go, if you want.",
+   "accept_also": []
+  },
+  {
+   "id": "quiser__2",
+   "item_id": "quiser",
+   "sentence_pt": "Se você ___, eu pago.",
+   "answer": "quiser",
+   "sentence_en": "If you want, I’ll pay.",
+   "accept_also": []
+  },
+  {
+   "id": "hoje_nao__1",
+   "item_id": "hoje_nao",
+   "sentence_pt": "Vamos ao restaurante? — ___",
+   "answer": "Hoje não.",
+   "sentence_en": "Shall we go to the restaurant? — Not today.",
+   "accept_also": [
+    "Hoje não",
+    "hoje não",
+    "hoje nao"
+   ]
+  },
+  {
+   "id": "se_voce_quiser__1",
+   "item_id": "se_voce_quiser",
+   "sentence_pt": "Vamos ao restaurante? — ___",
+   "answer": "Se você quiser.",
+   "sentence_en": "Shall we go to the restaurant? — If you like.",
+   "accept_also": [
+    "Se você quiser",
+    "se você quiser",
+    "se voce quiser"
+   ]
+  },
+  {
+   "id": "a_que_horas__1",
+   "item_id": "a_que_horas",
+   "sentence_pt": "Vamos ao restaurante. ___",
+   "answer": "A que horas?",
+   "sentence_en": "We’re going to the restaurant. At what time?",
+   "accept_also": [
+    "A que horas",
+    "a que horas"
+   ]
+  },
+  {
+   "id": "nao_ha_muito_tempo__1",
+   "item_id": "nao_ha_muito_tempo",
+   "sentence_pt": "Quanto tempo você tem? — ___",
+   "answer": "Não há muito tempo.",
+   "sentence_en": "How much time do you have? — Not much.",
+   "accept_also": [
+    "Não há muito tempo",
+    "não há muito tempo",
+    "nao ha muito tempo"
+   ]
+  },
+  {
+   "id": "por_que_nao__1",
+   "item_id": "por_que_nao",
+   "sentence_pt": "Hoje não. — ___",
+   "answer": "Por que não?",
+   "sentence_en": "Not today. — Why not?",
+   "accept_also": [
+    "Por que não",
+    "por que não",
+    "por que nao",
+    "porque nao"
+   ]
+  },
+  {
+   "id": "eu_nao__1",
+   "item_id": "eu_nao",
+   "sentence_pt": "Quem quer vitaminas? — ___",
+   "answer": "Eu não.",
+   "sentence_en": "Who wants smoothies? — Not me.",
+   "accept_also": [
+    "Eu não",
+    "eu não",
+    "eu nao"
+   ]
+  },
+  {
+   "id": "o_que_voce_vai_comprar__1",
+   "item_id": "o_que_voce_vai_comprar",
+   "sentence_pt": "No hotel: ___",
+   "answer": "O que você vai comprar?",
+   "sentence_en": "At the hotel: What are you going to buy?",
+   "accept_also": [
+    "O que você vai comprar",
+    "o que você vai comprar",
+    "o que voce vai comprar"
+   ]
+  },
+  {
+   "id": "eu_vou_comprar_muitas_coisas__1",
+   "item_id": "eu_vou_comprar_muitas_coisas",
+   "sentence_pt": "O que você vai comprar? — ___",
+   "answer": "Eu vou comprar muitas coisas.",
+   "sentence_en": "What are you going to buy? — I’m going to buy a lot of things.",
+   "accept_also": [
+    "Eu vou comprar muitas coisas",
+    "eu vou comprar muitas coisas"
+   ]
+  },
+  {
+   "id": "voce_pode_comprar_coisas__1",
+   "item_id": "voce_pode_comprar_coisas",
+   "sentence_pt": "No hotel: ___",
+   "answer": "Você pode comprar coisas.",
+   "sentence_en": "At the hotel: You can buy things.",
+   "accept_also": [
+    "Você pode comprar coisas",
+    "você pode comprar coisas",
+    "voce pode comprar coisas"
+   ]
+  },
+  {
+   "id": "ha_coisas_boas_la__1",
+   "item_id": "ha_coisas_boas_la",
+   "sentence_pt": "O que tem lá? — ___",
+   "answer": "Há coisas boas lá.",
+   "sentence_en": "What’s there? — There are good things there.",
+   "accept_also": [
+    "Há coisas boas lá",
+    "há coisas boas lá",
+    "ha coisas boas la"
+   ]
+  },
+  {
+   "id": "nao_muitos__1",
+   "item_id": "nao_muitos",
+   "sentence_pt": "Quantos dólares você tem? — ___",
+   "answer": "Não muitos.",
+   "sentence_en": "How many dollars do you have? — Not many.",
+   "accept_also": [
+    "Não muitos",
+    "não muitos",
+    "nao muitos"
+   ]
+  },
+  {
+   "id": "ha_vitaminas_muito_boas__1",
+   "item_id": "ha_vitaminas_muito_boas",
+   "sentence_pt": "No restaurante: ___",
+   "answer": "Há vitaminas muito boas.",
+   "sentence_en": "At the restaurant: There are very good smoothies.",
+   "accept_also": [
+    "Há vitaminas muito boas",
+    "há vitaminas muito boas",
+    "ha vitaminas muito boas"
+   ]
+  },
+  {
+   "id": "quantas_coisas__1",
+   "item_id": "quantas_coisas",
+   "sentence_pt": "Eu vou comprar muitas coisas. — ___",
+   "answer": "Quantas coisas?",
+   "sentence_en": "I’m going to buy a lot of things. — How many things?",
+   "accept_also": [
+    "Quantas coisas",
+    "quantas coisas"
+   ]
+  },
+  {
+   "id": "mas_eu_pago__1",
+   "item_id": "mas_eu_pago",
+   "sentence_pt": "Você não vai pagar. — ___",
+   "answer": "Mas eu pago.",
+   "sentence_en": "You’re not going to pay. — But I’ll pay.",
+   "accept_also": [
+    "Mas eu pago",
+    "mas eu pago"
+   ]
+  },
+  {
+   "id": "mais__1",
+   "item_id": "mais",
+   "sentence_pt": "Eu quero ___ água.",
+   "answer": "mais",
+   "sentence_en": "I want more water.",
+   "accept_also": []
+  },
+  {
+   "id": "mais__2",
+   "item_id": "mais",
+   "sentence_pt": "Eu tenho dois, mas quero ___.",
+   "answer": "mais",
+   "sentence_en": "I have two, but I want more.",
+   "accept_also": []
+  },
+  {
+   "id": "eu_posso_pagar__1",
+   "item_id": "eu_posso_pagar",
+   "sentence_pt": "Quanto custa? Eu quero pagar. — ___",
+   "answer": "Eu posso pagar.",
+   "sentence_en": "How much is it? I want to pay. — I can pay.",
+   "accept_also": [
+    "Eu posso pagar",
+    "eu posso pagar"
+   ]
   }
  ],
  "id_map": [
@@ -18642,6 +20731,68 @@
     "g",
     "hard-g",
     "soft-g"
+   ]
+  },
+  {
+   "id": "h_mudo",
+   "title": "Silent h in hoje, hora, há, and hotel",
+   "explanation": "At the start of a word, h is never pronounced. It is only a spelling habit that Portuguese inherited from Latin: hoje, hora, há, hotel all start with a vowel sound. Watch the vowel after the h: hoje has a closed o [ˈoʒi], hora and hotel have an open o [ɔ] / [o] and há is just the vowel a [a]. H does matter in the pairs ch, lh and nh, where it works with the letter before it (that is a different story).",
+   "item_ids": [
+    "hh_hoje",
+    "hh_hora",
+    "hh_ha",
+    "hh_hotel"
+   ],
+   "tags": [
+    "h",
+    "silent"
+   ]
+  },
+  {
+   "id": "poder_posso_pode",
+   "title": "poder, posso, pode, podemos, podem",
+   "explanation": "The o in poder changes with the stress. When it is stressed in posso, pode and podem it opens: [ɔ], like the o in off. When the stress moves to the ending, as in poder and podemos, the o is unstressed and sounds like the o in go. Also notice that the d in pode sounds like the j in jeep [dʒ], because d before final -e sounds like j in Rio and São Paulo, and that ss in posso is a plain s.",
+   "item_ids": [
+    "pp_poder",
+    "pp_posso",
+    "pp_pode",
+    "pp_podemos",
+    "pp_podem"
+   ],
+   "tags": [
+    "o",
+    "stress",
+    "open-closed"
+   ]
+  },
+  {
+   "id": "s_entre_vogais",
+   "title": "s between vowels: coisa, quiser vs posso, isso",
+   "explanation": "A single s between two vowels sounds like z: coisa [ˈkojzɐ], quiser [kiˈzeɾ]. A double ss always stays a plain s: posso [ˈpɔsu], isso [ˈisu]. That is why Portuguese doubles the s in the middle of words: to keep the s sound.",
+   "item_ids": [
+    "zs_coisa",
+    "zs_quiser",
+    "zs_posso",
+    "zs_isso"
+   ],
+   "tags": [
+    "s",
+    "z",
+    "ss"
+   ]
+  },
+  {
+   "id": "mas_mais_s",
+   "title": "mas and mais",
+   "explanation": "mas (but) is one short syllable with a plain a [mas]. mais (more) has the diphthong ai [majs], like the ‘eye’ in English ice: one extra i changes the meaning completely. The final s is s in São Paulo and sh in Rio. Both stay unchanged for gender and number.",
+   "item_ids": [
+    "ms_mas",
+    "ms_mais"
+   ],
+   "tags": [
+    "a",
+    "ai",
+    "diphthong"
    ]
   }
  ],
@@ -20161,6 +22312,294 @@
    "note": "“Kind.” Soft g before e; ending -il sounds like -eew.",
    "audio": "gentil.mp3",
    "sort": 5
+  },
+  {
+   "id": "hh_hoje",
+   "contrast_id": "h_mudo",
+   "item_id": "hoje",
+   "form": "hoje",
+   "syllables": "ho-je",
+   "respelling": "OH-zhee",
+   "ipa": "[ˈoʒi]",
+   "spelling_highlight": [
+    "h",
+    "j"
+   ],
+   "sound_highlight": [
+    "(silent)  h is never pronounced",
+    "[ʒ]  j like the s in measure"
+   ],
+   "note": "“Today.” Closed o.",
+   "audio": "hoje.mp3",
+   "sort": 1
+  },
+  {
+   "id": "hh_hora",
+   "contrast_id": "h_mudo",
+   "item_id": "hora",
+   "form": "hora",
+   "syllables": "ho-ra",
+   "respelling": "OH-rah",
+   "ipa": "[ˈɔɾɐ]",
+   "spelling_highlight": [
+    "h",
+    "o"
+   ],
+   "sound_highlight": [
+    "(silent)  h is never pronounced",
+    "[ɔ]  open o, like off"
+   ],
+   "note": "“Hour.” Open o.",
+   "audio": "hora.mp3",
+   "sort": 2
+  },
+  {
+   "id": "hh_ha",
+   "contrast_id": "h_mudo",
+   "item_id": "ha",
+   "form": "há",
+   "syllables": "há",
+   "respelling": "ah",
+   "ipa": "[a]",
+   "spelling_highlight": [
+    "h",
+    "á"
+   ],
+   "sound_highlight": [
+    "(silent)  h is never pronounced",
+    "[a]  open a, same as the preposition a"
+   ],
+   "note": "“There is / there are.” The accent separates it from a.",
+   "audio": "ha.mp3",
+   "sort": 3
+  },
+  {
+   "id": "hh_hotel",
+   "contrast_id": "h_mudo",
+   "item_id": "o_hotel",
+   "form": "hotel",
+   "syllables": "ho-tel",
+   "respelling": "oh-TEHW",
+   "ipa": "[oˈtɛw]",
+   "spelling_highlight": [
+    "h",
+    "el"
+   ],
+   "sound_highlight": [
+    "(silent)  h is never pronounced",
+    "[ɛw]  final l sounds like w"
+   ],
+   "note": "“Hotel.” Same silent h.",
+   "audio": "o_hotel.mp3",
+   "sort": 4
+  },
+  {
+   "id": "pp_poder",
+   "contrast_id": "poder_posso_pode",
+   "item_id": "poder",
+   "form": "poder",
+   "syllables": "po-der",
+   "respelling": "poh-DEHR",
+   "ipa": "[poˈdeɾ]",
+   "spelling_highlight": [
+    "o",
+    "e"
+   ],
+   "sound_highlight": [
+    "[o]  unstressed o, like go",
+    "[e]  stressed closed e"
+   ],
+   "note": "“To be able.” Stress on the last syllable.",
+   "audio": "poder.mp3",
+   "sort": 1
+  },
+  {
+   "id": "pp_posso",
+   "contrast_id": "poder_posso_pode",
+   "item_id": "posso",
+   "form": "posso",
+   "syllables": "pos-so",
+   "respelling": "PAW-soo",
+   "ipa": "[ˈpɔsu]",
+   "spelling_highlight": [
+    "o",
+    "ss"
+   ],
+   "sound_highlight": [
+    "[ɔ]  stressed o opens",
+    "[s]  ss is a plain s"
+   ],
+   "note": "“I can.” Irregular: not podo.",
+   "audio": "posso.mp3",
+   "sort": 2
+  },
+  {
+   "id": "pp_pode",
+   "contrast_id": "poder_posso_pode",
+   "item_id": "pode",
+   "form": "pode",
+   "syllables": "po-de",
+   "respelling": "PAW-jee",
+   "ipa": "[ˈpɔdʒi]",
+   "spelling_highlight": [
+    "o",
+    "d"
+   ],
+   "sound_highlight": [
+    "[ɔ]  stressed o opens",
+    "[dʒ]  d before final e sounds like j"
+   ],
+   "note": "“(You) can.”",
+   "audio": "pode.mp3",
+   "sort": 3
+  },
+  {
+   "id": "pp_podemos",
+   "contrast_id": "poder_posso_pode",
+   "item_id": "podemos",
+   "form": "podemos",
+   "syllables": "po-de-mos",
+   "respelling": "poh-DAY-moos",
+   "ipa": "[poˈdemus]",
+   "spelling_highlight": [
+    "o",
+    "e"
+   ],
+   "sound_highlight": [
+    "[o]  unstressed o, like go",
+    "[e]  stressed closed e"
+   ],
+   "note": "“We can.” The stress moves to -de-.",
+   "audio": "podemos.mp3",
+   "sort": 4
+  },
+  {
+   "id": "pp_podem",
+   "contrast_id": "poder_posso_pode",
+   "item_id": "podem",
+   "form": "podem",
+   "syllables": "po-dem",
+   "respelling": "PAW-dayn",
+   "ipa": "[ˈpɔdẽj̃]",
+   "spelling_highlight": [
+    "o",
+    "em"
+   ],
+   "sound_highlight": [
+    "[ɔ]  stressed o opens",
+    "[ẽj̃]  nasal “ayn”, like tem"
+   ],
+   "note": "“They can.” Final -em is the same nasal as in tem.",
+   "audio": "podem.mp3",
+   "sort": 5
+  },
+  {
+   "id": "zs_coisa",
+   "contrast_id": "s_entre_vogais",
+   "item_id": "coisa",
+   "form": "coisa",
+   "syllables": "coi-sa",
+   "respelling": "KOY-zah",
+   "ipa": "[ˈkojzɐ]",
+   "spelling_highlight": [
+    "s"
+   ],
+   "sound_highlight": [
+    "[z]  s between vowels sounds like z"
+   ],
+   "note": "“Thing.”",
+   "audio": "coisa.mp3",
+   "sort": 1
+  },
+  {
+   "id": "zs_quiser",
+   "contrast_id": "s_entre_vogais",
+   "item_id": "quiser",
+   "form": "quiser",
+   "syllables": "qui-ser",
+   "respelling": "kee-ZEHR",
+   "ipa": "[kiˈzeɾ]",
+   "spelling_highlight": [
+    "s"
+   ],
+   "sound_highlight": [
+    "[z]  s between vowels sounds like z"
+   ],
+   "note": "“(If you) want.” The s sounds like z.",
+   "audio": "quiser.mp3",
+   "sort": 2
+  },
+  {
+   "id": "zs_posso",
+   "contrast_id": "s_entre_vogais",
+   "item_id": "posso",
+   "form": "posso",
+   "syllables": "pos-so",
+   "respelling": "PAW-soo",
+   "ipa": "[ˈpɔsu]",
+   "spelling_highlight": [
+    "ss"
+   ],
+   "sound_highlight": [
+    "[s]  ss stays a plain s"
+   ],
+   "note": "“I can.” ss = s.",
+   "audio": "posso.mp3",
+   "sort": 3
+  },
+  {
+   "id": "zs_isso",
+   "contrast_id": "s_entre_vogais",
+   "item_id": "isso",
+   "form": "isso",
+   "syllables": "is-so",
+   "respelling": "EE-soo",
+   "ipa": "[ˈisu]",
+   "spelling_highlight": [
+    "ss"
+   ],
+   "sound_highlight": [
+    "[s]  ss stays a plain s"
+   ],
+   "note": "“That.” ss = s.",
+   "audio": "isso.mp3",
+   "sort": 4
+  },
+  {
+   "id": "ms_mas",
+   "contrast_id": "mas_mais_s",
+   "item_id": "mas",
+   "form": "mas",
+   "syllables": "mas",
+   "respelling": "mahss",
+   "ipa": "[mas]",
+   "spelling_highlight": [
+    "a"
+   ],
+   "sound_highlight": [
+    "[a]  short a, no glide"
+   ],
+   "note": "“But.” Plain a.",
+   "audio": "mas.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ms_mais",
+   "contrast_id": "mas_mais_s",
+   "item_id": "mais",
+   "form": "mais",
+   "syllables": "mais",
+   "respelling": "mighss",
+   "ipa": "[majs]",
+   "spelling_highlight": [
+    "ai"
+   ],
+   "sound_highlight": [
+    "[aj]  “eye” diphthong"
+   ],
+   "note": "“More.” The i adds a glide.",
+   "audio": "mais.mp3",
+   "sort": 2
   }
  ],
  "comparisons": [
@@ -20400,6 +22839,88 @@
     "ice",
     "cold",
     "adjective"
+   ]
+  },
+  {
+   "id": "ha_tem",
+   "title": "há and tem (there is / there are)",
+   "explanation": "To say that something exists, Portuguese has an impersonal verb, há (from haver): Há coisas boas lá. In everyday Brazilian speech people more often use tem (from ter): Tem coisas boas lá. Both are used for one thing and for many things, and neither changes: Há uma coisa. Há muitas coisas. Tem uma coisa. Tem muitas coisas. Do not confuse impersonal tem (there is) with personal tem (you have): Você tem tempo? asks about the other person; Não há muito tempo says that the time does not exist.",
+   "lemma_ids": [
+    "haver",
+    "ter"
+   ],
+   "tags": [
+    "existence",
+    "formal",
+    "speech"
+   ]
+  },
+  {
+   "id": "aqui_la",
+   "title": "aqui and lá",
+   "explanation": "aqui means here: near me, where I am. lá means there: away from me, at a distance. Há coisas boas lá points to a place across the street, in another city or in another country. aqui points at the spot where you stand: Eu estou aqui. Between them Portuguese has ali (there, in sight) and aí (there, near you).",
+   "lemma_ids": [
+    "aqui",
+    "la"
+   ],
+   "tags": [
+    "here",
+    "there",
+    "place"
+   ]
+  },
+  {
+   "id": "poder_saber",
+   "title": "poder and saber (can)",
+   "explanation": "Both can be translated as ‘can’, but they ask different questions. poder = it is possible or allowed now: Você pode comprar coisas (you are allowed, there is nothing stopping you). saber + infinitive = you have learned how: Eu sei falar português (I know how to speak it). Use poder for permission and for what the situation allows; saber for skills.",
+   "lemma_ids": [
+    "poder",
+    "saber"
+   ],
+   "tags": [
+    "can",
+    "know how",
+    "permission"
+   ]
+  },
+  {
+   "id": "hora_tempo",
+   "title": "hora and tempo",
+   "explanation": "Portuguese has two words for ‘time’. hora is clock time, the hour: A que horas? asks about a point on the clock. tempo is time as duration or as an amount: Quanto tempo você tem? asks how much of it there is. tempo also means ‘weather’, hora does not. Clock time is always plural: Que horas são? Only 1:00 is singular: É uma hora.",
+   "lemma_ids": [
+    "hora",
+    "tempo"
+   ],
+   "tags": [
+    "time",
+    "clock",
+    "duration"
+   ]
+  },
+  {
+   "id": "muito_muitas",
+   "title": "muito, muita, muitos, muitas: when it changes",
+   "explanation": "Before a noun, muito is an adjective and agrees: muita água, muitos dólares, muitas coisas. Before an adjective or another adverb it means ‘very’ and never changes: muito boas (very good, even about feminine plural things). Standing alone as the answer, it agrees with the noun it replaces: Não muitos. Quick test: if you can replace it with ‘many / much’, make it agree; if it means ‘very’, leave it.",
+   "lemma_ids": [
+    "muito"
+   ],
+   "tags": [
+    "agreement",
+    "adverb"
+   ]
+  },
+  {
+   "id": "mas_mais",
+   "title": "mas (but) and mais (more)",
+   "explanation": "mas means ‘but’ and joins two ideas that pull against each other: Eu tenho dois, mas quero mais. mais means ‘more’ and adds quantity: Eu quero mais água. They look and sound close, but mais has an extra i and the sound ai [aj], like ‘eye’. If you can replace the word with ‘but’, write mas; if you can replace it with ‘more’, write mais.",
+   "lemma_ids": [
+    "mas",
+    "mais"
+   ],
+   "tags": [
+    "but",
+    "more",
+    "spelling"
    ]
   }
  ],
@@ -20825,6 +23346,132 @@
    "form_id": "gelada",
    "example_pt": "Eu quero uma água gelada.",
    "example_en": "I want an ice-cold water. (gelada agrees with água)",
+   "sort": 2
+  },
+  {
+   "id": "ht_ha",
+   "comparison_id": "ha_tem",
+   "lemma_id": "haver",
+   "form_id": "ha",
+   "example_pt": "Há coisas boas lá. Não há muito tempo.",
+   "example_en": "There are good things there. There isn’t much time. (há: impersonal, a little more formal)",
+   "sort": 1
+  },
+  {
+   "id": "ht_tem_exist",
+   "comparison_id": "ha_tem",
+   "lemma_id": "ter",
+   "form_id": "voce_tem",
+   "example_pt": "Tem coisas boas lá. Não tem muito tempo.",
+   "example_en": "There are good things there. There isn’t much time. (tem: the same idea in everyday speech)",
+   "sort": 2
+  },
+  {
+   "id": "ht_tem_have",
+   "comparison_id": "ha_tem",
+   "lemma_id": "ter",
+   "form_id": "eu_tenho",
+   "example_pt": "Eu tenho muito tempo.",
+   "example_en": "I have a lot of time. (personal: someone has it)",
+   "sort": 3
+  },
+  {
+   "id": "al_aqui",
+   "comparison_id": "aqui_la",
+   "lemma_id": "aqui",
+   "form_id": "aqui",
+   "example_pt": "Eu estou aqui. Há vitaminas aqui.",
+   "example_en": "I am here. There are smoothies here. (near me)",
+   "sort": 1
+  },
+  {
+   "id": "al_la",
+   "comparison_id": "aqui_la",
+   "lemma_id": "la",
+   "form_id": "la",
+   "example_pt": "Há coisas boas lá.",
+   "example_en": "There are good things there. (away from me)",
+   "sort": 2
+  },
+  {
+   "id": "ps_poder",
+   "comparison_id": "poder_saber",
+   "lemma_id": "poder",
+   "form_id": "pode",
+   "example_pt": "Você pode comprar coisas.",
+   "example_en": "You can buy things. (allowed, possible now)",
+   "sort": 1
+  },
+  {
+   "id": "ps_saber",
+   "comparison_id": "poder_saber",
+   "lemma_id": "saber",
+   "form_id": "eu_sei",
+   "example_pt": "Eu sei comprar em português.",
+   "example_en": "I know how to buy in Portuguese. (a skill you learned)",
+   "sort": 2
+  },
+  {
+   "id": "ht2_horas",
+   "comparison_id": "hora_tempo",
+   "lemma_id": "hora",
+   "form_id": "horas",
+   "example_pt": "A que horas?",
+   "example_en": "At what time? (a point on the clock)",
+   "sort": 1
+  },
+  {
+   "id": "ht2_tempo",
+   "comparison_id": "hora_tempo",
+   "lemma_id": "tempo",
+   "form_id": "tempo",
+   "example_pt": "Quanto tempo você tem?",
+   "example_en": "How much time do you have? (an amount, a duration)",
+   "sort": 2
+  },
+  {
+   "id": "mm_adv",
+   "comparison_id": "muito_muitas",
+   "lemma_id": "muito",
+   "form_id": "muito",
+   "example_pt": "Há vitaminas muito boas.",
+   "example_en": "There are very good smoothies. (very: never changes)",
+   "sort": 1
+  },
+  {
+   "id": "mm_adj",
+   "comparison_id": "muito_muitas",
+   "lemma_id": "muito",
+   "form_id": "muitas",
+   "example_pt": "Eu vou comprar muitas coisas.",
+   "example_en": "I’m going to buy many things. (many: agrees with coisas)",
+   "sort": 2
+  },
+  {
+   "id": "mm_pron",
+   "comparison_id": "muito_muitas",
+   "lemma_id": "muito",
+   "form_id": "muitos",
+   "example_pt": "Não muitos.",
+   "example_en": "Not many. (alone, it agrees with the noun it replaces)",
+   "sort": 3
+  },
+  {
+   "id": "mm2_mas",
+   "comparison_id": "mas_mais",
+   "lemma_id": "mas",
+   "form_id": "mas",
+   "example_pt": "Você não vai pagar, mas eu pago.",
+   "example_en": "You’re not going to pay, but I’ll pay. (mas: ‘but’)",
+   "sort": 1
+  },
+  {
+   "id": "mm2_mais",
+   "comparison_id": "mas_mais",
+   "lemma_id": "mais",
+   "form_id": "mais",
+   "example_pt": "Eu quero mais água.",
+   "example_en": "I want more water. (mais: ‘more’)",
    "sort": 2
   }
  ]
