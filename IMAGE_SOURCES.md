@@ -32,6 +32,7 @@ Crops are 800×600 (4:3), JPEG, for consistent prompts and word-page heroes.
 | minuto | `minuto.jpg` | kyz | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Swiss precision clock](https://www.flickr.com/photos/77047514@N00/2729499869) (Flickr) |
 | vitamina | `vitamina.jpg` | UniversityBlogSpot | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Milkshake](https://www.flickr.com/photos/90617638@N04/8356193238) (Flickr); also the phrase photo for Eu não gosto de vitaminas. and Duas vitaminas não custam nada. |
 | água gelada | `agua_gelada.jpg` | Aaron Jacobs | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Condensation](https://www.flickr.com/photos/34653106@N00/142365303) (Flickr); share-alike applies |
+| hora | `hora.jpg` | fw190a8 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Huge Clock](https://www.flickr.com/photos/59043488@N00/1361716418) (Flickr); share-alike applies; also the phrase photo for A que horas? |
 | Brasil | `brasil.jpg` | Witneyx | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Cristo Redentor ao entardecer visto do Corcovado](https://commons.wikimedia.org/wiki/File:Cristo_Redentor_ao_entardecer_visto_do_Corcovado_-_Rio_de_Janeiro.png) (Wikimedia Commons) |
 | Nova York | `nova_york.jpg` | dolbinator1000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Metropolis](https://www.flickr.com/photos/126654539@N08/17154092340) (Flickr) |
 

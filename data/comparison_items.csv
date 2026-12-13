@@ -46,3 +46,17 @@ gq_gostar,gostar_querer,gostar,gosto,Eu gosto de comer. Eu gosto do hotel.,"I li
 gq_querer,gostar_querer,querer,eu_quero,Eu quero comer. Eu quero um hotel.,"I want to eat. I want a hotel. (querer, no de)",2
 gg_gelo,gelo_gelado,gelo,gelo,Eu quero uma água com gelo.,"I want a water with ice. (gelo: the noun, ice cubes in the glass)",1
 gg_gelado,gelo_gelado,gelado,gelada,Eu quero uma água gelada.,I want an ice-cold water. (gelada agrees with água),2
+ht_ha,ha_tem,haver,ha,Há coisas boas lá. Não há muito tempo.,"There are good things there. There isn’t much time. (há: impersonal, a little more formal)",1
+ht_tem_exist,ha_tem,ter,voce_tem,Tem coisas boas lá. Não tem muito tempo.,There are good things there. There isn’t much time. (tem: the same idea in everyday speech),2
+ht_tem_have,ha_tem,ter,eu_tenho,Eu tenho muito tempo.,I have a lot of time. (personal: someone has it),3
+al_aqui,aqui_la,aqui,aqui,Eu estou aqui. Há vitaminas aqui.,I am here. There are smoothies here. (near me),1
+al_la,aqui_la,la,la,Há coisas boas lá.,There are good things there. (away from me),2
+ps_poder,poder_saber,poder,pode,Você pode comprar coisas.,"You can buy things. (allowed, possible now)",1
+ps_saber,poder_saber,saber,eu_sei,Eu sei comprar em português.,I know how to buy in Portuguese. (a skill you learned),2
+ht2_horas,hora_tempo,hora,horas,A que horas?,At what time? (a point on the clock),1
+ht2_tempo,hora_tempo,tempo,tempo,Quanto tempo você tem?,"How much time do you have? (an amount, a duration)",2
+mm_adv,muito_muitas,muito,muito,Há vitaminas muito boas.,There are very good smoothies. (very: never changes),1
+mm_adj,muito_muitas,muito,muitas,Eu vou comprar muitas coisas.,I’m going to buy many things. (many: agrees with coisas),2
+mm_pron,muito_muitas,muito,muitos,Não muitos.,"Not many. (alone, it agrees with the noun it replaces)",3
+mm2_mas,mas_mais,mas,mas,"Você não vai pagar, mas eu pago.","You’re not going to pay, but I’ll pay. (mas: ‘but’)",1
+mm2_mais,mas_mais,mais,mais,Eu quero mais água.,I want more water. (mais: ‘more’),2

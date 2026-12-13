@@ -352,3 +352,51 @@ de_nada__2,de_nada,Obrigada pela água! — ___,De nada.,Thanks for the water! �
 por_que__1,por_que,Eu não gosto de vitaminas. — ___,Por quê?,I don’t like vitamins. — Why?,Por quê | por quê | por que | por que?
 agua_gelada__1,agua_gelada,"Eu quero uma ___, por favor.",água gelada,"I want an ice-cold water, please.",agua gelada
 agua_gelada__2,agua_gelada,"No restaurante: ___, por favor.",água gelada,"At the restaurant: ice-cold water, please.",agua gelada
+hoje__1,hoje,___ não.,Hoje,Not today.,hoje
+hoje__2,hoje,Eu quero comer ___.,hoje,I want to eat today.,
+se__1,se,"Eu vou, ___ você quiser.",se,"I’ll go, if you want.",
+se__2,se,___ você quiser.,Se,If you want.,se
+hora__1,hora,Eu tenho uma ___.,hora,I have an hour.,
+hora__2,hora,"Meia ___, por favor.",hora,"Half an hour, please.",
+horas__1,horas,Eu tenho duas ___.,horas,I have two hours.,
+horas__2,horas,A que ___?,horas,At what time?,
+haver__1,haver,Não vai ___ muito tempo.,haver,There won’t be much time.,
+haver__2,haver,Vai ___ vitaminas lá?,haver,Will there be smoothies there?,
+ha__1,ha,___ coisas boas lá.,Há,There are good things there.,há | ha
+ha__2,ha,Não ___ muito tempo.,há,There isn’t much time.,ha
+poder__1,poder,Eu quero ___ comprar coisas.,poder,I want to be able to buy things.,
+poder__2,poder,Você vai ___ comer aqui.,poder,You’ll be able to eat here.,
+posso__1,posso,Eu ___ comprar muitas coisas.,posso,I can buy many things.,
+posso__2,posso,Eu não ___ pagar.,posso,I can’t pay.,
+pode__1,pode,Você ___ comprar coisas.,pode,You can buy things.,
+pode__2,pode,Ela ___ comer aqui.,pode,She can eat here.,
+podemos__1,podemos,Nós ___ ir ao restaurante.,podemos,We can go to the restaurant.,
+podem__1,podem,Eles ___ pagar em dinheiro.,podem,They can pay in cash.,
+podem__2,podem,Vocês ___ ficar aqui.,podem,You all can stay here.,
+comprar__1,comprar,Eu vou ___ uma água.,comprar,I’m going to buy a water.,
+comprar__2,comprar,Você quer ___ vitaminas?,comprar,Do you want to buy smoothies?,
+compro__1,compro,Eu ___ pão.,compro,I buy bread.,
+compro__2,compro,Eu não ___ nada.,compro,I don’t buy anything.,
+compra__1,compra,Você ___ uma água?,compra,Do you buy a water?,
+compra__2,compra,Ela ___ pão de queijo.,compra,She buys cheese bread.,
+compramos__1,compramos,Nós ___ pães.,compramos,We buy bread rolls.,
+compram__1,compram,Eles ___ muitas coisas.,compram,They buy many things.,
+quiser__1,quiser,"Eu vou, se você ___.",quiser,"I’ll go, if you want.",
+quiser__2,quiser,"Se você ___, eu pago.",quiser,"If you want, I’ll pay.",
+hoje_nao__1,hoje_nao,Vamos ao restaurante? — ___,Hoje não.,Shall we go to the restaurant? — Not today.,Hoje não | hoje não | hoje nao
+se_voce_quiser__1,se_voce_quiser,Vamos ao restaurante? — ___,Se você quiser.,Shall we go to the restaurant? — If you like.,Se você quiser | se você quiser | se voce quiser
+a_que_horas__1,a_que_horas,Vamos ao restaurante. ___,A que horas?,We’re going to the restaurant. At what time?,A que horas | a que horas
+nao_ha_muito_tempo__1,nao_ha_muito_tempo,Quanto tempo você tem? — ___,Não há muito tempo.,How much time do you have? — Not much.,Não há muito tempo | não há muito tempo | nao ha muito tempo
+por_que_nao__1,por_que_nao,Hoje não. — ___,Por que não?,Not today. — Why not?,Por que não | por que não | por que nao | porque nao
+eu_nao__1,eu_nao,Quem quer vitaminas? — ___,Eu não.,Who wants smoothies? — Not me.,Eu não | eu não | eu nao
+o_que_voce_vai_comprar__1,o_que_voce_vai_comprar,No hotel: ___,O que você vai comprar?,At the hotel: What are you going to buy?,O que você vai comprar | o que você vai comprar | o que voce vai comprar
+eu_vou_comprar_muitas_coisas__1,eu_vou_comprar_muitas_coisas,O que você vai comprar? — ___,Eu vou comprar muitas coisas.,What are you going to buy? — I’m going to buy a lot of things.,Eu vou comprar muitas coisas | eu vou comprar muitas coisas
+voce_pode_comprar_coisas__1,voce_pode_comprar_coisas,No hotel: ___,Você pode comprar coisas.,At the hotel: You can buy things.,Você pode comprar coisas | você pode comprar coisas | voce pode comprar coisas
+ha_coisas_boas_la__1,ha_coisas_boas_la,O que tem lá? — ___,Há coisas boas lá.,What’s there? — There are good things there.,Há coisas boas lá | há coisas boas lá | ha coisas boas la
+nao_muitos__1,nao_muitos,Quantos dólares você tem? — ___,Não muitos.,How many dollars do you have? — Not many.,Não muitos | não muitos | nao muitos
+ha_vitaminas_muito_boas__1,ha_vitaminas_muito_boas,No restaurante: ___,Há vitaminas muito boas.,At the restaurant: There are very good smoothies.,Há vitaminas muito boas | há vitaminas muito boas | ha vitaminas muito boas
+quantas_coisas__1,quantas_coisas,Eu vou comprar muitas coisas. — ___,Quantas coisas?,I’m going to buy a lot of things. — How many things?,Quantas coisas | quantas coisas
+mas_eu_pago__1,mas_eu_pago,Você não vai pagar. — ___,Mas eu pago.,You’re not going to pay. — But I’ll pay.,Mas eu pago | mas eu pago
+mais__1,mais,Eu quero ___ água.,mais,I want more water.,
+mais__2,mais,"Eu tenho dois, mas quero ___.",mais,"I have two, but I want more.",
+eu_posso_pagar__1,eu_posso_pagar,Quanto custa? Eu quero pagar. — ___,Eu posso pagar.,How much is it? I want to pay. — I can pay.,Eu posso pagar | eu posso pagar

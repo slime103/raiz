@@ -81,3 +81,18 @@ gg_obrigado,g_gostar_gelo,obrigado,obrigado,o-bri-ga-do,oh-bree-GAH-doo,[obɾiˈ
 gg_gelo,g_gostar_gelo,gelo,gelo,ge-lo,ZHEH-loo,[ˈʒelu],g,"[ʒ]  soft g before e, like the s in measure",“Ice.” Soft g before e.,gelo.mp3,3
 gg_gelada,g_gostar_gelo,gelada,gelada,ge-la-da,zheh-LAH-dah,[ʒeˈladɐ],g,[ʒ]  soft g before e,“Ice-cold (fem.).” Same g as gelo.,gelada.mp3,4
 gg_gentil,g_gostar_gelo,gentil,gentil,gen-til,zhen-CHEEW,[ʒẽˈtʃiw],g | t,[ʒ]  soft g before e | [tʃ]  t before i sounds like ch,“Kind.” Soft g before e; ending -il sounds like -eew.,gentil.mp3,5
+hh_hoje,h_mudo,hoje,hoje,ho-je,OH-zhee,[ˈoʒi],h | j,(silent)  h is never pronounced | [ʒ]  j like the s in measure,“Today.” Closed o.,hoje.mp3,1
+hh_hora,h_mudo,hora,hora,ho-ra,OH-rah,[ˈɔɾɐ],h | o,"(silent)  h is never pronounced | [ɔ]  open o, like off",“Hour.” Open o.,hora.mp3,2
+hh_ha,h_mudo,ha,há,há,ah,[a],h | á,"(silent)  h is never pronounced | [a]  open a, same as the preposition a",“There is / there are.” The accent separates it from a.,ha.mp3,3
+hh_hotel,h_mudo,o_hotel,hotel,ho-tel,oh-TEHW,[oˈtɛw],h | el,(silent)  h is never pronounced | [ɛw]  final l sounds like w,“Hotel.” Same silent h.,o_hotel.mp3,4
+pp_poder,poder_posso_pode,poder,poder,po-der,poh-DEHR,[poˈdeɾ],o | e,"[o]  unstressed o, like go | [e]  stressed closed e",“To be able.” Stress on the last syllable.,poder.mp3,1
+pp_posso,poder_posso_pode,posso,posso,pos-so,PAW-soo,[ˈpɔsu],o | ss,[ɔ]  stressed o opens | [s]  ss is a plain s,“I can.” Irregular: not podo.,posso.mp3,2
+pp_pode,poder_posso_pode,pode,pode,po-de,PAW-jee,[ˈpɔdʒi],o | d,[ɔ]  stressed o opens | [dʒ]  d before final e sounds like j,“(You) can.”,pode.mp3,3
+pp_podemos,poder_posso_pode,podemos,podemos,po-de-mos,poh-DAY-moos,[poˈdemus],o | e,"[o]  unstressed o, like go | [e]  stressed closed e",“We can.” The stress moves to -de-.,podemos.mp3,4
+pp_podem,poder_posso_pode,podem,podem,po-dem,PAW-dayn,[ˈpɔdẽj̃],o | em,"[ɔ]  stressed o opens | [ẽj̃]  nasal “ayn”, like tem",“They can.” Final -em is the same nasal as in tem.,podem.mp3,5
+zs_coisa,s_entre_vogais,coisa,coisa,coi-sa,KOY-zah,[ˈkojzɐ],s,[z]  s between vowels sounds like z,“Thing.”,coisa.mp3,1
+zs_quiser,s_entre_vogais,quiser,quiser,qui-ser,kee-ZEHR,[kiˈzeɾ],s,[z]  s between vowels sounds like z,“(If you) want.” The s sounds like z.,quiser.mp3,2
+zs_posso,s_entre_vogais,posso,posso,pos-so,PAW-soo,[ˈpɔsu],ss,[s]  ss stays a plain s,“I can.” ss = s.,posso.mp3,3
+zs_isso,s_entre_vogais,isso,isso,is-so,EE-soo,[ˈisu],ss,[s]  ss stays a plain s,“That.” ss = s.,isso.mp3,4
+ms_mas,mas_mais_s,mas,mas,mas,mahss,[mas],a,"[a]  short a, no glide",“But.” Plain a.,mas.mp3,1
+ms_mais,mas_mais_s,mais,mais,mais,mighss,[majs],ai,[aj]  “eye” diphthong,“More.” The i adds a glide.,mais.mp3,2
