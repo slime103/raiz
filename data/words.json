@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "93580bac83",
+ "data_hash": "a0642f6fb8",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -230,7 +230,7 @@
    "word_type": "adverb",
    "english": "tomorrow",
    "part_of_speech": "adverb of time (also a noun: o amanhã, ‘the future’)",
-   "lesson": 14,
+   "lesson": 12,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -275,7 +275,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -694,7 +694,7 @@
    "word_type": "inanimate_noun",
    "english": "coffee; café",
    "part_of_speech": "noun (masc.)",
-   "lesson": 14,
+   "lesson": 12,
    "is_object": true,
    "photo": "cafe.jpg",
    "photo_credit": "Ruth and Dave / CC BY 2.0 / Flickr: https://www.flickr.com/photos/95142644@N00/10693918384",
@@ -742,7 +742,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -1115,7 +1115,7 @@
    "word_type": "verb",
    "english": "to buy",
    "part_of_speech": "verb (regular -ar)",
-   "lesson": 13,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -1160,7 +1160,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -2346,7 +2346,7 @@
    "word_type": "verb",
    "english": "to have (formal); há = there is, there are",
    "part_of_speech": "verb (haver; impersonal há)",
-   "lesson": 12,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -2391,7 +2391,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson12"
+    "lesson11"
    ]
   },
   {
@@ -2822,7 +2822,7 @@
    "word_type": "adverb",
    "english": "more",
    "part_of_speech": "adverb / quantifier",
-   "lesson": 13,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -2866,7 +2866,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -2917,7 +2917,7 @@
    "word_type": "inanimate_noun",
    "english": "morning",
    "part_of_speech": "noun (fem.)",
-   "lesson": 14,
+   "lesson": 12,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -2959,7 +2959,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -3014,7 +3014,7 @@
    "word_type": "adjective",
    "english": "half; middle",
    "part_of_speech": "adjective / numeral (half); noun (middle); adverb (somewhat)",
-   "lesson": 14,
+   "lesson": 12,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -3062,7 +3062,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -3071,7 +3071,7 @@
    "word_type": "inanimate_noun",
    "english": "half (one of two equal parts)",
    "part_of_speech": "noun (fem.)",
-   "lesson": 14,
+   "lesson": 12,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -3109,7 +3109,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -4052,7 +4052,7 @@
    "word_type": "verb",
    "english": "to be able to, can, may",
    "part_of_speech": "verb (irregular)",
-   "lesson": 13,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -4099,7 +4099,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -6146,7 +6146,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "tomorrow",
    "part_of_speech": "adverb of time",
    "audio": "amanha.mp3",
@@ -6688,7 +6688,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "coffee; café",
    "part_of_speech": "noun (masc.)",
    "audio": "cafe.mp3",
@@ -6717,7 +6717,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "coffees; cafés",
    "part_of_speech": "noun (masc. plural)",
    "audio": "cafes.mp3",
@@ -6746,7 +6746,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "a small, strong coffee (‘little coffee’)",
    "part_of_speech": "noun (masc.), diminutive",
    "audio": "cafezinho.mp3",
@@ -6780,7 +6780,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "small, strong coffees",
    "part_of_speech": "noun (masc. plural), diminutive",
    "audio": "cafezinhos.mp3",
@@ -7223,7 +7223,7 @@
    "person": "",
    "tense": "infinitive",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "to buy",
    "part_of_speech": "verb (comprar), infinitive",
    "audio": "comprar.mp3",
@@ -7252,7 +7252,7 @@
    "person": "1st (eu)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "I buy",
    "part_of_speech": "verb (comprar), 1st person",
    "audio": "compro.mp3",
@@ -7279,7 +7279,7 @@
    "person": "3rd (você, ele, ela)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "(you/he/she) buy(s)",
    "part_of_speech": "verb (comprar), 3rd person",
    "audio": "compra.mp3",
@@ -7308,7 +7308,7 @@
    "person": "1st plural (nós)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "we buy",
    "part_of_speech": "verb (comprar), 1st person plural",
    "audio": "compramos.mp3",
@@ -7335,7 +7335,7 @@
    "person": "3rd plural (vocês, eles, elas)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "you all buy; they buy",
    "part_of_speech": "verb (comprar), 3rd person plural",
    "audio": "compram.mp3",
@@ -9173,7 +9173,7 @@
    "person": "",
    "tense": "infinitive",
    "taught": true,
-   "lesson": 12,
+   "lesson": 11,
    "english": "to have (formal); there to be",
    "part_of_speech": "verb (haver), infinitive",
    "audio": "haver.mp3",
@@ -9202,7 +9202,7 @@
    "person": "",
    "tense": "present",
    "taught": true,
-   "lesson": 12,
+   "lesson": 11,
    "english": "there is, there are",
    "part_of_speech": "verb (haver), impersonal",
    "audio": "ha.mp3",
@@ -9733,7 +9733,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "more",
    "part_of_speech": "adverb / quantifier",
    "audio": "mais.mp3",
@@ -9814,7 +9814,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "morning",
    "part_of_speech": "noun (fem.)",
    "audio": "manha.mp3",
@@ -9870,7 +9870,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "half (masc.)",
    "part_of_speech": "adjective (masc.)",
    "audio": "meio.mp3",
@@ -9897,7 +9897,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "half (fem.); half past (meia hora)",
    "part_of_speech": "adjective (fem.)",
    "audio": "meia.mp3",
@@ -9930,7 +9930,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "halves (masc. plural)",
    "part_of_speech": "adjective (masc. plural)",
    "audio": "meios.mp3",
@@ -9960,7 +9960,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "halves (fem. plural)",
    "part_of_speech": "adjective (fem. plural)",
    "audio": "meias.mp3",
@@ -9990,7 +9990,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 14,
+   "lesson": 12,
    "english": "half (noun)",
    "part_of_speech": "noun (fem.)",
    "audio": "metade.mp3",
@@ -11117,7 +11117,7 @@
    "person": "",
    "tense": "infinitive",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "to be able to, can, may",
    "part_of_speech": "verb (poder), infinitive",
    "audio": "poder.mp3",
@@ -11146,7 +11146,7 @@
    "person": "1st (eu)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "I can, I may",
    "part_of_speech": "verb (poder), 1st person",
    "audio": "posso.mp3",
@@ -11175,7 +11175,7 @@
    "person": "3rd (você, ele, ela)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "(you/he/she) can, may",
    "part_of_speech": "verb (poder), 3rd person",
    "audio": "pode.mp3",
@@ -11204,7 +11204,7 @@
    "person": "1st plural (nós)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "we can, we may",
    "part_of_speech": "verb (poder), 1st person plural",
    "audio": "podemos.mp3",
@@ -11233,7 +11233,7 @@
    "person": "3rd plural (vocês, eles, elas)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "you all can; they can",
    "part_of_speech": "verb (poder), 3rd person plural",
    "audio": "podem.mp3",
@@ -16698,7 +16698,7 @@
    "phrase": "O que você vai comprar?",
    "english": "What are you going to buy?",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "O=o#o",
     "que=que#que",
@@ -16741,7 +16741,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16749,7 +16749,7 @@
    "phrase": "Eu vou comprar muitas coisas.",
    "english": "I’m going to buy a lot of things.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Eu=eu#eu",
     "vou=ir#vou",
@@ -16791,7 +16791,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16799,7 +16799,7 @@
    "phrase": "Você pode comprar coisas.",
    "english": "You can buy things.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Você=voce#voce",
     "pode=poder#pode",
@@ -16841,7 +16841,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16849,7 +16849,7 @@
    "phrase": "Há coisas boas lá.",
    "english": "There are good things there.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Há=haver#ha",
     "coisas=coisa#coisas",
@@ -16891,7 +16891,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16899,7 +16899,7 @@
    "phrase": "Não muitos.",
    "english": "Not many.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Não=nao#nao",
     "muitos=muito#muitos"
@@ -16939,7 +16939,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16947,7 +16947,7 @@
    "phrase": "Há vitaminas muito boas.",
    "english": "There are very good smoothies.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Há=haver#ha",
     "vitaminas=vitamina#vitaminas",
@@ -16989,7 +16989,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16997,7 +16997,7 @@
    "phrase": "Quantas coisas?",
    "english": "How many things?",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Quantas=quanto#quantas",
     "coisas=coisa#coisas"
@@ -17037,7 +17037,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -17045,7 +17045,7 @@
    "phrase": "Mas eu pago.",
    "english": "But I’ll pay. / But I pay.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Mas=mas#mas",
     "eu=eu#eu",
@@ -17089,7 +17089,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -17097,7 +17097,7 @@
    "phrase": "Eu posso pagar.",
    "english": "I can pay.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Eu=eu#eu",
     "posso=poder#posso",
@@ -17141,7 +17141,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -17149,7 +17149,7 @@
    "phrase": "Às oito e meia.",
    "english": "At eight thirty. / At half past eight.",
    "part_of_speech": "phrase",
-   "lesson": 14,
+   "lesson": 12,
    "components": [
     "Às=a_prep#as_crase",
     "oito=oito#oito",
@@ -17196,7 +17196,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -17204,7 +17204,7 @@
    "phrase": "Um cafezinho custa quatro reais.",
    "english": "A (small) coffee costs four reais.",
    "part_of_speech": "phrase",
-   "lesson": 14,
+   "lesson": 12,
    "components": [
     "Um=um#um",
     "cafezinho=cafe#cafezinho",
@@ -17246,7 +17246,7 @@
    "accept_also": [],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   },
   {
@@ -17254,7 +17254,7 @@
    "phrase": "Não, amanhã não há tempo.",
    "english": "No, there’s no time tomorrow.",
    "part_of_speech": "phrase",
-   "lesson": 14,
+   "lesson": 12,
    "components": [
     "Não=nao#nao",
     "amanhã=amanha#amanha",
@@ -17300,7 +17300,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson14"
+    "lesson12"
    ]
   }
  ],
