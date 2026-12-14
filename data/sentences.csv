@@ -400,3 +400,23 @@ mas_eu_pago__1,mas_eu_pago,Você não vai pagar. — ___,Mas eu pago.,You’re n
 mais__1,mais,Eu quero ___ água.,mais,I want more water.,
 mais__2,mais,"Eu tenho dois, mas quero ___.",mais,"I have two, but I want more.",
 eu_posso_pagar__1,eu_posso_pagar,Quanto custa? Eu quero pagar. — ___,Eu posso pagar.,How much is it? I want to pay. — I can pay.,Eu posso pagar | eu posso pagar
+amanha__1,amanha,"Hoje não, mas ___ eu posso.",amanhã,"Not today, but tomorrow I can.",amanhã | amanha
+amanha__2,amanha,___ não há tempo.,Amanhã,Tomorrow there isn’t time.,Amanhã | amanhã | amanha
+manha__1,manha,Vamos ao restaurante de ___.,manhã,We’re going to the restaurant in the morning.,manhã | manha
+manha__2,manha,Eu gosto de café de ___.,manhã,I like coffee in the morning.,manhã | manha
+metade__1,metade,Eu quero a ___ do pão.,metade,I want half of the bread.,
+metade__2,metade,A ___ da água é gelada.,metade,Half of the water is ice cold.,
+meio__1,meio,Eu quero ___ pão.,meio,I want half a loaf.,
+meia__1,meia,Eu tenho ___ hora.,meia,I have half an hour.,
+meia__2,meia,Às oito e ___.,meia,At half past eight.,
+meios__1,meios,Há muitos ___ de pagar.,meios,There are many ways to pay.,
+meias__1,meias,Duas ___ horas são uma hora.,meias,Two half hours make one hour.,
+cafe__1,cafe,Eu quero um ___ com pão de queijo.,café,I want a coffee with cheese bread.,café | cafe
+cafe__2,cafe,Vamos ao ___?,café,Shall we go to the café?,café | cafe
+cafes__1,cafes,"Dois ___, por favor.",cafés,"Two coffees, please.",cafés | cafes
+cafezinho__1,cafezinho,"Um ___, por favor.",cafezinho,"A little coffee, please.",
+cafezinho__2,cafezinho,Você quer um ___?,cafezinho,Do you want a little coffee?,
+cafezinhos__1,cafezinhos,Dois ___ e um pão de queijo.,cafezinhos,Two little coffees and a cheese bread.,
+as_oito_e_meia__1,as_oito_e_meia,A que horas? — ___,Às oito e meia.,At what time? — At half past eight.,Às oito e meia | às oito e meia | as oito e meia
+um_cafezinho_custa_quatro_reais__1,um_cafezinho_custa_quatro_reais,Quanto custa um cafezinho? — ___,Um cafezinho custa quatro reais.,How much is a cafezinho? — A cafezinho costs four reais.,Um cafezinho custa quatro reais | um cafezinho custa quatro reais
+nao_amanha_nao_ha_tempo__1,nao_amanha_nao_ha_tempo,Vamos ao restaurante amanhã? — ___,"Não, amanhã não há tempo.","Shall we go to the restaurant tomorrow? — No, there’s no time tomorrow.","Não, amanhã não há tempo | não, amanhã não há tempo | nao amanha nao ha tempo"

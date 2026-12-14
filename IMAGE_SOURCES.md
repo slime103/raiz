@@ -35,5 +35,7 @@ Crops are 800×600 (4:3), JPEG, for consistent prompts and word-page heroes.
 | hora | `hora.jpg` | fw190a8 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Huge Clock](https://www.flickr.com/photos/59043488@N00/1361716418) (Flickr); share-alike applies; also the phrase photo for A que horas? |
 | Brasil | `brasil.jpg` | Witneyx | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Cristo Redentor ao entardecer visto do Corcovado](https://commons.wikimedia.org/wiki/File:Cristo_Redentor_ao_entardecer_visto_do_Corcovado_-_Rio_de_Janeiro.png) (Wikimedia Commons) |
 | Nova York | `nova_york.jpg` | dolbinator1000 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Metropolis](https://www.flickr.com/photos/126654539@N08/17154092340) (Flickr) |
+| café | `cafe.jpg` | Ruth and Dave | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Coffee at Pronto](https://www.flickr.com/photos/95142644@N00/10693918384) (Flickr); resized to 800×600; not a Brazilian setting |
+| cafezinho, cafezinhos; Um cafezinho custa quatro reais. (phrase) | `cafezinho.jpg` | marcusrg - Hello, nice to meet you! | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Cafezinho, no alto do Monte Serrat. Santos](https://www.flickr.com/photos/49503185029@N01/231601523) (Flickr); cropped to 4:3 around the cup; the photographer’s selective-colour edit is kept; an ashtray is visible beside the cup |
 
 Place names still use the offline map as the practice prompt; the photo is the word-page hero, above the map.

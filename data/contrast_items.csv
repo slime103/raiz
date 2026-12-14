@@ -96,3 +96,13 @@ zs_posso,s_entre_vogais,posso,posso,pos-so,PAW-soo,[ˈpɔsu],ss,[s]  ss stays a 
 zs_isso,s_entre_vogais,isso,isso,is-so,EE-soo,[ˈisu],ss,[s]  ss stays a plain s,“That.” ss = s.,isso.mp3,4
 ms_mas,mas_mais_s,mas,mas,mas,mahss,[mas],a,"[a]  short a, no glide",“But.” Plain a.,mas.mp3,1
 ms_mais,mas_mais_s,mais,mais,mais,mighss,[majs],ai,[aj]  “eye” diphthong,“More.” The i adds a glide.,mais.mp3,2
+tm_amanha,til_amanha_manha,amanha,amanhã,a-ma-nhã,ah-mah-NYAHN (nasal),[ɐ̃mɐ̃ˈɲɐ̃],nhã,"[ɲɐ̃]  ‘ny’ + nasal ‘uh’, stressed",“Tomorrow.” Stress on the last syllable.,amanha.mp3,1
+tm_manha,til_amanha_manha,manha,manhã,ma-nhã,mah-NYAHN (nasal),[mɐ̃ˈɲɐ̃],nhã,[ɲɐ̃]  the same ending as amanhã,“Morning.” The same word without the a-.,manha.mp3,2
+ei_meio,ei_meio,meio,meio,mei-o,MAY-oo,[ˈmeju],ei,"[ej]  ‘ay’ glide, then o",“Half (masc.).”,meio.mp3,1
+ei_meia,ei_meio,meia,meia,mei-a,MAY-ah,[ˈmeja],ei,"[ej]  ‘ay’ glide, then a","“Half (fem.)”, “half past”, and the digit 6 read aloud.",meia.mp3,2
+ei_seis,ei_meio,seis,seis,seis,sayss,[sejs],ei | s,"[ej]  ‘ay’ diphthong | [s]  s in São Paulo, sh in Rio",“Six.” One syllable; meia is said instead of seis when reading numbers.,seis.mp3,3
+ei_dinheiro,ei_meio,dinheiro,dinheiro,di-nhei-ro,jee-NYAY-roo,[dʒĩˈɲejɾu],nh | ei,[ɲ]  palatal ‘ny’ | [ej]  ‘ay’ diphthong,“Money.” The same ei after nh.,dinheiro.mp3,4
+cc_cafe,cafe_cafezinho,cafe,café,ca-fé,kah-FEH,[kaˈfɛ],é,"[ɛ]  open ‘eh’, stressed; the accent marks it",“Coffee.” Stress on the last syllable.,cafe.mp3,1
+cc_cafezinho,cafe_cafezinho,cafezinho,cafezinho,ca-fe-zi-nho,kah-feh-ZEE-nyoo,[kafeˈzĩɲu],e | zi | nh,"[e]  short, unstressed | [ĩ]  stressed i | [ɲ]  palatal ‘ny’",“Little coffee.” No accent: the stress moved to -zi-.,cafezinho.mp3,2
+nh_amanha,nh_banheiro,amanha,amanhã,a-ma-nhã,ah-mah-NYAHN (nasal),[ɐ̃mɐ̃ˈɲɐ̃],nh | ã,[ɲ]  palatal ‘ny’ | [ɐ̃]  nasal ‘uh’ from the tilde,"“Tomorrow.” nh again, with a nasal vowel on both sides.",amanha.mp3,5
+nh_cafezinho,nh_banheiro,cafezinho,cafezinho,ca-fe-zi-nho,kah-feh-ZEE-nyoo,[kafeˈzĩɲu],nh,[ɲ]  the same palatal ‘ny’,“Little coffee.” The vowel before nh is nasal.,cafezinho.mp3,6

@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "183f633b9b",
+ "data_hash": "93580bac83",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -64,7 +64,8 @@
    "notes": [
     "a also means ‘the’ (a mala) and ‘her/it’ in other grammar. This a is the preposition ‘to’.",
     "Use a / ao for where you are going: Vamos ao hotel. Use em / no for where you are: Estou no hotel.",
-    "In casual speech many Brazilians say Vou no hotel (em + o) instead of Vou ao hotel; the written, standard form is ao."
+    "In casual speech many Brazilians say Vou no hotel (em + o) instead of Vou ao hotel; the written, standard form is ao.",
+    "Clock times: às (plural, agreeing with horas) for every hour except one: Às oito e meia, À uma e meia."
    ],
    "tags": [
     "pimsleur",
@@ -81,7 +82,7 @@
    "is_object": true,
    "photo": "acai.jpg",
    "photo_credit": "@rsseattle / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/95869159@N02/13986983819",
-   "scene": "A deep purple bowl, frosted and thick, topped with banana and granola, a spoon standing in it.",
+   "scene": "A deep purple bowl, frosted and thick, topped with banana and granola, dark juice beading and weeping at the edge of the spoon.",
    "root": "Tupi (Brazilian indigenous language) ïwasa’i, often explained as ‘fruit that cries’",
    "source_language": "Tupi",
    "root_image": "The açaí palm of the Amazon: dark purple berries that release their juice when crushed, which the old Tupi name is said to describe as ‘the fruit that cries’.",
@@ -221,6 +222,60 @@
    "tags": [
     "pimsleur",
     "lesson08"
+   ]
+  },
+  {
+   "id": "amanha",
+   "headword": "amanhã",
+   "word_type": "adverb",
+   "english": "tomorrow",
+   "part_of_speech": "adverb of time (also a noun: o amanhã, ‘the future’)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A lamp clicks off at night; across the rooftops a thin line of first light is already waiting, coming toward you: the morning that arrives next.",
+   "root": "Latin ad māne ‘at / toward morning’ (ad ‘to, toward’ + māne ‘in the morning’)",
+   "source_language": "Latin",
+   "root_image": "Latin ad māne = toward the morning: the next daybreak, the day that is coming toward you.",
+   "definition_pt": "No dia depois de hoje: “Amanhã não há tempo.”",
+   "literal": "“toward morning”",
+   "parts": "a- (from ad, toward) + manhã (morning)",
+   "parts_meaning": "ad = to, toward; māne = morning",
+   "origin": "Latin ad māne (‘toward morning’) → Old Portuguese → amanhã. The ad is the same one that became the preposition a (see a). The word for morning, manhã, comes from the same māne, so tomorrow is literally ‘the coming morning’: the first light after tonight.",
+   "history": [
+    "Why English split: English tomorrow is Germanic, but it was built the same way: Old English tō morgenne, ‘at the morning’ (to + morrow). Two languages, one picture: tomorrow is the next morning."
+   ],
+   "cognates": [
+    "English tomorrow (to + morrow, ‘at the morning’: the same picture)",
+    "Spanish mañana (same māne family; it also means ‘morning’)",
+    "French demain (de + māne)",
+    "Italian domani (de + māne)",
+    "Romanian mâine (māne)"
+   ],
+   "pt_family": [
+    "manhã (morning)",
+    "de manhã (in the morning)",
+    "amanhã de manhã (tomorrow morning)",
+    "depois de amanhã (the day after tomorrow)",
+    "amanhecer (to dawn)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "ontem (yesterday)"
+   ],
+   "culture": [
+    "Deixa para amanhã. (Leave it for tomorrow.) is how Brazilians talk about putting things off; it echoes the proverb ‘Don’t put off until tomorrow what you can do today.’"
+   ],
+   "notes": [
+    "Said a-ma-NHÃ [ɐ̃mɐ̃ˈɲɐ̃]: three syllables, stress on the last.",
+    "The ã is a nasal vowel (the tilde) and nh is one sound, ‘ny’ [ɲ], as in banheiro. See the contrast on ã and nh.",
+    "amanhã (tomorrow) is not manhã (morning): the a- in front changes the word. See the comparison.",
+    "No preposition is needed: Amanhã não há tempo. For ‘tomorrow morning’: amanhã de manhã."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
    ]
   },
   {
@@ -414,7 +469,7 @@
    "is_object": true,
    "photo": "banheiro.jpg",
    "photo_credit": "Travel Adventures / CC0 1.0 / StockSnap: https://stocksnap.io/photo/modern-bathroom-F4CZ0LN5OO",
-   "scene": "A tiled room with a mirror and a sink; the sound of a tap running.",
+   "scene": "A tiled room where a tap runs into a deep basin, steam fogging the mirror: a place set apart for the bath.",
    "root": "Latin balneum ‘bath’ + Portuguese -eiro",
    "source_language": "Latin",
    "root_image": "Latin balneum = bath, a room for washing. The suffix -eiro makes the place or person tied to it.",
@@ -634,6 +689,63 @@
    ]
   },
   {
+   "id": "cafe",
+   "headword": "café",
+   "word_type": "inanimate_noun",
+   "english": "coffee; café",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 14,
+   "is_object": true,
+   "photo": "cafe.jpg",
+   "photo_credit": "Ruth and Dave / CC BY 2.0 / Flickr: https://www.flickr.com/photos/95142644@N00/10693918384",
+   "scene": "Dark roasted beans are brewed in a long-handled brass pot over a small flame, and the steaming black coffee is poured into small cups and passed from hand to hand.",
+   "root": "Arabic qahwa ‘coffee’ → Ottoman Turkish kahve → Italian caffè",
+   "source_language": "Italian ← Turkish ← Arabic",
+   "root_image": "Arabic qahwa = the dark drink brewed from roasted beans and passed around in small cups. The word travelled with the drink: from Arabia to the Ottoman coffeehouses to Italian ports.",
+   "definition_pt": "Bebida quente e escura, feita de grãos torrados; também o lugar onde se toma: “Um café, por favor.”",
+   "literal": "“coffee”",
+   "parts": "single word",
+   "parts_meaning": "qahwa = coffee",
+   "origin": "Arabic qahwa → Ottoman Turkish kahve → Italian caffè → French café → Portuguese café. The word reached Portuguese through Italian and French along with the drink. The accent marks the stressed last syllable and its open é: ca-FÉ [kaˈfɛ]. It names both the drink and the place where you drink it.",
+   "history": [
+    "Why English split: English coffee comes from the same Turkish kahve, by way of Dutch koffie, while English café was borrowed later, straight from French. One Arabic root came in through two doors."
+   ],
+   "cognates": [
+    "English coffee (Dutch koffie ← Turkish kahve) and café (French)",
+    "Spanish café",
+    "Italian caffè",
+    "French café",
+    "German Kaffee",
+    "Turkish kahve",
+    "Arabic qahwa"
+   ],
+   "pt_family": [
+    "cafezinho (small strong coffee)",
+    "café da manhã (breakfast, ‘morning coffee’)",
+    "café com leite (coffee with milk)",
+    "cafeteira (coffee maker)",
+    "cafeteria (coffee shop)",
+    "cafeína (caffeine)",
+    "cafezal (coffee plantation)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A cafezinho is offered everywhere in Brazil: at home, at work, after a meal. Offering one is a basic gesture of hospitality.",
+    "Brazil is the world’s largest coffee producer, and café da manhã (‘morning coffee’) is the Brazilian word for breakfast."
+   ],
+   "notes": [
+    "Masculine: o café. Plural: cafés (just add -s; the accent stays).",
+    "It means the drink and the place: Vamos ao café? = Shall we go to the café?",
+    "Final stress with an open é: ca-FÉ [kaˈfɛ].",
+    "Add the diminutive -zinho and you get cafezinho; the accent disappears (see cafezinho and the contrast on café and cafezinho)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "carteira",
    "headword": "carteira",
    "word_type": "inanimate_noun",
@@ -643,7 +755,7 @@
    "is_object": true,
    "photo": "carteira.jpg",
    "photo_credit": "michael pollak / CC BY 2.0 / Flickr: https://www.flickr.com/photos/22294215@N06/8547342013",
-   "scene": "A leather fold resting on the table, bills and a card tucked inside.",
+   "scene": "A leather fold lined with pockets, a folded sheet of paper and a few bills tucked inside: a holder for papers.",
    "root": "Portuguese carta ‘paper, letter’ + -eira (container / place for)",
    "source_language": "Latin (via carta)",
    "root_image": "Latin charta (from Greek chartēs) = a sheet of papyrus, a paper, a letter. An -eira is a place or holder for that thing: a paper-holder, a place for documents and bills.",
@@ -1007,10 +1119,10 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "Coins slide across a counter and a paper bag slides back: now it is yours.",
+   "scene": "Coins are stacked in neat rows and the goods lined up and packed piece by piece, everything made thoroughly ready, until the bag closes and is yours.",
    "root": "Latin comparāre ‘to procure, to acquire’ (com- + parāre ‘to get ready’)",
    "source_language": "Latin",
-   "root_image": "Latin com- + parāre = to make ready together: to acquire an object by exchange.",
+   "root_image": "Latin com- (thoroughly) + parāre = to make ready, to prepare: to get everything arranged and made ready until an object is acquired by exchange.",
    "definition_pt": "Dar dinheiro e receber uma coisa: “Eu vou comprar muitas coisas.”",
    "literal": "“to acquire”",
    "parts": "compr- (buy) + -ar (infinitive)",
@@ -1061,7 +1173,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A price tag swings from a suitcase handle while notes are counted out one by one.",
+   "scene": "A price tag stands fixed on a stall, its figure unmoving, while notes are counted out one by one until they reach it.",
    "root": "Latin cōnstāre ‘to stand together; to stand at (a price)’",
    "source_language": "Latin",
    "root_image": "Latin cōnstāre = to stand firm; of a price, to stand at a certain figure. The tag says where the price stands.",
@@ -1427,7 +1539,7 @@
    "is_object": true,
    "photo": "dinheiro.jpg",
    "photo_credit": "Unknown photographer / CC0 1.0 / Rawpixel: https://www.rawpixel.com/image/6071294/free-public-domain-cc0-photo",
-   "scene": "A scatter of colorful notes on a table, a hand reaching to count them.",
+   "scene": "One silver coin on a table with a stack of ten small bronze coins beside it, a hand counting, and modern notes lying next to them.",
    "root": "Latin dēnārius ‘coin worth ten asses’ (from dēnī ‘ten each’)",
    "source_language": "Latin",
    "root_image": "Latin dēnārius = the silver Roman coin first worth ten bronze asses. It became the word for coin and then for money in general.",
@@ -1521,7 +1633,7 @@
    "is_object": true,
    "photo": "dolar.jpg",
    "photo_credit": "401(K) 2013 / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/68751915@N05/6280514227",
-   "scene": "A United States one-dollar note, Washington in the center, ONE DOLLAR along the bottom.",
+   "scene": "Silver coins pour out of a mountain valley into a hand, and a green one-dollar note lies beside them, carrying the same name worn shorter by travel.",
    "root": "German Thaler, from Joachimsthaler (a coin of Joachimsthal)",
    "source_language": "German",
    "root_image": "Silver coins streaming out of a mountain valley — the valley of Joachim — and traveling the world under a shortened name.",
@@ -1639,7 +1751,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "The accent is the whole difference: e (no accent, sounds like “ee”) = “and”; é (open “eh”) = “is.” See Spelling & sounds."
+    "The accent is the whole difference: e (no accent, sounds like “ee”) = “and”; é (open “eh”) = “is.” See Spelling & sounds.",
+    "Clock time: oito e meia = eight and half (hour). See meio."
    ],
    "tags": [
     "pimsleur",
@@ -2026,7 +2139,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A glass sweating in a warm hand, droplets running down the sides.",
+   "scene": "A glass just lifted from the freezer, frost clouding its sides and droplets running down in a warm hand.",
    "root": "Latin gelātus ‘frozen’ (past participle of gelāre, from gelū ‘frost’)",
    "source_language": "Latin",
    "root_image": "Latin gelāre = to freeze; gelātus = frozen. Gelado is what has been brought to the edge of ice.",
@@ -2183,7 +2296,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A satisfied nod over a clean plate, one hand resting on the heart: yes, I like this.",
+   "scene": "A fingertip lifts a taste from the spoon to the tongue; a slow nod, a hand over the heart: yes, I like this.",
    "root": "Latin gustāre ‘to taste’ (from gustus ‘taste’)",
    "source_language": "Latin",
    "root_image": "Latin gustāre = to taste, to try by mouth. What you like is what tastes good to you.",
@@ -2237,7 +2350,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A hand sweeps over a room and every object in it shows up: it is there, it exists.",
+   "scene": "An open hand closes around each object in a room, one by one, holding it: it is there, it exists.",
    "root": "Latin habēre ‘to have, to hold’",
    "source_language": "Latin",
    "root_image": "Latin habēre = to hold in the hand. What you hold exists; hence há = something exists.",
@@ -2326,7 +2439,8 @@
    "notes": [
     "The h is silent: hoje sounds like OH-zhee [ˈoʒi].",
     "Closed o, as in go: hoje [ˈoʒi], but hora [ˈɔɾɐ] with an open o.",
-    "Hoje não. is a full answer; no verb needed."
+    "Hoje não. is a full answer; no verb needed.",
+    "The next day is amanhã (tomorrow)."
    ],
    "tags": [
     "pimsleur",
@@ -2343,7 +2457,7 @@
    "is_object": true,
    "photo": "hora.jpg",
    "photo_credit": "fw190a8 / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/59043488@N00/1361716418",
-   "scene": "A big golden clock face glows over a dark street; the short hand rests on one number.",
+   "scene": "A big golden clock face glows over a dark street; its hand rests on one numbered slice of the turning day.",
    "root": "Latin hōra ‘hour, time of day’ (from Greek hṓrā ‘season, period’)",
    "source_language": "Latin (from Greek)",
    "root_image": "Greek hṓrā = a fixed period, a season. The day was cut into measured periods: hours.",
@@ -2379,7 +2493,9 @@
     "Feminine: a hora, as horas.",
     "Clock time is plural: A que horas? Que horas são? Only 1:00 is singular: É uma hora.",
     "h is silent; the o is open [ɔ]: hora [ˈɔɾɐ].",
-    "hora = clock time, tempo = duration (see the comparison)."
+    "hora = clock time, tempo = duration (see the comparison).",
+    "Half past: oito e meia (meia = meia hora). See meio.",
+    "Tomorrow at a set time: amanhã às oito."
    ],
    "tags": [
     "pimsleur",
@@ -2666,7 +2782,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A runner already off the blocks the instant the gun fires.",
+   "scene": "A runner springs from the very spot where the gun fires, no step wasted: right there, right then.",
    "root": "Latin locō ‘on the spot’",
    "source_language": "Latin",
    "root_image": "logo is Latin locō, \"in the place\": right on the spot. \"On the spot\" → \"immediately\" → \"soon.\" English makes the same move when it says \"I'll do it on the spot.\"",
@@ -2796,6 +2912,57 @@
    ]
   },
   {
+   "id": "manha",
+   "headword": "manhã",
+   "word_type": "inanimate_noun",
+   "english": "morning",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The sky above a quiet street goes from dark to pale gold as the first light slides across the rooftops: the early part of the day.",
+   "root": "Latin māne ‘in the morning, early’ (Vulgar Latin *maneāna ‘of the morning’)",
+   "source_language": "Latin",
+   "root_image": "Latin māne = early, at first light: the part of the day that has just opened.",
+   "definition_pt": "A primeira parte do dia, do nascer do sol até o meio-dia: “de manhã”.",
+   "literal": "“early (part of the day)”",
+   "parts": "single root",
+   "parts_meaning": "māne = in the morning, early",
+   "origin": "Latin māne → a derived form *maneāna → Portuguese manhã. The nh is one palatal sound [ɲ], and the vowel before it became nasal. Put a- (from ad, ‘toward’) in front and you get amanhã, ‘toward the morning’.",
+   "history": [
+    "Why Portuguese splits one word in two: Spanish mañana means both ‘morning’ and ‘tomorrow’. Portuguese keeps manhã for the morning itself and amanhã for the morning that is coming."
+   ],
+   "cognates": [
+    "Spanish mañana (morning; tomorrow)",
+    "French demain (tomorrow: de + māne)",
+    "Italian domani (tomorrow: de + māne)",
+    "Romanian mâine (tomorrow)"
+   ],
+   "pt_family": [
+    "amanhã (tomorrow)",
+    "de manhã (in the morning)",
+    "de manhã cedo (early in the morning)",
+    "amanhecer (to dawn)",
+    "café da manhã (breakfast)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Café da manhã (‘morning coffee’) is the Brazilian word for breakfast: coffee marks the start of the day."
+   ],
+   "notes": [
+    "Feminine: a manhã.",
+    "de manhã = in the morning: Vamos ao restaurante de manhã.",
+    "Compare the other parts of the day: tarde (afternoon) and noite (night).",
+    "manhã (morning) is not amanhã (tomorrow). See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "mas",
    "headword": "mas",
    "word_type": "conjunction",
@@ -2839,6 +3006,110 @@
    "tags": [
     "pimsleur",
     "lesson06"
+   ]
+  },
+  {
+   "id": "meio",
+   "headword": "meio",
+   "word_type": "adjective",
+   "english": "half; middle",
+   "part_of_speech": "adjective / numeral (half); noun (middle); adverb (somewhat)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A rope is tied between two posts with a bright ribbon at its exact middle: the two halves are the same length.",
+   "root": "Latin medius ‘middle, in the middle’",
+   "source_language": "Latin",
+   "root_image": "Latin medius = in the middle: the point halfway between two ends. Half of a thing is what lies up to its middle.",
+   "definition_pt": "A metade de uma coisa; também o ponto do meio: “meia hora”, “no meio”.",
+   "literal": "“middle; half”",
+   "parts": "single root + gender ending (-o / -a)",
+   "parts_meaning": "medius = in the middle",
+   "origin": "Latin medius → Portuguese meio (the d between vowels dropped: me-dio → meio). It agrees like an adjective: meio pão, meia hora. In telling time, Às oito e meia is ‘at eight and half’, where meia stands for meia hora (half an hour). Compare metade, the noun ‘half’ (Latin medietās).",
+   "history": [
+    "English link: English mid is a Germanic cousin (same Indo-European root). Latin medius lives on in English medium, median, mediate, medieval (medium aevum, ‘middle age’), Mediterranean (‘middle of the land’), meridian (medius + diēs, ‘midday’) and mediocre."
+   ],
+   "cognates": [
+    "English mid, medium, median, medieval, meridian",
+    "Spanish medio, media",
+    "Italian mezzo, mezza",
+    "French mi-, midi, milieu"
+   ],
+   "pt_family": [
+    "metade (half, noun)",
+    "médio (medium, average)",
+    "meio-dia (noon, ‘middle of the day’)",
+    "meia-noite (midnight)",
+    "no meio (in the middle)",
+    "meia dúzia (half a dozen; also ‘six’ when reading numbers)",
+    "meio cansado (kind of tired)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "inteiro (whole)"
+   ],
+   "culture": [
+    "8:30 is oito e meia and 12:30 is meio-dia e meia.",
+    "Reading numbers aloud, Brazilians say meia for the digit 6 (from meia dúzia, ‘half a dozen’): a phone number ending 6 is read ‘meia’. This is often explained as a way to keep seis from being confused with other numbers on the phone."
+   ],
+   "notes": [
+    "Agrees like an adjective: meio pão (masc.), meia hora (fem.), meios pães, meias horas.",
+    "Às oito e meia: meia = meia hora (‘half past’). The e is ‘and’: eight and a half (hour).",
+    "Meia also means six when reading numbers aloud: meia dúzia = half a dozen = 6.",
+    "meias (feminine plural) is also a different, everyday word: socks (short for meia-calça, ‘stocking’). Same spelling, separate word.",
+    "Before an adjective, meio is an adverb meaning ‘kind of’ and stays meio: ela está meio cansada."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "metade",
+   "headword": "metade",
+   "word_type": "inanimate_noun",
+   "english": "half (one of two equal parts)",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A loaf is cut cleanly in two, one equal piece in each hand, the knife still resting at the middle.",
+   "root": "Latin medietās ‘the middle; the half’ (from medius ‘middle’)",
+   "source_language": "Latin",
+   "root_image": "Latin medietās = the state of being in the middle: cut at the middle, and you hold two halves.",
+   "definition_pt": "Uma das duas partes iguais de uma coisa: “a metade do pão”.",
+   "literal": "“the half (part)”",
+   "parts": "single word",
+   "parts_meaning": "medietās = the middle, the half",
+   "origin": "Latin medietātem → Old Portuguese meetade → metade. It is a noun built on the same medius as meio, so the two share a root but not a job: meio describes (meio pão), metade names the part (a metade do pão).",
+   "history": [
+    "English link: English moiety, ‘a half share’, is the same Latin word (via Old French moitié)."
+   ],
+   "cognates": [
+    "English moiety",
+    "Spanish mitad",
+    "Italian metà",
+    "French moitié"
+   ],
+   "pt_family": [
+    "meio, meia (half, adjective)",
+    "meio-dia (noon)",
+    "meia-noite (midnight)",
+    "médio (medium)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Feminine: a metade.",
+    "metade de + noun: a metade do pão, metade da água.",
+    "Compare meio: meio pão and a metade do pão both mean half a loaf, but meio comes before the noun and agrees with it, while metade is a noun that takes de. See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
    ]
   },
   {
@@ -2985,7 +3256,7 @@
    "is_object": true,
    "photo": "minuto.jpg",
    "photo_credit": "kyz / CC BY 2.0 / Flickr: https://www.flickr.com/photos/77047514@N00/2729499869",
-   "scene": "A thin red second hand sweeping past the sixty tick marks of a clock face.",
+   "scene": "An hour-dial cut into sixty tiny slices; a thin red hand steps through one small slice at a time.",
    "root": "Latin (pars) minūta ‘small (part)’",
    "source_language": "Latin",
    "root_image": "Latin pars minūta prīma = ‘the first small part’ of the hour: the hour sliced into sixty small parts.",
@@ -3081,7 +3352,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "An open, empty palm turned up over an empty plate.",
+   "scene": "An open palm turned up over an empty plate: nothing has been born into it, not a single thing.",
    "root": "Latin (rem) nātam ‘a thing born, a being’",
    "source_language": "Latin",
    "root_image": "Latin rēs nāta = ‘a thing born’ (nāscī, ‘to be born’). In negative sentences ‘not a thing born’ meant ‘nothing at all’, and nada kept the negative sense on its own.",
@@ -3274,7 +3545,7 @@
    "is_object": false,
    "photo": "nova_york.jpg",
    "photo_credit": "dolbinator1000 / CC BY 2.0 / Flickr: https://www.flickr.com/photos/126654539@N08/17154092340",
-   "scene": "A skyline of towers at dusk, lights coming on floor by floor.",
+   "scene": "A skyline of new towers at dusk, lights coming on floor by floor, far across the ocean from an old yew-wooded York.",
    "root": "Latin nova ‘new’ + York (Old English Eoforwīc ← Latin Eboracum ← Celtic, probably ‘place of yews’)",
    "source_language": "Latin + Old English ← Celtic",
    "root_image": "nova = new (Latin novus); York = probably a Celtic “place of yews.” A new York across the ocean.",
@@ -3550,7 +3821,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A finger hovering over a map, circling, not yet landing on a spot.",
+   "scene": "A finger traces a road on a map backward, from where you stand toward the place it came from: where?",
    "root": "Latin unde ‘from where, whence’",
    "source_language": "Latin",
    "root_image": "Latin unde = \"from which place, whence\": looking back down the road someone came by.",
@@ -3681,7 +3952,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "A hand slides notes across the counter and the clerk nods: settled.",
+   "scene": "Notes slide across the counter and the clerk's frown eases into a nod: the account is at peace.",
    "root": "Latin pācāre ‘to pacify, to satisfy’ (from pāx ‘peace’)",
    "source_language": "Latin",
    "root_image": "Latin pācāre = to make peaceful, to calm. Paying a debt calms the creditor: the account is at peace.",
@@ -3734,7 +4005,7 @@
    "is_object": true,
    "photo": "pao.jpg",
    "photo_credit": "Stacy Spensley / CC BY 2.0 / Flickr: https://www.flickr.com/photos/21001756@N06/3219575510",
-   "scene": "Two hands break a warm loaf apart; steam and the smell rise from the crumb.",
+   "scene": "Two hands break a warm loaf apart and pass the pieces around the table, steam rising: this is what feeds everyone.",
    "root": "Latin pānis ‘bread’ (from a root meaning ‘to feed’)",
    "source_language": "Latin",
    "root_image": "Latin pānis = bread, the staple you feed on. It goes back to an Indo-European root *peh₂- ‘to feed, to protect’ (also behind pasture and pastor): bread is what feeds you.",
@@ -4348,7 +4619,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "Your own hands stretch toward something and pull it closer.",
+   "scene": "Eyes and hands go searching along a shelf, looking, reaching, until they close on the thing you are after.",
    "root": "Latin quaerere ‘to seek, ask, inquire’ + -o ‘I’",
    "source_language": "Latin",
    "root_image": "Latin quaerere = to seek, to go looking, to ask after something. Wanting is the search already aimed at a thing: you are after it.",
@@ -4443,7 +4714,7 @@
    "is_object": true,
    "photo": "o_real.jpg",
    "photo_credit": "markhillary / CC BY 2.0 / Flickr: https://www.flickr.com/photos/56087830@N00/5471385929",
-   "scene": "A Brazilian one-real note, the word REAL under the republic's laurel-crowned head.",
+   "scene": "A Brazilian one-real note, REAL across it under a laurel-crowned head, beside an old coin stamped with a king's crown.",
    "root": "Latin rēgālis ‘royal’",
    "source_language": "Latin",
    "root_image": "A king's title stamped on a coin: money that is \"royal.\"",
@@ -5018,7 +5289,7 @@
    "is_object": false,
    "photo": "",
    "photo_credit": "",
-   "scene": "Sand running through a narrow glass, grain after grain, never pausing.",
+   "scene": "Sand running through a narrow glass, grain after grain, while outside the window the seasons turn.",
    "root": "Latin tempus ‘time, season’",
    "source_language": "Latin",
    "root_image": "Latin tempus = a stretch of time, a season, a moment. The same word covers ‘time’ and ‘weather’ because the season is the weather.",
@@ -5051,7 +5322,8 @@
    "notes": [
     "Masculine: o tempo.",
     "tempo = time and weather. For ‘time’ meaning an occasion (three times), Portuguese uses vez / vezes.",
-    "Quanto tempo você tem? = how much time do you have?"
+    "Quanto tempo você tem? = how much time do you have?",
+    "Não, amanhã não há tempo. See amanhã."
    ],
    "tags": [
     "pimsleur",
@@ -5124,7 +5396,7 @@
    "is_object": true,
    "photo": "tigela.jpg",
    "photo_credit": "ironheadjane / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/88995347@N00/4646071226",
-   "scene": "A deep ceramic bowl cupped in both hands, still warm.",
+   "scene": "A deep bowl of baked clay cupped in both hands, still warm from the kiln: a small tile shaped round.",
    "root": "Latin tegella (diminutive of tēgula ‘tile, clay’), ‘a little clay vessel’",
    "source_language": "Latin",
    "root_image": "Latin tēgula = a baked clay tile. Its diminutive named a small clay vessel: a bowl.",
@@ -5401,7 +5673,7 @@
    "is_object": true,
    "photo": "vitamina.jpg",
    "photo_credit": "UniversityBlogSpot / CC BY 2.0 / Flickr: https://www.flickr.com/photos/90617638@N04/8356193238",
-   "scene": "A tall glass of frothy pink blended fruit, a strawberry on the rim and a straw leaning in.",
+   "scene": "A tall glass of frothy pink blended fruit, a strawberry on the rim: a small cup of life in every sip.",
    "root": "Latin vīta ‘life’ + amine (coined as ‘vitamine’, 1912)",
    "source_language": "Latin",
    "root_image": "Latin vīta = life. A vitamin is a ‘vital amine’: a small substance the body needs to stay alive.",
@@ -5635,7 +5907,8 @@
    "origin": "a + as merged; the accent (crase) marks it.",
    "notes": [
     "Used for clock times: às seis, às dez.",
-    "Accepts plain as as a close answer."
+    "Accepts plain as as a close answer.",
+    "Às oito e meia = at half past eight."
    ],
    "accept_also": [
     "as"
@@ -5862,6 +6135,35 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "amanha",
+   "lemma_id": "amanha",
+   "form": "amanhã",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "tomorrow",
+   "part_of_speech": "adverb of time",
+   "audio": "amanha.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "amanha"
+   ]
   },
   {
    "id": "americano",
@@ -6095,7 +6397,7 @@
    "audio": "banheiros.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A row of bathroom doors, one after another.",
+   "scene": "A row of tiled rooms, each with its own tap and basin, doors open one after another.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -6377,6 +6679,127 @@
    "accept_also": []
   },
   {
+   "id": "cafe",
+   "lemma_id": "cafe",
+   "form": "café",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "coffee; café",
+   "part_of_speech": "noun (masc.)",
+   "audio": "cafe.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "cafe"
+   ]
+  },
+  {
+   "id": "cafes",
+   "lemma_id": "cafe",
+   "form": "cafés",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "coffees; cafés",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "cafes.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "cafes"
+   ]
+  },
+  {
+   "id": "cafezinho",
+   "lemma_id": "cafe",
+   "form": "cafezinho",
+   "label": "diminutive · a small, strong coffee",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "a small, strong coffee (‘little coffee’)",
+   "part_of_speech": "noun (masc.), diminutive",
+   "audio": "cafezinho.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "A tiny cup of thick black coffee is lifted from a tray and handed over in both hands, steam curling: small, strong and offered with a smile.",
+   "definition_pt": "Um café pequeno e forte, servido em xícara pequena: “Um cafezinho, por favor.”",
+   "root": "",
+   "root_image": "",
+   "literal": "“little coffee”",
+   "parts": "café + -zinho (diminutive)",
+   "parts_meaning": "café = coffee; -zinho = little, dear",
+   "origin": "café + -inho, with a -z- added: the -zinho form is used after a stressed vowel (café → cafezinho, pé → pezinho, sofá → sofazinho). The ending -inho / -inha makes a thing small or dear: casa → casinha, pão → pãozinho, café → cafezinho (like Italian -ino or Spanish -ito). The accent of café disappears because the stress moves to the new syllable: ca-fe-ZI-nho.",
+   "notes": [
+    "In Brazil a cafezinho is not just any small coffee: it is the small, strong, often sweet black coffee served in a tiny cup, offered at home, at work and after meals.",
+    "-zinho: after a stressed vowel the diminutive is -zinho (café → cafezinho). Otherwise -inho (casa → casinha).",
+    "Plural: cafezinhos.",
+    "A friendly tone: the diminutive here is ‘dear little coffee’ rather than only a size."
+   ],
+   "accept_also": [
+    "cafezinho"
+   ]
+  },
+  {
+   "id": "cafezinhos",
+   "lemma_id": "cafe",
+   "form": "cafezinhos",
+   "label": "diminutive plural · small, strong coffees",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "small, strong coffees",
+   "part_of_speech": "noun (masc. plural), diminutive",
+   "audio": "cafezinhos.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "cafezinhos"
+   ]
+  },
+  {
    "id": "carteira",
    "lemma_id": "carteira",
    "form": "carteira",
@@ -6419,7 +6842,7 @@
    "audio": "carteiras.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Several wallets laid side by side.",
+   "scene": "Several leather folds laid side by side, papers and bills tucked into their pockets.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -7438,7 +7861,7 @@
    "audio": "dinheiros.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Several separate piles of notes, each a different sum.",
+   "scene": "Several separate piles of notes and silver coins, each stack a different sum.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -7546,7 +7969,7 @@
    "audio": "dolares.mp3",
    "photo": "dolares.jpg",
    "photo_credit": "401(K) 2013 / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/68751915@N05/6280514227",
-   "scene": "A hand holding a small fold of twenty-dollar notes, more than one bill in the fingers.",
+   "scene": "A hand holding a small fold of notes beside a few silver coins from the old valley.",
    "definition_pt": "Mais de um dólar: “vinte dólares”.",
    "root": "German Thaler, from Joachimsthaler (plural)",
    "root_image": "The same valley silver, now a sheaf of notes in the hand.",
@@ -8480,7 +8903,7 @@
    "audio": "geladas.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Two glasses, both beaded with droplets.",
+   "scene": "Two glasses just out of the freezer, both frosted and beaded with droplets.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -8785,7 +9208,7 @@
    "audio": "ha.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A hand sweeps over a shelf and everything on it appears: there are things there.",
+   "scene": "An open hand sweeps a shelf and closes on each object in turn, holding it: there are things there.",
    "definition_pt": "Existe, existem: “Há coisas boas lá.”",
    "root": "Latin habet ‘he/she/it has’",
    "root_image": "Latin habet = it holds: what is held exists.",
@@ -8873,7 +9296,7 @@
    "audio": "horas.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Several clock faces in a row, each showing a different hour.",
+   "scene": "Several clock faces in a row, each hand resting on a different slice of the turning day.",
    "definition_pt": "Mais de uma hora; também a hora do relógio: “A que horas?”",
    "root": "",
    "root_image": "",
@@ -9382,6 +9805,35 @@
    "accept_also": []
   },
   {
+   "id": "manha",
+   "lemma_id": "manha",
+   "form": "manhã",
+   "label": "",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "morning",
+   "part_of_speech": "noun (fem.)",
+   "audio": "manha.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "manha"
+   ]
+  },
+  {
    "id": "mas",
    "lemma_id": "mas",
    "form": "mas",
@@ -9407,6 +9859,155 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "meio",
+   "lemma_id": "meio",
+   "form": "meio",
+   "label": "masculine singular · half",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "half (masc.)",
+   "part_of_speech": "adjective (masc.)",
+   "audio": "meio.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Metade, antes de um nome masculino: “meio pão”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "meia",
+   "lemma_id": "meio",
+   "form": "meia",
+   "label": "feminine singular · half; half past",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "half (fem.); half past (meia hora)",
+   "part_of_speech": "adjective (fem.)",
+   "audio": "meia.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A clock whose long hand points straight down, the dial cut exactly in two: the middle of the hour.",
+   "definition_pt": "Metade, antes de um nome feminino: “meia hora”. Na hora do relógio, “oito e meia” = oito e meia hora (trinta minutos).",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Clock time: Às oito e meia = half past eight; meia is short for meia hora.",
+    "Reading numbers aloud, meia = 6 (meia dúzia, half a dozen).",
+    "The noun meia (usually plural, meias) is also ‘sock’: a different word with the same spelling."
+   ],
+   "accept_also": [
+    "meia"
+   ]
+  },
+  {
+   "id": "meios",
+   "lemma_id": "meio",
+   "form": "meios",
+   "label": "masculine plural · halves; (also) means",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "halves (masc. plural)",
+   "part_of_speech": "adjective (masc. plural)",
+   "audio": "meios.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Metades, antes de um nome masculino plural: “meios pães”. Também: “os meios de pagar” (os modos).",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Rare as ‘halves’. The noun os meios means ‘the means, the ways’: os meios de pagar.",
+    "Also in compounds: meios-tons (half tones)."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "meias",
+   "lemma_id": "meio",
+   "form": "meias",
+   "label": "feminine plural · halves; (also) socks",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "halves (fem. plural)",
+   "part_of_speech": "adjective (fem. plural)",
+   "audio": "meias.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Metades, antes de um nome feminino plural: “duas meias horas”. Também: as meias dos pés.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Two half hours make one hour: duas meias horas.",
+    "A different word with the same spelling: as meias = socks (short for meia-calça, ‘stocking’)."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "metade",
+   "lemma_id": "metade",
+   "form": "metade",
+   "label": "",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "half (noun)",
+   "part_of_speech": "noun (fem.)",
+   "audio": "metade.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "metade"
+   ]
   },
   {
    "id": "meu",
@@ -9642,7 +10243,7 @@
    "audio": "minutos.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A row of clock faces, each with its second hand sweeping.",
+   "scene": "A row of dials, each cut into sixty slices, a thin hand stepping through them.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -11298,7 +11899,7 @@
    "audio": "voce_quer.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "The other person's hands stretch toward it, reaching.",
+   "scene": "The other person's eyes and hands go searching along the shelf, closing on the thing they are after.",
    "definition_pt": "Pergunta, ou diz, se a outra pessoa quer uma coisa.",
    "root": "Vossa Mercê + Latin quaerere ‘to seek’",
    "root_image": "The same seeking root as eu quero, now on the other side: their hands going after the thing.",
@@ -11471,7 +12072,7 @@
    "audio": "reais.mp3",
    "photo": "reais.jpg",
    "photo_credit": "markhillary / CC BY 2.0 / Flickr: https://www.flickr.com/photos/56087830@N00/5471385929",
-   "scene": "A Brazilian twenty-reais note, a golden lion tamarin on a branch, the words VINTE REAIS along the edge.",
+   "scene": "A Brazilian twenty-reais note, a golden lion tamarin on a branch, VINTE REAIS along the edge, beside two old royal-stamped coins.",
    "definition_pt": "Mais de um real: “vinte reais”.",
    "root": "Latin rēgālis ‘royal’ (plural)",
    "root_image": "The same royal stamp, now on more than one coin or note.",
@@ -12499,7 +13100,7 @@
    "audio": "tigelas.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A stack of bowls, each one nested in the next.",
+   "scene": "A stack of baked-clay bowls, each one nested in the next like tiles.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -12769,7 +13370,7 @@
    "audio": "vitaminas.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Three tall glasses side by side, pink, yellow and green, each with a straw.",
+   "scene": "Three tall glasses side by side, pink, yellow and green, each a small cup of life with a straw.",
    "definition_pt": "",
    "root": "",
    "root_image": "",
@@ -14285,7 +14886,7 @@
    "audio": "o_que_voce_quer.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A waiter leans toward you, pen over the pad, while your hand hovers over the menu.",
+   "scene": "A waiter leans toward you, pen over the pad, while your finger searches down the menu for the thing you are after.",
    "root": "o que ‘what’ + você ‘you’ + quer ‘want’",
    "source_language": "Portuguese",
    "root_image": "O que você quer? = “The what you want?” The question names the thing, then asks the other person’s wish.",
@@ -14632,7 +15233,7 @@
    "audio": "quanto_custa.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A finger on a price tag, eyebrows raised, hand ready on the wallet.",
+   "scene": "A finger on a price tag standing firm on the shelf, eyebrows raised, hand ready on the wallet.",
    "root": "quanto ‘how much’ + custa ‘costs’",
    "source_language": "Portuguese",
    "root_image": "Quanto custa? = “How-much costs?” The thing being asked about is understood.",
@@ -14873,7 +15474,7 @@
    "audio": "custa_seis_reais.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A hand counts six notes onto the counter.",
+   "scene": "A hand counts six notes onto the counter until they match the figure the tag stands at.",
    "root": "custa ‘costs’ + seis ‘six’ + reais ‘reais’",
    "source_language": "Portuguese",
    "root_image": "Custa seis reais = “Costs six reais.” No ‘it’ in front.",
@@ -15069,7 +15670,7 @@
    "audio": "voce_nao_vai_pagar.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A host waves away a wallet at the end of the meal, smiling.",
+   "scene": "A host waves away a wallet at the end of the meal, smiling, and the table settles into peace.",
    "root": "você ‘you’ + não ‘not’ + vai ‘goes’ + pagar ‘to pay’",
    "source_language": "Portuguese",
    "root_image": "Você não vai pagar = “You not go to-pay.” Going + infinitive is the near future.",
@@ -15314,7 +15915,7 @@
    "audio": "um_minuto.mp3",
    "photo": "minuto.jpg",
    "photo_credit": "kyz / CC BY 2.0 / Flickr: https://www.flickr.com/photos/77047514@N00/2729499869",
-   "scene": "A raised index finger: one moment, please.",
+   "scene": "A raised index finger with the thumb pinched close: one small slice of the hour, please.",
    "root": "um ‘one’ + minuto ‘minute’",
    "source_language": "Portuguese",
    "root_image": "um minuto = “one minute”, or the polite ‘just a moment!’",
@@ -15461,7 +16062,7 @@
    "audio": "oito_minutos.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Eight tick marks counted off on a clock face.",
+   "scene": "Eight small slices cut from the hour, ticked off one by one on a clock face.",
    "root": "oito ‘eight’ + minutos ‘minutes’",
    "source_language": "Portuguese",
    "root_image": "oito minutos = “eight minutes”: a number and a plural noun.",
@@ -15509,7 +16110,7 @@
    "audio": "eu_nao_gosto_de_vitaminas.mp3",
    "photo": "vitamina.jpg",
    "photo_credit": "UniversityBlogSpot / CC BY 2.0 / Flickr: https://www.flickr.com/photos/90617638@N04/8356193238",
-   "scene": "A tall pink glass pushed politely to the side of the table with a small shake of the head.",
+   "scene": "A tall pink glass, tasted once, pushed politely to the side of the table with a small shake of the head.",
    "root": "eu ‘I’ + não ‘not’ + gosto ‘like’ + de + vitaminas",
    "source_language": "Portuguese",
    "root_image": "Eu não gosto de vitaminas = “I not like of vitamins.” The de is built into the verb gostar.",
@@ -15559,7 +16160,7 @@
    "audio": "eu_gosto_de_comer.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A person leaning happily over a full table, fork already in hand.",
+   "scene": "A person leaning happily over a full table, tasting and nodding, fork already in hand.",
    "root": "eu ‘I’ + gosto ‘like’ + de ‘of’ + comer ‘to eat’",
    "source_language": "Portuguese",
    "root_image": "Eu gosto de comer = “I like of to-eat.” de + infinitive: the same de comes before nouns.",
@@ -16108,7 +16709,7 @@
    "audio": "o_que_voce_vai_comprar.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Someone at a stall holding an empty bag, eyes on the shelves: what will it be?",
+   "scene": "Someone at a stall sets an empty bag open and runs an eye along the shelves, readying what to gather: what will it be?",
    "root": "o que ‘what’ + você ‘you’ + vai ‘go’ + comprar ‘to buy’",
    "source_language": "Portuguese",
    "root_image": "O que você vai comprar? = “What you go to-buy?” The near future: ir + infinitive.",
@@ -16159,7 +16760,7 @@
    "audio": "eu_vou_comprar_muitas_coisas.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "Arms full of paper bags, a person grinning at the open door of a shop.",
+   "scene": "Arms busy sorting, stacking and packing a pile of goods into paper bags, a person grinning at the open door of a shop.",
    "root": "eu ‘I’ + vou ‘go’ + comprar ‘to buy’ + muitas ‘many’ + coisas ‘things’",
    "source_language": "Portuguese",
    "root_image": "Eu vou comprar muitas coisas = “I go to-buy many things.” ir + infinitive, and muitas agrees with coisas.",
@@ -16208,7 +16809,7 @@
    "audio": "voce_pode_comprar_coisas.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A shopkeeper opening both hands toward the shelves: help yourself, everything is available.",
+   "scene": "A shopkeeper opens both hands toward shelves already laid out and made ready: everything is available.",
    "root": "você ‘you’ + pode ‘can’ + comprar ‘to buy’ + coisas ‘things’",
    "source_language": "Portuguese",
    "root_image": "Você pode comprar coisas = “You can to-buy things.” poder + infinitive.",
@@ -16258,7 +16859,7 @@
    "audio": "ha_coisas_boas_la.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A pointing finger sweeping across a distant market stall full of bright things.",
+   "scene": "A pointing hand sweeps across a distant market stall, as if closing on each bright thing to hold it there.",
    "root": "há ‘there are’ + coisas ‘things’ + boas ‘good’ + lá ‘there’",
    "source_language": "Portuguese",
    "root_image": "Há coisas boas lá = “There-are things good there.” boas agrees with coisas (fem. plural); há stays singular.",
@@ -16453,7 +17054,7 @@
    "audio": "mas_eu_pago.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A hand slides a wallet across the table, one finger raised: wait, this one is on me.",
+   "scene": "A hand slides a wallet across the table, one finger raised: wait, this one is on me, and the table calms.",
    "root": "mas ‘but’ + eu ‘I’ + pago ‘(I) pay’",
    "source_language": "Portuguese",
    "root_image": "Mas eu pago = “But I pay.” A small turn in the conversation: whatever you said, I’m covering it.",
@@ -16505,7 +17106,7 @@
    "audio": "eu_posso_pagar.mp3",
    "photo": "",
    "photo_credit": "",
-   "scene": "A hand resting on a wallet, a calm nod: the money is there, it can be done.",
+   "scene": "A hand resting on a wallet, a calm nod: ready to settle the bill and keep the peace.",
    "root": "eu ‘I’ + posso ‘(I) can’ + pagar ‘to pay’",
    "source_language": "Portuguese",
    "root_image": "Eu posso pagar = “I can to-pay.” poder + infinitive: able, and free, to pay.",
@@ -16541,6 +17142,165 @@
    "tags": [
     "pimsleur",
     "lesson13"
+   ]
+  },
+  {
+   "id": "as_oito_e_meia",
+   "phrase": "Às oito e meia.",
+   "english": "At eight thirty. / At half past eight.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Às=a_prep#as_crase",
+    "oito=oito#oito",
+    "e=e_and#e_and",
+    "meia=meio#meia"
+   ],
+   "audio": "as_oito_e_meia.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The short hand reaches eight just as the long hand has gone halfway round and points straight down: the dial cut in two, the middle of the hour.",
+   "root": "às (a + as) ‘at the’ + oito ‘eight’ + e ‘and’ + meia ‘half (hour)’",
+   "source_language": "Portuguese",
+   "root_image": "Às oito e meia = “At eight and half.” Half of the hour, cut at its middle (Latin medius), added onto eight.",
+   "definition_pt": "Digo a hora: oito horas e trinta minutos.",
+   "literal": "“At the eight and half (hour)”",
+   "parts": "às + oito + e + meia",
+   "parts_meaning": "às = at (a + as, agreeing with the plural horas); oito = eight; e = and; meia = half (short for meia hora)",
+   "origin": "Clock times use à / às to agree with the unspoken horas: Às oito (horas). A half hour is added with e: oito e meia, where meia is short for meia hora. Compare 8:15 = oito e quinze and 8:00 = oito em ponto (‘eight on the dot’).",
+   "history": [],
+   "cognates": [
+    "Spanish A las ocho y media",
+    "Italian Alle otto e mezza",
+    "French À huit heures et demie"
+   ],
+   "pt_family": [
+    "Às oito.",
+    "Às oito em ponto (at eight sharp)",
+    "À uma e meia (at 1:30)",
+    "Meio-dia e meia (12:30)",
+    "A que horas?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "In everyday speech Brazilians drop horas: Às oito e meia, not às oito horas e meia. Written schedules often say 8h30 instead."
+   ],
+   "notes": [
+    "Only one o’clock takes the singular: À uma e meia (1:30). Every other hour is plural: Às duas, às oito.",
+    "meia = meia hora (half past); see meio and the comparison with metade.",
+    "The answer to A que horas?"
+   ],
+   "accept_also": [
+    "as oito e meia"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "um_cafezinho_custa_quatro_reais",
+   "phrase": "Um cafezinho custa quatro reais.",
+   "english": "A (small) coffee costs four reais.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Um=um#um",
+    "cafezinho=cafe#cafezinho",
+    "custa=custar#custa",
+    "quatro=quatro#quatro",
+    "reais=real#reais"
+   ],
+   "audio": "um_cafezinho_custa_quatro_reais.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "A tiny cup of black coffee steams beside a price tag that stands fixed, while four notes are counted onto the counter until they match it.",
+   "root": "um ‘a’ + cafezinho ‘little coffee’ + custa ‘costs’ + quatro ‘four’ + reais ‘reais’",
+   "source_language": "Portuguese",
+   "root_image": "Um cafezinho custa quatro reais = “A little coffee stands at four royals.” The price stands at a figure (Latin cōnstāre), and reais are the ‘royal’ coins (Latin rēgālis).",
+   "definition_pt": "Digo o preço de um café pequeno.",
+   "literal": "“A little coffee costs four reais”",
+   "parts": "um + cafezinho + custa + quatro + reais",
+   "parts_meaning": "um = a; cafezinho = little coffee; custa = costs; quatro = four; reais = reais (plural of real)",
+   "origin": "One thing, one verb: um cafezinho custa. With two or more the verb changes too: Dois cafezinhos custam oito reais. quatro never changes for gender; reais is the plural of real (o real, os reais).",
+   "history": [],
+   "cognates": [
+    "Spanish Un cafecito cuesta cuatro reales",
+    "French Un petit café coûte quatre reais"
+   ],
+   "pt_family": [
+    "Quanto custa?",
+    "Custa seis reais.",
+    "Duas vitaminas não custam nada.",
+    "Quanto custa um cafezinho?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Reais is said ha-YICE [heˈajs].",
+    "custa (one thing) vs custam (more than one).",
+    "The price comes after the verb with no preposition: custa quatro reais (not *custa de quatro reais)."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "nao_amanha_nao_ha_tempo",
+   "phrase": "Não, amanhã não há tempo.",
+   "english": "No, there’s no time tomorrow.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Não=nao#nao",
+    "amanhã=amanha#amanha",
+    "não=nao#nao",
+    "há=haver#ha",
+    "tempo=tempo#tempo"
+   ],
+   "audio": "nao_amanha_nao_ha_tempo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "At the first light on tomorrow’s calendar square, a hand goes up and a head shakes: the day is already packed, and only a thin stream of sand is left in the glass.",
+   "root": "não ‘no’ + amanhã ‘tomorrow’ + não ‘not’ + há ‘there is’ + tempo ‘time’",
+   "source_language": "Portuguese",
+   "root_image": "Não, amanhã não há tempo = “No, tomorrow there isn’t time.” A polite refusal: the coming morning (ad + māne) is already full.",
+   "definition_pt": "Respondo que amanhã não é possível: não existe tempo livre.",
+   "literal": "“No, tomorrow not there-is time”",
+   "parts": "não + amanhã + não + há + tempo",
+   "parts_meaning": "não = no; amanhã = tomorrow; não = not; há = there is; tempo = time",
+   "origin": "The first não answers the question; the second belongs to the verb: não há tempo = there is no time. Portuguese keeps both words and they do not cancel out. há is impersonal and never changes. In speech Tem is common: Amanhã não tem tempo.",
+   "history": [],
+   "cognates": [
+    "Spanish No, mañana no hay tiempo",
+    "Italian No, domani non c’è tempo",
+    "French Non, demain il n’y a pas le temps"
+   ],
+   "pt_family": [
+    "Hoje não.",
+    "Não há muito tempo.",
+    "Quanto tempo você tem?",
+    "Por que não?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Compare the gentler Hoje não. A flat Não, amanhã não says tomorrow is no better."
+   ],
+   "notes": [
+    "não há tempo has no article: not *não há o tempo.",
+    "amanhã tells you when; the second não negates há. See the comparison hora and tempo for time words."
+   ],
+   "accept_also": [
+    "nao amanha nao ha tempo"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
    ]
   }
  ],
@@ -20035,6 +20795,199 @@
     "Eu posso pagar",
     "eu posso pagar"
    ]
+  },
+  {
+   "id": "amanha__1",
+   "item_id": "amanha",
+   "sentence_pt": "Hoje não, mas ___ eu posso.",
+   "answer": "amanhã",
+   "sentence_en": "Not today, but tomorrow I can.",
+   "accept_also": [
+    "amanhã",
+    "amanha"
+   ]
+  },
+  {
+   "id": "amanha__2",
+   "item_id": "amanha",
+   "sentence_pt": "___ não há tempo.",
+   "answer": "Amanhã",
+   "sentence_en": "Tomorrow there isn’t time.",
+   "accept_also": [
+    "Amanhã",
+    "amanhã",
+    "amanha"
+   ]
+  },
+  {
+   "id": "manha__1",
+   "item_id": "manha",
+   "sentence_pt": "Vamos ao restaurante de ___.",
+   "answer": "manhã",
+   "sentence_en": "We’re going to the restaurant in the morning.",
+   "accept_also": [
+    "manhã",
+    "manha"
+   ]
+  },
+  {
+   "id": "manha__2",
+   "item_id": "manha",
+   "sentence_pt": "Eu gosto de café de ___.",
+   "answer": "manhã",
+   "sentence_en": "I like coffee in the morning.",
+   "accept_also": [
+    "manhã",
+    "manha"
+   ]
+  },
+  {
+   "id": "metade__1",
+   "item_id": "metade",
+   "sentence_pt": "Eu quero a ___ do pão.",
+   "answer": "metade",
+   "sentence_en": "I want half of the bread.",
+   "accept_also": []
+  },
+  {
+   "id": "metade__2",
+   "item_id": "metade",
+   "sentence_pt": "A ___ da água é gelada.",
+   "answer": "metade",
+   "sentence_en": "Half of the water is ice cold.",
+   "accept_also": []
+  },
+  {
+   "id": "meio__1",
+   "item_id": "meio",
+   "sentence_pt": "Eu quero ___ pão.",
+   "answer": "meio",
+   "sentence_en": "I want half a loaf.",
+   "accept_also": []
+  },
+  {
+   "id": "meia__1",
+   "item_id": "meia",
+   "sentence_pt": "Eu tenho ___ hora.",
+   "answer": "meia",
+   "sentence_en": "I have half an hour.",
+   "accept_also": []
+  },
+  {
+   "id": "meia__2",
+   "item_id": "meia",
+   "sentence_pt": "Às oito e ___.",
+   "answer": "meia",
+   "sentence_en": "At half past eight.",
+   "accept_also": []
+  },
+  {
+   "id": "meios__1",
+   "item_id": "meios",
+   "sentence_pt": "Há muitos ___ de pagar.",
+   "answer": "meios",
+   "sentence_en": "There are many ways to pay.",
+   "accept_also": []
+  },
+  {
+   "id": "meias__1",
+   "item_id": "meias",
+   "sentence_pt": "Duas ___ horas são uma hora.",
+   "answer": "meias",
+   "sentence_en": "Two half hours make one hour.",
+   "accept_also": []
+  },
+  {
+   "id": "cafe__1",
+   "item_id": "cafe",
+   "sentence_pt": "Eu quero um ___ com pão de queijo.",
+   "answer": "café",
+   "sentence_en": "I want a coffee with cheese bread.",
+   "accept_also": [
+    "café",
+    "cafe"
+   ]
+  },
+  {
+   "id": "cafe__2",
+   "item_id": "cafe",
+   "sentence_pt": "Vamos ao ___?",
+   "answer": "café",
+   "sentence_en": "Shall we go to the café?",
+   "accept_also": [
+    "café",
+    "cafe"
+   ]
+  },
+  {
+   "id": "cafes__1",
+   "item_id": "cafes",
+   "sentence_pt": "Dois ___, por favor.",
+   "answer": "cafés",
+   "sentence_en": "Two coffees, please.",
+   "accept_also": [
+    "cafés",
+    "cafes"
+   ]
+  },
+  {
+   "id": "cafezinho__1",
+   "item_id": "cafezinho",
+   "sentence_pt": "Um ___, por favor.",
+   "answer": "cafezinho",
+   "sentence_en": "A little coffee, please.",
+   "accept_also": []
+  },
+  {
+   "id": "cafezinho__2",
+   "item_id": "cafezinho",
+   "sentence_pt": "Você quer um ___?",
+   "answer": "cafezinho",
+   "sentence_en": "Do you want a little coffee?",
+   "accept_also": []
+  },
+  {
+   "id": "cafezinhos__1",
+   "item_id": "cafezinhos",
+   "sentence_pt": "Dois ___ e um pão de queijo.",
+   "answer": "cafezinhos",
+   "sentence_en": "Two little coffees and a cheese bread.",
+   "accept_also": []
+  },
+  {
+   "id": "as_oito_e_meia__1",
+   "item_id": "as_oito_e_meia",
+   "sentence_pt": "A que horas? — ___",
+   "answer": "Às oito e meia.",
+   "sentence_en": "At what time? — At half past eight.",
+   "accept_also": [
+    "Às oito e meia",
+    "às oito e meia",
+    "as oito e meia"
+   ]
+  },
+  {
+   "id": "um_cafezinho_custa_quatro_reais__1",
+   "item_id": "um_cafezinho_custa_quatro_reais",
+   "sentence_pt": "Quanto custa um cafezinho? — ___",
+   "answer": "Um cafezinho custa quatro reais.",
+   "sentence_en": "How much is a cafezinho? — A cafezinho costs four reais.",
+   "accept_also": [
+    "Um cafezinho custa quatro reais",
+    "um cafezinho custa quatro reais"
+   ]
+  },
+  {
+   "id": "nao_amanha_nao_ha_tempo__1",
+   "item_id": "nao_amanha_nao_ha_tempo",
+   "sentence_pt": "Vamos ao restaurante amanhã? — ___",
+   "answer": "Não, amanhã não há tempo.",
+   "sentence_en": "Shall we go to the restaurant tomorrow? — No, there’s no time tomorrow.",
+   "accept_also": [
+    "Não, amanhã não há tempo",
+    "não, amanhã não há tempo",
+    "nao amanha nao ha tempo"
+   ]
   }
  ],
  "id_map": [
@@ -20588,13 +21541,15 @@
   },
   {
    "id": "nh_banheiro",
-   "title": "nh in banheiro, dinheiro, and tenho",
+   "title": "nh in banheiro, dinheiro, tenho, amanhã, and cafezinho",
    "explanation": "nh is a single sound, the palatal [ɲ], like the ny in canyon or Spanish ñ. It is not an n followed by an h. In banheiro it comes straight from Latin balneum → banho; in tenho it comes from Latin tenēo. Banheiro also has the diphthong ei [ej], “ay”, and a soft Portuguese r [ɾ] before the final -o. dinheiro has the same nh and ei, and also starts with di, where the d sounds like the j in jeep [dʒ] in Rio and São Paulo: jee-NYAY-roo.",
    "item_ids": [
     "nh_banheiro",
     "nh_dinheiro",
     "nh_tenho",
-    "nh_banheiros"
+    "nh_banheiros",
+    "nh_amanha",
+    "nh_cafezinho"
    ],
    "tags": [
     "nh",
@@ -20793,6 +21748,52 @@
     "a",
     "ai",
     "diphthong"
+   ]
+  },
+  {
+   "id": "til_amanha_manha",
+   "title": "ã in amanhã and manhã",
+   "explanation": "The tilde on ã makes the vowel nasal, [ɐ̃]: an ‘uh’ said through the nose, not an a followed by n. In manhã and amanhã it sits on the last syllable, so that is where the stress falls: ma-NHÃ, a-ma-NHÃ. The nh before it is one sound, ‘ny’ [ɲ], as in banheiro. The tilde is not decoration: without it the word would be read differently (manha, with a plain a and the stress on the first syllable, is another word).",
+   "item_ids": [
+    "tm_amanha",
+    "tm_manha"
+   ],
+   "tags": [
+    "ã",
+    "nasal",
+    "nh",
+    "tilde"
+   ]
+  },
+  {
+   "id": "ei_meio",
+   "title": "ei in meio, meia, seis, and dinheiro",
+   "explanation": "ei is the diphthong [ej], ‘ay’ as in day. In meio and meia it is followed by a second vowel, so it reads MAY-oo and MAY-ah (the i is a glide, not its own syllable). In seis it closes a one-syllable word, and in dinheiro it follows the nh. Note the two jobs of meia: ‘half’ (Às oito e meia) and, when numbers are read aloud, the digit 6, said instead of seis.",
+   "item_ids": [
+    "ei_meio",
+    "ei_meia",
+    "ei_seis",
+    "ei_dinheiro"
+   ],
+   "tags": [
+    "ei",
+    "diphthong",
+    "meia"
+   ]
+  },
+  {
+   "id": "cafe_cafezinho",
+   "title": "café and cafezinho: where the stress goes",
+   "explanation": "café ends in a stressed open é [ɛ]: ca-FÉ, and the accent mark shows it. Add the diminutive -zinho and the accent disappears, because the stress moves to the new syllable: ca-fe-ZI-nho. The e of fe is now unstressed and shorter. The z is an ordinary z, and the nh is the single ‘ny’ sound [ɲ].",
+   "item_ids": [
+    "cc_cafe",
+    "cc_cafezinho"
+   ],
+   "tags": [
+    "é",
+    "stress",
+    "accent",
+    "diminutive"
    ]
   }
  ],
@@ -22600,6 +23601,196 @@
    "note": "“More.” The i adds a glide.",
    "audio": "mais.mp3",
    "sort": 2
+  },
+  {
+   "id": "tm_amanha",
+   "contrast_id": "til_amanha_manha",
+   "item_id": "amanha",
+   "form": "amanhã",
+   "syllables": "a-ma-nhã",
+   "respelling": "ah-mah-NYAHN (nasal)",
+   "ipa": "[ɐ̃mɐ̃ˈɲɐ̃]",
+   "spelling_highlight": [
+    "nhã"
+   ],
+   "sound_highlight": [
+    "[ɲɐ̃]  ‘ny’ + nasal ‘uh’, stressed"
+   ],
+   "note": "“Tomorrow.” Stress on the last syllable.",
+   "audio": "amanha.mp3",
+   "sort": 1
+  },
+  {
+   "id": "tm_manha",
+   "contrast_id": "til_amanha_manha",
+   "item_id": "manha",
+   "form": "manhã",
+   "syllables": "ma-nhã",
+   "respelling": "mah-NYAHN (nasal)",
+   "ipa": "[mɐ̃ˈɲɐ̃]",
+   "spelling_highlight": [
+    "nhã"
+   ],
+   "sound_highlight": [
+    "[ɲɐ̃]  the same ending as amanhã"
+   ],
+   "note": "“Morning.” The same word without the a-.",
+   "audio": "manha.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ei_meio",
+   "contrast_id": "ei_meio",
+   "item_id": "meio",
+   "form": "meio",
+   "syllables": "mei-o",
+   "respelling": "MAY-oo",
+   "ipa": "[ˈmeju]",
+   "spelling_highlight": [
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ej]  ‘ay’ glide, then o"
+   ],
+   "note": "“Half (masc.).”",
+   "audio": "meio.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ei_meia",
+   "contrast_id": "ei_meio",
+   "item_id": "meia",
+   "form": "meia",
+   "syllables": "mei-a",
+   "respelling": "MAY-ah",
+   "ipa": "[ˈmeja]",
+   "spelling_highlight": [
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ej]  ‘ay’ glide, then a"
+   ],
+   "note": "“Half (fem.)”, “half past”, and the digit 6 read aloud.",
+   "audio": "meia.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ei_seis",
+   "contrast_id": "ei_meio",
+   "item_id": "seis",
+   "form": "seis",
+   "syllables": "seis",
+   "respelling": "sayss",
+   "ipa": "[sejs]",
+   "spelling_highlight": [
+    "ei",
+    "s"
+   ],
+   "sound_highlight": [
+    "[ej]  ‘ay’ diphthong",
+    "[s]  s in São Paulo, sh in Rio"
+   ],
+   "note": "“Six.” One syllable; meia is said instead of seis when reading numbers.",
+   "audio": "seis.mp3",
+   "sort": 3
+  },
+  {
+   "id": "ei_dinheiro",
+   "contrast_id": "ei_meio",
+   "item_id": "dinheiro",
+   "form": "dinheiro",
+   "syllables": "di-nhei-ro",
+   "respelling": "jee-NYAY-roo",
+   "ipa": "[dʒĩˈɲejɾu]",
+   "spelling_highlight": [
+    "nh",
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ɲ]  palatal ‘ny’",
+    "[ej]  ‘ay’ diphthong"
+   ],
+   "note": "“Money.” The same ei after nh.",
+   "audio": "dinheiro.mp3",
+   "sort": 4
+  },
+  {
+   "id": "cc_cafe",
+   "contrast_id": "cafe_cafezinho",
+   "item_id": "cafe",
+   "form": "café",
+   "syllables": "ca-fé",
+   "respelling": "kah-FEH",
+   "ipa": "[kaˈfɛ]",
+   "spelling_highlight": [
+    "é"
+   ],
+   "sound_highlight": [
+    "[ɛ]  open ‘eh’, stressed; the accent marks it"
+   ],
+   "note": "“Coffee.” Stress on the last syllable.",
+   "audio": "cafe.mp3",
+   "sort": 1
+  },
+  {
+   "id": "cc_cafezinho",
+   "contrast_id": "cafe_cafezinho",
+   "item_id": "cafezinho",
+   "form": "cafezinho",
+   "syllables": "ca-fe-zi-nho",
+   "respelling": "kah-feh-ZEE-nyoo",
+   "ipa": "[kafeˈzĩɲu]",
+   "spelling_highlight": [
+    "e",
+    "zi",
+    "nh"
+   ],
+   "sound_highlight": [
+    "[e]  short, unstressed",
+    "[ĩ]  stressed i",
+    "[ɲ]  palatal ‘ny’"
+   ],
+   "note": "“Little coffee.” No accent: the stress moved to -zi-.",
+   "audio": "cafezinho.mp3",
+   "sort": 2
+  },
+  {
+   "id": "nh_amanha",
+   "contrast_id": "nh_banheiro",
+   "item_id": "amanha",
+   "form": "amanhã",
+   "syllables": "a-ma-nhã",
+   "respelling": "ah-mah-NYAHN (nasal)",
+   "ipa": "[ɐ̃mɐ̃ˈɲɐ̃]",
+   "spelling_highlight": [
+    "nh",
+    "ã"
+   ],
+   "sound_highlight": [
+    "[ɲ]  palatal ‘ny’",
+    "[ɐ̃]  nasal ‘uh’ from the tilde"
+   ],
+   "note": "“Tomorrow.” nh again, with a nasal vowel on both sides.",
+   "audio": "amanha.mp3",
+   "sort": 5
+  },
+  {
+   "id": "nh_cafezinho",
+   "contrast_id": "nh_banheiro",
+   "item_id": "cafezinho",
+   "form": "cafezinho",
+   "syllables": "ca-fe-zi-nho",
+   "respelling": "kah-feh-ZEE-nyoo",
+   "ipa": "[kafeˈzĩɲu]",
+   "spelling_highlight": [
+    "nh"
+   ],
+   "sound_highlight": [
+    "[ɲ]  the same palatal ‘ny’"
+   ],
+   "note": "“Little coffee.” The vowel before nh is nasal.",
+   "audio": "cafezinho.mp3",
+   "sort": 6
   }
  ],
  "comparisons": [
@@ -22921,6 +24112,36 @@
     "but",
     "more",
     "spelling"
+   ]
+  },
+  {
+   "id": "amanha_manha",
+   "title": "amanhã (tomorrow) and manhã (morning)",
+   "explanation": "One extra a- changes the word. manhã is the morning itself, from sunrise to noon: de manhã = in the morning. amanhã is the next day: Amanhã não há tempo. Both come from Latin māne, ‘morning’: manhã is the morning, while amanhã is ad + māne, ‘toward the morning’, the coming daybreak. Both are stressed on the last syllable. Put them together and you get amanhã de manhã: tomorrow morning.",
+   "lemma_ids": [
+    "amanha",
+    "manha"
+   ],
+   "tags": [
+    "time",
+    "tomorrow",
+    "morning",
+    "spelling"
+   ]
+  },
+  {
+   "id": "meio_metade",
+   "title": "meio (half) and metade (half)",
+   "explanation": "Both mean ‘half’ and both come from Latin medius, ‘middle’, but they do different jobs. meio is an adjective: it comes before the noun and agrees with it (meio pão, meia hora). metade is a noun: it takes de and an article (a metade do pão). Telling time uses only meia: Às oito e meia. If you can say ‘half a …’, use meio / meia; if you can say ‘the half of …’, use a metade de.",
+   "lemma_ids": [
+    "meio",
+    "metade"
+   ],
+   "tags": [
+    "half",
+    "adjective",
+    "noun",
+    "time"
    ]
   }
  ],
@@ -23473,6 +24694,51 @@
    "example_pt": "Eu quero mais água.",
    "example_en": "I want more water. (mais: ‘more’)",
    "sort": 2
+  },
+  {
+   "id": "am_amanha",
+   "comparison_id": "amanha_manha",
+   "lemma_id": "amanha",
+   "form_id": "amanha",
+   "example_pt": "Amanhã não há tempo.",
+   "example_en": "There’s no time tomorrow. (amanhã: the next day)",
+   "sort": 1
+  },
+  {
+   "id": "am_manha",
+   "comparison_id": "amanha_manha",
+   "lemma_id": "manha",
+   "form_id": "manha",
+   "example_pt": "Vamos ao restaurante de manhã.",
+   "example_en": "We’re going to the restaurant in the morning. (manhã: the morning)",
+   "sort": 2
+  },
+  {
+   "id": "mm_meio",
+   "comparison_id": "meio_metade",
+   "lemma_id": "meio",
+   "form_id": "meio",
+   "example_pt": "Eu quero meio pão.",
+   "example_en": "I want half a loaf. (meio: adjective, before the noun)",
+   "sort": 1
+  },
+  {
+   "id": "mm_metade",
+   "comparison_id": "meio_metade",
+   "lemma_id": "metade",
+   "form_id": "metade",
+   "example_pt": "Eu quero a metade do pão.",
+   "example_en": "I want half of the bread. (metade: a noun, with de)",
+   "sort": 2
+  },
+  {
+   "id": "mm_meia",
+   "comparison_id": "meio_metade",
+   "lemma_id": "meio",
+   "form_id": "meia",
+   "example_pt": "Às oito e meia.",
+   "example_en": "At half past eight. (time: only meia)",
+   "sort": 3
   }
  ]
 }
