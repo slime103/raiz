@@ -60,3 +60,8 @@ mm_adj,muito_muitas,muito,muitas,Eu vou comprar muitas coisas.,I’m going to bu
 mm_pron,muito_muitas,muito,muitos,Não muitos.,"Not many. (alone, it agrees with the noun it replaces)",3
 mm2_mas,mas_mais,mas,mas,"Você não vai pagar, mas eu pago.","You’re not going to pay, but I’ll pay. (mas: ‘but’)",1
 mm2_mais,mas_mais,mais,mais,Eu quero mais água.,I want more water. (mais: ‘more’),2
+am_amanha,amanha_manha,amanha,amanha,Amanhã não há tempo.,There’s no time tomorrow. (amanhã: the next day),1
+am_manha,amanha_manha,manha,manha,Vamos ao restaurante de manhã.,We’re going to the restaurant in the morning. (manhã: the morning),2
+mm_meio,meio_metade,meio,meio,Eu quero meio pão.,"I want half a loaf. (meio: adjective, before the noun)",1
+mm_metade,meio_metade,metade,metade,Eu quero a metade do pão.,"I want half of the bread. (metade: a noun, with de)",2
+mm_meia,meio_metade,meio,meia,Às oito e meia.,At half past eight. (time: only meia),3

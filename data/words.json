@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "0968626c56",
+ "data_hash": "a0642f6fb8",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -64,7 +64,8 @@
    "notes": [
     "a also means ‘the’ (a mala) and ‘her/it’ in other grammar. This a is the preposition ‘to’.",
     "Use a / ao for where you are going: Vamos ao hotel. Use em / no for where you are: Estou no hotel.",
-    "In casual speech many Brazilians say Vou no hotel (em + o) instead of Vou ao hotel; the written, standard form is ao."
+    "In casual speech many Brazilians say Vou no hotel (em + o) instead of Vou ao hotel; the written, standard form is ao.",
+    "Clock times: às (plural, agreeing with horas) for every hour except one: Às oito e meia, À uma e meia."
    ],
    "tags": [
     "pimsleur",
@@ -221,6 +222,60 @@
    "tags": [
     "pimsleur",
     "lesson08"
+   ]
+  },
+  {
+   "id": "amanha",
+   "headword": "amanhã",
+   "word_type": "adverb",
+   "english": "tomorrow",
+   "part_of_speech": "adverb of time (also a noun: o amanhã, ‘the future’)",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A lamp clicks off at night; across the rooftops a thin line of first light is already waiting, coming toward you: the morning that arrives next.",
+   "root": "Latin ad māne ‘at / toward morning’ (ad ‘to, toward’ + māne ‘in the morning’)",
+   "source_language": "Latin",
+   "root_image": "Latin ad māne = toward the morning: the next daybreak, the day that is coming toward you.",
+   "definition_pt": "No dia depois de hoje: “Amanhã não há tempo.”",
+   "literal": "“toward morning”",
+   "parts": "a- (from ad, toward) + manhã (morning)",
+   "parts_meaning": "ad = to, toward; māne = morning",
+   "origin": "Latin ad māne (‘toward morning’) → Old Portuguese → amanhã. The ad is the same one that became the preposition a (see a). The word for morning, manhã, comes from the same māne, so tomorrow is literally ‘the coming morning’: the first light after tonight.",
+   "history": [
+    "Why English split: English tomorrow is Germanic, but it was built the same way: Old English tō morgenne, ‘at the morning’ (to + morrow). Two languages, one picture: tomorrow is the next morning."
+   ],
+   "cognates": [
+    "English tomorrow (to + morrow, ‘at the morning’: the same picture)",
+    "Spanish mañana (same māne family; it also means ‘morning’)",
+    "French demain (de + māne)",
+    "Italian domani (de + māne)",
+    "Romanian mâine (māne)"
+   ],
+   "pt_family": [
+    "manhã (morning)",
+    "de manhã (in the morning)",
+    "amanhã de manhã (tomorrow morning)",
+    "depois de amanhã (the day after tomorrow)",
+    "amanhecer (to dawn)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "ontem (yesterday)"
+   ],
+   "culture": [
+    "Deixa para amanhã. (Leave it for tomorrow.) is how Brazilians talk about putting things off; it echoes the proverb ‘Don’t put off until tomorrow what you can do today.’"
+   ],
+   "notes": [
+    "Said a-ma-NHÃ [ɐ̃mɐ̃ˈɲɐ̃]: three syllables, stress on the last.",
+    "The ã is a nasal vowel (the tilde) and nh is one sound, ‘ny’ [ɲ], as in banheiro. See the contrast on ã and nh.",
+    "amanhã (tomorrow) is not manhã (morning): the a- in front changes the word. See the comparison.",
+    "No preposition is needed: Amanhã não há tempo. For ‘tomorrow morning’: amanhã de manhã."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
    ]
   },
   {
@@ -634,6 +689,63 @@
    ]
   },
   {
+   "id": "cafe",
+   "headword": "café",
+   "word_type": "inanimate_noun",
+   "english": "coffee; café",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 12,
+   "is_object": true,
+   "photo": "cafe.jpg",
+   "photo_credit": "Ruth and Dave / CC BY 2.0 / Flickr: https://www.flickr.com/photos/95142644@N00/10693918384",
+   "scene": "Dark roasted beans are brewed in a long-handled brass pot over a small flame, and the steaming black coffee is poured into small cups and passed from hand to hand.",
+   "root": "Arabic qahwa ‘coffee’ → Ottoman Turkish kahve → Italian caffè",
+   "source_language": "Italian ← Turkish ← Arabic",
+   "root_image": "Arabic qahwa = the dark drink brewed from roasted beans and passed around in small cups. The word travelled with the drink: from Arabia to the Ottoman coffeehouses to Italian ports.",
+   "definition_pt": "Bebida quente e escura, feita de grãos torrados; também o lugar onde se toma: “Um café, por favor.”",
+   "literal": "“coffee”",
+   "parts": "single word",
+   "parts_meaning": "qahwa = coffee",
+   "origin": "Arabic qahwa → Ottoman Turkish kahve → Italian caffè → French café → Portuguese café. The word reached Portuguese through Italian and French along with the drink. The accent marks the stressed last syllable and its open é: ca-FÉ [kaˈfɛ]. It names both the drink and the place where you drink it.",
+   "history": [
+    "Why English split: English coffee comes from the same Turkish kahve, by way of Dutch koffie, while English café was borrowed later, straight from French. One Arabic root came in through two doors."
+   ],
+   "cognates": [
+    "English coffee (Dutch koffie ← Turkish kahve) and café (French)",
+    "Spanish café",
+    "Italian caffè",
+    "French café",
+    "German Kaffee",
+    "Turkish kahve",
+    "Arabic qahwa"
+   ],
+   "pt_family": [
+    "cafezinho (small strong coffee)",
+    "café da manhã (breakfast, ‘morning coffee’)",
+    "café com leite (coffee with milk)",
+    "cafeteira (coffee maker)",
+    "cafeteria (coffee shop)",
+    "cafeína (caffeine)",
+    "cafezal (coffee plantation)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "A cafezinho is offered everywhere in Brazil: at home, at work, after a meal. Offering one is a basic gesture of hospitality.",
+    "Brazil is the world’s largest coffee producer, and café da manhã (‘morning coffee’) is the Brazilian word for breakfast."
+   ],
+   "notes": [
+    "Masculine: o café. Plural: cafés (just add -s; the accent stays).",
+    "It means the drink and the place: Vamos ao café? = Shall we go to the café?",
+    "Final stress with an open é: ca-FÉ [kaˈfɛ].",
+    "Add the diminutive -zinho and you get cafezinho; the accent disappears (see cafezinho and the contrast on café and cafezinho)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
    "id": "carteira",
    "headword": "carteira",
    "word_type": "inanimate_noun",
@@ -1003,7 +1115,7 @@
    "word_type": "verb",
    "english": "to buy",
    "part_of_speech": "verb (regular -ar)",
-   "lesson": 13,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -1048,7 +1160,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -1639,7 +1751,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "The accent is the whole difference: e (no accent, sounds like “ee”) = “and”; é (open “eh”) = “is.” See Spelling & sounds."
+    "The accent is the whole difference: e (no accent, sounds like “ee”) = “and”; é (open “eh”) = “is.” See Spelling & sounds.",
+    "Clock time: oito e meia = eight and half (hour). See meio."
    ],
    "tags": [
     "pimsleur",
@@ -2233,7 +2346,7 @@
    "word_type": "verb",
    "english": "to have (formal); há = there is, there are",
    "part_of_speech": "verb (haver; impersonal há)",
-   "lesson": 12,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -2278,7 +2391,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson12"
+    "lesson11"
    ]
   },
   {
@@ -2326,7 +2439,8 @@
    "notes": [
     "The h is silent: hoje sounds like OH-zhee [ˈoʒi].",
     "Closed o, as in go: hoje [ˈoʒi], but hora [ˈɔɾɐ] with an open o.",
-    "Hoje não. is a full answer; no verb needed."
+    "Hoje não. is a full answer; no verb needed.",
+    "The next day is amanhã (tomorrow)."
    ],
    "tags": [
     "pimsleur",
@@ -2379,7 +2493,9 @@
     "Feminine: a hora, as horas.",
     "Clock time is plural: A que horas? Que horas são? Only 1:00 is singular: É uma hora.",
     "h is silent; the o is open [ɔ]: hora [ˈɔɾɐ].",
-    "hora = clock time, tempo = duration (see the comparison)."
+    "hora = clock time, tempo = duration (see the comparison).",
+    "Half past: oito e meia (meia = meia hora). See meio.",
+    "Tomorrow at a set time: amanhã às oito."
    ],
    "tags": [
     "pimsleur",
@@ -2706,7 +2822,7 @@
    "word_type": "adverb",
    "english": "more",
    "part_of_speech": "adverb / quantifier",
-   "lesson": 13,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -2750,7 +2866,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -2793,6 +2909,57 @@
    "tags": [
     "pimsleur",
     "lesson04"
+   ]
+  },
+  {
+   "id": "manha",
+   "headword": "manhã",
+   "word_type": "inanimate_noun",
+   "english": "morning",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The sky above a quiet street goes from dark to pale gold as the first light slides across the rooftops: the early part of the day.",
+   "root": "Latin māne ‘in the morning, early’ (Vulgar Latin *maneāna ‘of the morning’)",
+   "source_language": "Latin",
+   "root_image": "Latin māne = early, at first light: the part of the day that has just opened.",
+   "definition_pt": "A primeira parte do dia, do nascer do sol até o meio-dia: “de manhã”.",
+   "literal": "“early (part of the day)”",
+   "parts": "single root",
+   "parts_meaning": "māne = in the morning, early",
+   "origin": "Latin māne → a derived form *maneāna → Portuguese manhã. The nh is one palatal sound [ɲ], and the vowel before it became nasal. Put a- (from ad, ‘toward’) in front and you get amanhã, ‘toward the morning’.",
+   "history": [
+    "Why Portuguese splits one word in two: Spanish mañana means both ‘morning’ and ‘tomorrow’. Portuguese keeps manhã for the morning itself and amanhã for the morning that is coming."
+   ],
+   "cognates": [
+    "Spanish mañana (morning; tomorrow)",
+    "French demain (tomorrow: de + māne)",
+    "Italian domani (tomorrow: de + māne)",
+    "Romanian mâine (tomorrow)"
+   ],
+   "pt_family": [
+    "amanhã (tomorrow)",
+    "de manhã (in the morning)",
+    "de manhã cedo (early in the morning)",
+    "amanhecer (to dawn)",
+    "café da manhã (breakfast)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Café da manhã (‘morning coffee’) is the Brazilian word for breakfast: coffee marks the start of the day."
+   ],
+   "notes": [
+    "Feminine: a manhã.",
+    "de manhã = in the morning: Vamos ao restaurante de manhã.",
+    "Compare the other parts of the day: tarde (afternoon) and noite (night).",
+    "manhã (morning) is not amanhã (tomorrow). See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
    ]
   },
   {
@@ -2839,6 +3006,110 @@
    "tags": [
     "pimsleur",
     "lesson06"
+   ]
+  },
+  {
+   "id": "meio",
+   "headword": "meio",
+   "word_type": "adjective",
+   "english": "half; middle",
+   "part_of_speech": "adjective / numeral (half); noun (middle); adverb (somewhat)",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A rope is tied between two posts with a bright ribbon at its exact middle: the two halves are the same length.",
+   "root": "Latin medius ‘middle, in the middle’",
+   "source_language": "Latin",
+   "root_image": "Latin medius = in the middle: the point halfway between two ends. Half of a thing is what lies up to its middle.",
+   "definition_pt": "A metade de uma coisa; também o ponto do meio: “meia hora”, “no meio”.",
+   "literal": "“middle; half”",
+   "parts": "single root + gender ending (-o / -a)",
+   "parts_meaning": "medius = in the middle",
+   "origin": "Latin medius → Portuguese meio (the d between vowels dropped: me-dio → meio). It agrees like an adjective: meio pão, meia hora. In telling time, Às oito e meia is ‘at eight and half’, where meia stands for meia hora (half an hour). Compare metade, the noun ‘half’ (Latin medietās).",
+   "history": [
+    "English link: English mid is a Germanic cousin (same Indo-European root). Latin medius lives on in English medium, median, mediate, medieval (medium aevum, ‘middle age’), Mediterranean (‘middle of the land’), meridian (medius + diēs, ‘midday’) and mediocre."
+   ],
+   "cognates": [
+    "English mid, medium, median, medieval, meridian",
+    "Spanish medio, media",
+    "Italian mezzo, mezza",
+    "French mi-, midi, milieu"
+   ],
+   "pt_family": [
+    "metade (half, noun)",
+    "médio (medium, average)",
+    "meio-dia (noon, ‘middle of the day’)",
+    "meia-noite (midnight)",
+    "no meio (in the middle)",
+    "meia dúzia (half a dozen; also ‘six’ when reading numbers)",
+    "meio cansado (kind of tired)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "inteiro (whole)"
+   ],
+   "culture": [
+    "8:30 is oito e meia and 12:30 is meio-dia e meia.",
+    "Reading numbers aloud, Brazilians say meia for the digit 6 (from meia dúzia, ‘half a dozen’): a phone number ending 6 is read ‘meia’. This is often explained as a way to keep seis from being confused with other numbers on the phone."
+   ],
+   "notes": [
+    "Agrees like an adjective: meio pão (masc.), meia hora (fem.), meios pães, meias horas.",
+    "Às oito e meia: meia = meia hora (‘half past’). The e is ‘and’: eight and a half (hour).",
+    "Meia also means six when reading numbers aloud: meia dúzia = half a dozen = 6.",
+    "meias (feminine plural) is also a different, everyday word: socks (short for meia-calça, ‘stocking’). Same spelling, separate word.",
+    "Before an adjective, meio is an adverb meaning ‘kind of’ and stays meio: ela está meio cansada."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "metade",
+   "headword": "metade",
+   "word_type": "inanimate_noun",
+   "english": "half (one of two equal parts)",
+   "part_of_speech": "noun (fem.)",
+   "lesson": 12,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A loaf is cut cleanly in two, one equal piece in each hand, the knife still resting at the middle.",
+   "root": "Latin medietās ‘the middle; the half’ (from medius ‘middle’)",
+   "source_language": "Latin",
+   "root_image": "Latin medietās = the state of being in the middle: cut at the middle, and you hold two halves.",
+   "definition_pt": "Uma das duas partes iguais de uma coisa: “a metade do pão”.",
+   "literal": "“the half (part)”",
+   "parts": "single word",
+   "parts_meaning": "medietās = the middle, the half",
+   "origin": "Latin medietātem → Old Portuguese meetade → metade. It is a noun built on the same medius as meio, so the two share a root but not a job: meio describes (meio pão), metade names the part (a metade do pão).",
+   "history": [
+    "English link: English moiety, ‘a half share’, is the same Latin word (via Old French moitié)."
+   ],
+   "cognates": [
+    "English moiety",
+    "Spanish mitad",
+    "Italian metà",
+    "French moitié"
+   ],
+   "pt_family": [
+    "meio, meia (half, adjective)",
+    "meio-dia (noon)",
+    "meia-noite (midnight)",
+    "médio (medium)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Feminine: a metade.",
+    "metade de + noun: a metade do pão, metade da água.",
+    "Compare meio: meio pão and a metade do pão both mean half a loaf, but meio comes before the noun and agrees with it, while metade is a noun that takes de. See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
    ]
   },
   {
@@ -3781,7 +4052,7 @@
    "word_type": "verb",
    "english": "to be able to, can, may",
    "part_of_speech": "verb (irregular)",
-   "lesson": 13,
+   "lesson": 11,
    "is_object": false,
    "photo": "",
    "photo_credit": "",
@@ -3828,7 +4099,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -5051,7 +5322,8 @@
    "notes": [
     "Masculine: o tempo.",
     "tempo = time and weather. For ‘time’ meaning an occasion (three times), Portuguese uses vez / vezes.",
-    "Quanto tempo você tem? = how much time do you have?"
+    "Quanto tempo você tem? = how much time do you have?",
+    "Não, amanhã não há tempo. See amanhã."
    ],
    "tags": [
     "pimsleur",
@@ -5635,7 +5907,8 @@
    "origin": "a + as merged; the accent (crase) marks it.",
    "notes": [
     "Used for clock times: às seis, às dez.",
-    "Accepts plain as as a close answer."
+    "Accepts plain as as a close answer.",
+    "Às oito e meia = at half past eight."
    ],
    "accept_also": [
     "as"
@@ -5862,6 +6135,35 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "amanha",
+   "lemma_id": "amanha",
+   "form": "amanhã",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "tomorrow",
+   "part_of_speech": "adverb of time",
+   "audio": "amanha.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "amanha"
+   ]
   },
   {
    "id": "americano",
@@ -6377,6 +6679,127 @@
    "accept_also": []
   },
   {
+   "id": "cafe",
+   "lemma_id": "cafe",
+   "form": "café",
+   "label": "singular",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "coffee; café",
+   "part_of_speech": "noun (masc.)",
+   "audio": "cafe.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "cafe"
+   ]
+  },
+  {
+   "id": "cafes",
+   "lemma_id": "cafe",
+   "form": "cafés",
+   "label": "plural",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "coffees; cafés",
+   "part_of_speech": "noun (masc. plural)",
+   "audio": "cafes.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "cafes"
+   ]
+  },
+  {
+   "id": "cafezinho",
+   "lemma_id": "cafe",
+   "form": "cafezinho",
+   "label": "diminutive · a small, strong coffee",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "a small, strong coffee (‘little coffee’)",
+   "part_of_speech": "noun (masc.), diminutive",
+   "audio": "cafezinho.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "A tiny cup of thick black coffee is lifted from a tray and handed over in both hands, steam curling: small, strong and offered with a smile.",
+   "definition_pt": "Um café pequeno e forte, servido em xícara pequena: “Um cafezinho, por favor.”",
+   "root": "",
+   "root_image": "",
+   "literal": "“little coffee”",
+   "parts": "café + -zinho (diminutive)",
+   "parts_meaning": "café = coffee; -zinho = little, dear",
+   "origin": "café + -inho, with a -z- added: the -zinho form is used after a stressed vowel (café → cafezinho, pé → pezinho, sofá → sofazinho). The ending -inho / -inha makes a thing small or dear: casa → casinha, pão → pãozinho, café → cafezinho (like Italian -ino or Spanish -ito). The accent of café disappears because the stress moves to the new syllable: ca-fe-ZI-nho.",
+   "notes": [
+    "In Brazil a cafezinho is not just any small coffee: it is the small, strong, often sweet black coffee served in a tiny cup, offered at home, at work and after meals.",
+    "-zinho: after a stressed vowel the diminutive is -zinho (café → cafezinho). Otherwise -inho (casa → casinha).",
+    "Plural: cafezinhos.",
+    "A friendly tone: the diminutive here is ‘dear little coffee’ rather than only a size."
+   ],
+   "accept_also": [
+    "cafezinho"
+   ]
+  },
+  {
+   "id": "cafezinhos",
+   "lemma_id": "cafe",
+   "form": "cafezinhos",
+   "label": "diminutive plural · small, strong coffees",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "small, strong coffees",
+   "part_of_speech": "noun (masc. plural), diminutive",
+   "audio": "cafezinhos.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "cafezinhos"
+   ]
+  },
+  {
    "id": "carteira",
    "lemma_id": "carteira",
    "form": "carteira",
@@ -6800,7 +7223,7 @@
    "person": "",
    "tense": "infinitive",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "to buy",
    "part_of_speech": "verb (comprar), infinitive",
    "audio": "comprar.mp3",
@@ -6829,7 +7252,7 @@
    "person": "1st (eu)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "I buy",
    "part_of_speech": "verb (comprar), 1st person",
    "audio": "compro.mp3",
@@ -6856,7 +7279,7 @@
    "person": "3rd (você, ele, ela)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "(you/he/she) buy(s)",
    "part_of_speech": "verb (comprar), 3rd person",
    "audio": "compra.mp3",
@@ -6885,7 +7308,7 @@
    "person": "1st plural (nós)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "we buy",
    "part_of_speech": "verb (comprar), 1st person plural",
    "audio": "compramos.mp3",
@@ -6912,7 +7335,7 @@
    "person": "3rd plural (vocês, eles, elas)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "you all buy; they buy",
    "part_of_speech": "verb (comprar), 3rd person plural",
    "audio": "compram.mp3",
@@ -8750,7 +9173,7 @@
    "person": "",
    "tense": "infinitive",
    "taught": true,
-   "lesson": 12,
+   "lesson": 11,
    "english": "to have (formal); there to be",
    "part_of_speech": "verb (haver), infinitive",
    "audio": "haver.mp3",
@@ -8779,7 +9202,7 @@
    "person": "",
    "tense": "present",
    "taught": true,
-   "lesson": 12,
+   "lesson": 11,
    "english": "there is, there are",
    "part_of_speech": "verb (haver), impersonal",
    "audio": "ha.mp3",
@@ -9310,7 +9733,7 @@
    "person": "",
    "tense": "",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "more",
    "part_of_speech": "adverb / quantifier",
    "audio": "mais.mp3",
@@ -9382,6 +9805,35 @@
    "accept_also": []
   },
   {
+   "id": "manha",
+   "lemma_id": "manha",
+   "form": "manhã",
+   "label": "",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "morning",
+   "part_of_speech": "noun (fem.)",
+   "audio": "manha.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "manha"
+   ]
+  },
+  {
    "id": "mas",
    "lemma_id": "mas",
    "form": "mas",
@@ -9407,6 +9859,155 @@
    "origin": "",
    "notes": [],
    "accept_also": []
+  },
+  {
+   "id": "meio",
+   "lemma_id": "meio",
+   "form": "meio",
+   "label": "masculine singular · half",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "half (masc.)",
+   "part_of_speech": "adjective (masc.)",
+   "audio": "meio.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Metade, antes de um nome masculino: “meio pão”.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "meia",
+   "lemma_id": "meio",
+   "form": "meia",
+   "label": "feminine singular · half; half past",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "half (fem.); half past (meia hora)",
+   "part_of_speech": "adjective (fem.)",
+   "audio": "meia.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A clock whose long hand points straight down, the dial cut exactly in two: the middle of the hour.",
+   "definition_pt": "Metade, antes de um nome feminino: “meia hora”. Na hora do relógio, “oito e meia” = oito e meia hora (trinta minutos).",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Clock time: Às oito e meia = half past eight; meia is short for meia hora.",
+    "Reading numbers aloud, meia = 6 (meia dúzia, half a dozen).",
+    "The noun meia (usually plural, meias) is also ‘sock’: a different word with the same spelling."
+   ],
+   "accept_also": [
+    "meia"
+   ]
+  },
+  {
+   "id": "meios",
+   "lemma_id": "meio",
+   "form": "meios",
+   "label": "masculine plural · halves; (also) means",
+   "gender": "masc",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "halves (masc. plural)",
+   "part_of_speech": "adjective (masc. plural)",
+   "audio": "meios.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Metades, antes de um nome masculino plural: “meios pães”. Também: “os meios de pagar” (os modos).",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Rare as ‘halves’. The noun os meios means ‘the means, the ways’: os meios de pagar.",
+    "Also in compounds: meios-tons (half tones)."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "meias",
+   "lemma_id": "meio",
+   "form": "meias",
+   "label": "feminine plural · halves; (also) socks",
+   "gender": "fem",
+   "number": "plur",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "halves (fem. plural)",
+   "part_of_speech": "adjective (fem. plural)",
+   "audio": "meias.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Metades, antes de um nome feminino plural: “duas meias horas”. Também: as meias dos pés.",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Two half hours make one hour: duas meias horas.",
+    "A different word with the same spelling: as meias = socks (short for meia-calça, ‘stocking’)."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "metade",
+   "lemma_id": "metade",
+   "form": "metade",
+   "label": "",
+   "gender": "fem",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 12,
+   "english": "half (noun)",
+   "part_of_speech": "noun (fem.)",
+   "audio": "metade.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "metade"
+   ]
   },
   {
    "id": "meu",
@@ -10516,7 +11117,7 @@
    "person": "",
    "tense": "infinitive",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "to be able to, can, may",
    "part_of_speech": "verb (poder), infinitive",
    "audio": "poder.mp3",
@@ -10545,7 +11146,7 @@
    "person": "1st (eu)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "I can, I may",
    "part_of_speech": "verb (poder), 1st person",
    "audio": "posso.mp3",
@@ -10574,7 +11175,7 @@
    "person": "3rd (você, ele, ela)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "(you/he/she) can, may",
    "part_of_speech": "verb (poder), 3rd person",
    "audio": "pode.mp3",
@@ -10603,7 +11204,7 @@
    "person": "1st plural (nós)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "we can, we may",
    "part_of_speech": "verb (poder), 1st person plural",
    "audio": "podemos.mp3",
@@ -10632,7 +11233,7 @@
    "person": "3rd plural (vocês, eles, elas)",
    "tense": "present",
    "taught": true,
-   "lesson": 13,
+   "lesson": 11,
    "english": "you all can; they can",
    "part_of_speech": "verb (poder), 3rd person plural",
    "audio": "podem.mp3",
@@ -16097,7 +16698,7 @@
    "phrase": "O que você vai comprar?",
    "english": "What are you going to buy?",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "O=o#o",
     "que=que#que",
@@ -16140,7 +16741,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16148,7 +16749,7 @@
    "phrase": "Eu vou comprar muitas coisas.",
    "english": "I’m going to buy a lot of things.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Eu=eu#eu",
     "vou=ir#vou",
@@ -16190,7 +16791,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16198,7 +16799,7 @@
    "phrase": "Você pode comprar coisas.",
    "english": "You can buy things.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Você=voce#voce",
     "pode=poder#pode",
@@ -16240,7 +16841,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16248,7 +16849,7 @@
    "phrase": "Há coisas boas lá.",
    "english": "There are good things there.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Há=haver#ha",
     "coisas=coisa#coisas",
@@ -16290,7 +16891,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16298,7 +16899,7 @@
    "phrase": "Não muitos.",
    "english": "Not many.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Não=nao#nao",
     "muitos=muito#muitos"
@@ -16338,7 +16939,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16346,7 +16947,7 @@
    "phrase": "Há vitaminas muito boas.",
    "english": "There are very good smoothies.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Há=haver#ha",
     "vitaminas=vitamina#vitaminas",
@@ -16388,7 +16989,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16396,7 +16997,7 @@
    "phrase": "Quantas coisas?",
    "english": "How many things?",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Quantas=quanto#quantas",
     "coisas=coisa#coisas"
@@ -16436,7 +17037,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16444,7 +17045,7 @@
    "phrase": "Mas eu pago.",
    "english": "But I’ll pay. / But I pay.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Mas=mas#mas",
     "eu=eu#eu",
@@ -16488,7 +17089,7 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
    ]
   },
   {
@@ -16496,7 +17097,7 @@
    "phrase": "Eu posso pagar.",
    "english": "I can pay.",
    "part_of_speech": "phrase",
-   "lesson": 13,
+   "lesson": 11,
    "components": [
     "Eu=eu#eu",
     "posso=poder#posso",
@@ -16540,7 +17141,166 @@
    ],
    "tags": [
     "pimsleur",
-    "lesson13"
+    "lesson11"
+   ]
+  },
+  {
+   "id": "as_oito_e_meia",
+   "phrase": "Às oito e meia.",
+   "english": "At eight thirty. / At half past eight.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Às=a_prep#as_crase",
+    "oito=oito#oito",
+    "e=e_and#e_and",
+    "meia=meio#meia"
+   ],
+   "audio": "as_oito_e_meia.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The short hand reaches eight just as the long hand has gone halfway round and points straight down: the dial cut in two, the middle of the hour.",
+   "root": "às (a + as) ‘at the’ + oito ‘eight’ + e ‘and’ + meia ‘half (hour)’",
+   "source_language": "Portuguese",
+   "root_image": "Às oito e meia = “At eight and half.” Half of the hour, cut at its middle (Latin medius), added onto eight.",
+   "definition_pt": "Digo a hora: oito horas e trinta minutos.",
+   "literal": "“At the eight and half (hour)”",
+   "parts": "às + oito + e + meia",
+   "parts_meaning": "às = at (a + as, agreeing with the plural horas); oito = eight; e = and; meia = half (short for meia hora)",
+   "origin": "Clock times use à / às to agree with the unspoken horas: Às oito (horas). A half hour is added with e: oito e meia, where meia is short for meia hora. Compare 8:15 = oito e quinze and 8:00 = oito em ponto (‘eight on the dot’).",
+   "history": [],
+   "cognates": [
+    "Spanish A las ocho y media",
+    "Italian Alle otto e mezza",
+    "French À huit heures et demie"
+   ],
+   "pt_family": [
+    "Às oito.",
+    "Às oito em ponto (at eight sharp)",
+    "À uma e meia (at 1:30)",
+    "Meio-dia e meia (12:30)",
+    "A que horas?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "In everyday speech Brazilians drop horas: Às oito e meia, not às oito horas e meia. Written schedules often say 8h30 instead."
+   ],
+   "notes": [
+    "Only one o’clock takes the singular: À uma e meia (1:30). Every other hour is plural: Às duas, às oito.",
+    "meia = meia hora (half past); see meio and the comparison with metade.",
+    "The answer to A que horas?"
+   ],
+   "accept_also": [
+    "as oito e meia"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "um_cafezinho_custa_quatro_reais",
+   "phrase": "Um cafezinho custa quatro reais.",
+   "english": "A (small) coffee costs four reais.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Um=um#um",
+    "cafezinho=cafe#cafezinho",
+    "custa=custar#custa",
+    "quatro=quatro#quatro",
+    "reais=real#reais"
+   ],
+   "audio": "um_cafezinho_custa_quatro_reais.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "A tiny cup of black coffee steams beside a price tag that stands fixed, while four notes are counted onto the counter until they match it.",
+   "root": "um ‘a’ + cafezinho ‘little coffee’ + custa ‘costs’ + quatro ‘four’ + reais ‘reais’",
+   "source_language": "Portuguese",
+   "root_image": "Um cafezinho custa quatro reais = “A little coffee stands at four royals.” The price stands at a figure (Latin cōnstāre), and reais are the ‘royal’ coins (Latin rēgālis).",
+   "definition_pt": "Digo o preço de um café pequeno.",
+   "literal": "“A little coffee costs four reais”",
+   "parts": "um + cafezinho + custa + quatro + reais",
+   "parts_meaning": "um = a; cafezinho = little coffee; custa = costs; quatro = four; reais = reais (plural of real)",
+   "origin": "One thing, one verb: um cafezinho custa. With two or more the verb changes too: Dois cafezinhos custam oito reais. quatro never changes for gender; reais is the plural of real (o real, os reais).",
+   "history": [],
+   "cognates": [
+    "Spanish Un cafecito cuesta cuatro reales",
+    "French Un petit café coûte quatre reais"
+   ],
+   "pt_family": [
+    "Quanto custa?",
+    "Custa seis reais.",
+    "Duas vitaminas não custam nada.",
+    "Quanto custa um cafezinho?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Reais is said ha-YICE [heˈajs].",
+    "custa (one thing) vs custam (more than one).",
+    "The price comes after the verb with no preposition: custa quatro reais (not *custa de quatro reais)."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson12"
+   ]
+  },
+  {
+   "id": "nao_amanha_nao_ha_tempo",
+   "phrase": "Não, amanhã não há tempo.",
+   "english": "No, there’s no time tomorrow.",
+   "part_of_speech": "phrase",
+   "lesson": 12,
+   "components": [
+    "Não=nao#nao",
+    "amanhã=amanha#amanha",
+    "não=nao#nao",
+    "há=haver#ha",
+    "tempo=tempo#tempo"
+   ],
+   "audio": "nao_amanha_nao_ha_tempo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "At the first light on tomorrow’s calendar square, a hand goes up and a head shakes: the day is already packed, and only a thin stream of sand is left in the glass.",
+   "root": "não ‘no’ + amanhã ‘tomorrow’ + não ‘not’ + há ‘there is’ + tempo ‘time’",
+   "source_language": "Portuguese",
+   "root_image": "Não, amanhã não há tempo = “No, tomorrow there isn’t time.” A polite refusal: the coming morning (ad + māne) is already full.",
+   "definition_pt": "Respondo que amanhã não é possível: não existe tempo livre.",
+   "literal": "“No, tomorrow not there-is time”",
+   "parts": "não + amanhã + não + há + tempo",
+   "parts_meaning": "não = no; amanhã = tomorrow; não = not; há = there is; tempo = time",
+   "origin": "The first não answers the question; the second belongs to the verb: não há tempo = there is no time. Portuguese keeps both words and they do not cancel out. há is impersonal and never changes. In speech Tem is common: Amanhã não tem tempo.",
+   "history": [],
+   "cognates": [
+    "Spanish No, mañana no hay tiempo",
+    "Italian No, domani non c’è tempo",
+    "French Non, demain il n’y a pas le temps"
+   ],
+   "pt_family": [
+    "Hoje não.",
+    "Não há muito tempo.",
+    "Quanto tempo você tem?",
+    "Por que não?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [
+    "Compare the gentler Hoje não. A flat Não, amanhã não says tomorrow is no better."
+   ],
+   "notes": [
+    "não há tempo has no article: not *não há o tempo.",
+    "amanhã tells you when; the second não negates há. See the comparison hora and tempo for time words."
+   ],
+   "accept_also": [
+    "nao amanha nao ha tempo"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson12"
    ]
   }
  ],
@@ -20035,6 +20795,199 @@
     "Eu posso pagar",
     "eu posso pagar"
    ]
+  },
+  {
+   "id": "amanha__1",
+   "item_id": "amanha",
+   "sentence_pt": "Hoje não, mas ___ eu posso.",
+   "answer": "amanhã",
+   "sentence_en": "Not today, but tomorrow I can.",
+   "accept_also": [
+    "amanhã",
+    "amanha"
+   ]
+  },
+  {
+   "id": "amanha__2",
+   "item_id": "amanha",
+   "sentence_pt": "___ não há tempo.",
+   "answer": "Amanhã",
+   "sentence_en": "Tomorrow there isn’t time.",
+   "accept_also": [
+    "Amanhã",
+    "amanhã",
+    "amanha"
+   ]
+  },
+  {
+   "id": "manha__1",
+   "item_id": "manha",
+   "sentence_pt": "Vamos ao restaurante de ___.",
+   "answer": "manhã",
+   "sentence_en": "We’re going to the restaurant in the morning.",
+   "accept_also": [
+    "manhã",
+    "manha"
+   ]
+  },
+  {
+   "id": "manha__2",
+   "item_id": "manha",
+   "sentence_pt": "Eu gosto de café de ___.",
+   "answer": "manhã",
+   "sentence_en": "I like coffee in the morning.",
+   "accept_also": [
+    "manhã",
+    "manha"
+   ]
+  },
+  {
+   "id": "metade__1",
+   "item_id": "metade",
+   "sentence_pt": "Eu quero a ___ do pão.",
+   "answer": "metade",
+   "sentence_en": "I want half of the bread.",
+   "accept_also": []
+  },
+  {
+   "id": "metade__2",
+   "item_id": "metade",
+   "sentence_pt": "A ___ da água é gelada.",
+   "answer": "metade",
+   "sentence_en": "Half of the water is ice cold.",
+   "accept_also": []
+  },
+  {
+   "id": "meio__1",
+   "item_id": "meio",
+   "sentence_pt": "Eu quero ___ pão.",
+   "answer": "meio",
+   "sentence_en": "I want half a loaf.",
+   "accept_also": []
+  },
+  {
+   "id": "meia__1",
+   "item_id": "meia",
+   "sentence_pt": "Eu tenho ___ hora.",
+   "answer": "meia",
+   "sentence_en": "I have half an hour.",
+   "accept_also": []
+  },
+  {
+   "id": "meia__2",
+   "item_id": "meia",
+   "sentence_pt": "Às oito e ___.",
+   "answer": "meia",
+   "sentence_en": "At half past eight.",
+   "accept_also": []
+  },
+  {
+   "id": "meios__1",
+   "item_id": "meios",
+   "sentence_pt": "Há muitos ___ de pagar.",
+   "answer": "meios",
+   "sentence_en": "There are many ways to pay.",
+   "accept_also": []
+  },
+  {
+   "id": "meias__1",
+   "item_id": "meias",
+   "sentence_pt": "Duas ___ horas são uma hora.",
+   "answer": "meias",
+   "sentence_en": "Two half hours make one hour.",
+   "accept_also": []
+  },
+  {
+   "id": "cafe__1",
+   "item_id": "cafe",
+   "sentence_pt": "Eu quero um ___ com pão de queijo.",
+   "answer": "café",
+   "sentence_en": "I want a coffee with cheese bread.",
+   "accept_also": [
+    "café",
+    "cafe"
+   ]
+  },
+  {
+   "id": "cafe__2",
+   "item_id": "cafe",
+   "sentence_pt": "Vamos ao ___?",
+   "answer": "café",
+   "sentence_en": "Shall we go to the café?",
+   "accept_also": [
+    "café",
+    "cafe"
+   ]
+  },
+  {
+   "id": "cafes__1",
+   "item_id": "cafes",
+   "sentence_pt": "Dois ___, por favor.",
+   "answer": "cafés",
+   "sentence_en": "Two coffees, please.",
+   "accept_also": [
+    "cafés",
+    "cafes"
+   ]
+  },
+  {
+   "id": "cafezinho__1",
+   "item_id": "cafezinho",
+   "sentence_pt": "Um ___, por favor.",
+   "answer": "cafezinho",
+   "sentence_en": "A little coffee, please.",
+   "accept_also": []
+  },
+  {
+   "id": "cafezinho__2",
+   "item_id": "cafezinho",
+   "sentence_pt": "Você quer um ___?",
+   "answer": "cafezinho",
+   "sentence_en": "Do you want a little coffee?",
+   "accept_also": []
+  },
+  {
+   "id": "cafezinhos__1",
+   "item_id": "cafezinhos",
+   "sentence_pt": "Dois ___ e um pão de queijo.",
+   "answer": "cafezinhos",
+   "sentence_en": "Two little coffees and a cheese bread.",
+   "accept_also": []
+  },
+  {
+   "id": "as_oito_e_meia__1",
+   "item_id": "as_oito_e_meia",
+   "sentence_pt": "A que horas? — ___",
+   "answer": "Às oito e meia.",
+   "sentence_en": "At what time? — At half past eight.",
+   "accept_also": [
+    "Às oito e meia",
+    "às oito e meia",
+    "as oito e meia"
+   ]
+  },
+  {
+   "id": "um_cafezinho_custa_quatro_reais__1",
+   "item_id": "um_cafezinho_custa_quatro_reais",
+   "sentence_pt": "Quanto custa um cafezinho? — ___",
+   "answer": "Um cafezinho custa quatro reais.",
+   "sentence_en": "How much is a cafezinho? — A cafezinho costs four reais.",
+   "accept_also": [
+    "Um cafezinho custa quatro reais",
+    "um cafezinho custa quatro reais"
+   ]
+  },
+  {
+   "id": "nao_amanha_nao_ha_tempo__1",
+   "item_id": "nao_amanha_nao_ha_tempo",
+   "sentence_pt": "Vamos ao restaurante amanhã? — ___",
+   "answer": "Não, amanhã não há tempo.",
+   "sentence_en": "Shall we go to the restaurant tomorrow? — No, there’s no time tomorrow.",
+   "accept_also": [
+    "Não, amanhã não há tempo",
+    "não, amanhã não há tempo",
+    "nao amanha nao ha tempo"
+   ]
   }
  ],
  "id_map": [
@@ -20588,13 +21541,15 @@
   },
   {
    "id": "nh_banheiro",
-   "title": "nh in banheiro, dinheiro, and tenho",
+   "title": "nh in banheiro, dinheiro, tenho, amanhã, and cafezinho",
    "explanation": "nh is a single sound, the palatal [ɲ], like the ny in canyon or Spanish ñ. It is not an n followed by an h. In banheiro it comes straight from Latin balneum → banho; in tenho it comes from Latin tenēo. Banheiro also has the diphthong ei [ej], “ay”, and a soft Portuguese r [ɾ] before the final -o. dinheiro has the same nh and ei, and also starts with di, where the d sounds like the j in jeep [dʒ] in Rio and São Paulo: jee-NYAY-roo.",
    "item_ids": [
     "nh_banheiro",
     "nh_dinheiro",
     "nh_tenho",
-    "nh_banheiros"
+    "nh_banheiros",
+    "nh_amanha",
+    "nh_cafezinho"
    ],
    "tags": [
     "nh",
@@ -20793,6 +21748,52 @@
     "a",
     "ai",
     "diphthong"
+   ]
+  },
+  {
+   "id": "til_amanha_manha",
+   "title": "ã in amanhã and manhã",
+   "explanation": "The tilde on ã makes the vowel nasal, [ɐ̃]: an ‘uh’ said through the nose, not an a followed by n. In manhã and amanhã it sits on the last syllable, so that is where the stress falls: ma-NHÃ, a-ma-NHÃ. The nh before it is one sound, ‘ny’ [ɲ], as in banheiro. The tilde is not decoration: without it the word would be read differently (manha, with a plain a and the stress on the first syllable, is another word).",
+   "item_ids": [
+    "tm_amanha",
+    "tm_manha"
+   ],
+   "tags": [
+    "ã",
+    "nasal",
+    "nh",
+    "tilde"
+   ]
+  },
+  {
+   "id": "ei_meio",
+   "title": "ei in meio, meia, seis, and dinheiro",
+   "explanation": "ei is the diphthong [ej], ‘ay’ as in day. In meio and meia it is followed by a second vowel, so it reads MAY-oo and MAY-ah (the i is a glide, not its own syllable). In seis it closes a one-syllable word, and in dinheiro it follows the nh. Note the two jobs of meia: ‘half’ (Às oito e meia) and, when numbers are read aloud, the digit 6, said instead of seis.",
+   "item_ids": [
+    "ei_meio",
+    "ei_meia",
+    "ei_seis",
+    "ei_dinheiro"
+   ],
+   "tags": [
+    "ei",
+    "diphthong",
+    "meia"
+   ]
+  },
+  {
+   "id": "cafe_cafezinho",
+   "title": "café and cafezinho: where the stress goes",
+   "explanation": "café ends in a stressed open é [ɛ]: ca-FÉ, and the accent mark shows it. Add the diminutive -zinho and the accent disappears, because the stress moves to the new syllable: ca-fe-ZI-nho. The e of fe is now unstressed and shorter. The z is an ordinary z, and the nh is the single ‘ny’ sound [ɲ].",
+   "item_ids": [
+    "cc_cafe",
+    "cc_cafezinho"
+   ],
+   "tags": [
+    "é",
+    "stress",
+    "accent",
+    "diminutive"
    ]
   }
  ],
@@ -22600,6 +23601,196 @@
    "note": "“More.” The i adds a glide.",
    "audio": "mais.mp3",
    "sort": 2
+  },
+  {
+   "id": "tm_amanha",
+   "contrast_id": "til_amanha_manha",
+   "item_id": "amanha",
+   "form": "amanhã",
+   "syllables": "a-ma-nhã",
+   "respelling": "ah-mah-NYAHN (nasal)",
+   "ipa": "[ɐ̃mɐ̃ˈɲɐ̃]",
+   "spelling_highlight": [
+    "nhã"
+   ],
+   "sound_highlight": [
+    "[ɲɐ̃]  ‘ny’ + nasal ‘uh’, stressed"
+   ],
+   "note": "“Tomorrow.” Stress on the last syllable.",
+   "audio": "amanha.mp3",
+   "sort": 1
+  },
+  {
+   "id": "tm_manha",
+   "contrast_id": "til_amanha_manha",
+   "item_id": "manha",
+   "form": "manhã",
+   "syllables": "ma-nhã",
+   "respelling": "mah-NYAHN (nasal)",
+   "ipa": "[mɐ̃ˈɲɐ̃]",
+   "spelling_highlight": [
+    "nhã"
+   ],
+   "sound_highlight": [
+    "[ɲɐ̃]  the same ending as amanhã"
+   ],
+   "note": "“Morning.” The same word without the a-.",
+   "audio": "manha.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ei_meio",
+   "contrast_id": "ei_meio",
+   "item_id": "meio",
+   "form": "meio",
+   "syllables": "mei-o",
+   "respelling": "MAY-oo",
+   "ipa": "[ˈmeju]",
+   "spelling_highlight": [
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ej]  ‘ay’ glide, then o"
+   ],
+   "note": "“Half (masc.).”",
+   "audio": "meio.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ei_meia",
+   "contrast_id": "ei_meio",
+   "item_id": "meia",
+   "form": "meia",
+   "syllables": "mei-a",
+   "respelling": "MAY-ah",
+   "ipa": "[ˈmeja]",
+   "spelling_highlight": [
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ej]  ‘ay’ glide, then a"
+   ],
+   "note": "“Half (fem.)”, “half past”, and the digit 6 read aloud.",
+   "audio": "meia.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ei_seis",
+   "contrast_id": "ei_meio",
+   "item_id": "seis",
+   "form": "seis",
+   "syllables": "seis",
+   "respelling": "sayss",
+   "ipa": "[sejs]",
+   "spelling_highlight": [
+    "ei",
+    "s"
+   ],
+   "sound_highlight": [
+    "[ej]  ‘ay’ diphthong",
+    "[s]  s in São Paulo, sh in Rio"
+   ],
+   "note": "“Six.” One syllable; meia is said instead of seis when reading numbers.",
+   "audio": "seis.mp3",
+   "sort": 3
+  },
+  {
+   "id": "ei_dinheiro",
+   "contrast_id": "ei_meio",
+   "item_id": "dinheiro",
+   "form": "dinheiro",
+   "syllables": "di-nhei-ro",
+   "respelling": "jee-NYAY-roo",
+   "ipa": "[dʒĩˈɲejɾu]",
+   "spelling_highlight": [
+    "nh",
+    "ei"
+   ],
+   "sound_highlight": [
+    "[ɲ]  palatal ‘ny’",
+    "[ej]  ‘ay’ diphthong"
+   ],
+   "note": "“Money.” The same ei after nh.",
+   "audio": "dinheiro.mp3",
+   "sort": 4
+  },
+  {
+   "id": "cc_cafe",
+   "contrast_id": "cafe_cafezinho",
+   "item_id": "cafe",
+   "form": "café",
+   "syllables": "ca-fé",
+   "respelling": "kah-FEH",
+   "ipa": "[kaˈfɛ]",
+   "spelling_highlight": [
+    "é"
+   ],
+   "sound_highlight": [
+    "[ɛ]  open ‘eh’, stressed; the accent marks it"
+   ],
+   "note": "“Coffee.” Stress on the last syllable.",
+   "audio": "cafe.mp3",
+   "sort": 1
+  },
+  {
+   "id": "cc_cafezinho",
+   "contrast_id": "cafe_cafezinho",
+   "item_id": "cafezinho",
+   "form": "cafezinho",
+   "syllables": "ca-fe-zi-nho",
+   "respelling": "kah-feh-ZEE-nyoo",
+   "ipa": "[kafeˈzĩɲu]",
+   "spelling_highlight": [
+    "e",
+    "zi",
+    "nh"
+   ],
+   "sound_highlight": [
+    "[e]  short, unstressed",
+    "[ĩ]  stressed i",
+    "[ɲ]  palatal ‘ny’"
+   ],
+   "note": "“Little coffee.” No accent: the stress moved to -zi-.",
+   "audio": "cafezinho.mp3",
+   "sort": 2
+  },
+  {
+   "id": "nh_amanha",
+   "contrast_id": "nh_banheiro",
+   "item_id": "amanha",
+   "form": "amanhã",
+   "syllables": "a-ma-nhã",
+   "respelling": "ah-mah-NYAHN (nasal)",
+   "ipa": "[ɐ̃mɐ̃ˈɲɐ̃]",
+   "spelling_highlight": [
+    "nh",
+    "ã"
+   ],
+   "sound_highlight": [
+    "[ɲ]  palatal ‘ny’",
+    "[ɐ̃]  nasal ‘uh’ from the tilde"
+   ],
+   "note": "“Tomorrow.” nh again, with a nasal vowel on both sides.",
+   "audio": "amanha.mp3",
+   "sort": 5
+  },
+  {
+   "id": "nh_cafezinho",
+   "contrast_id": "nh_banheiro",
+   "item_id": "cafezinho",
+   "form": "cafezinho",
+   "syllables": "ca-fe-zi-nho",
+   "respelling": "kah-feh-ZEE-nyoo",
+   "ipa": "[kafeˈzĩɲu]",
+   "spelling_highlight": [
+    "nh"
+   ],
+   "sound_highlight": [
+    "[ɲ]  the same palatal ‘ny’"
+   ],
+   "note": "“Little coffee.” The vowel before nh is nasal.",
+   "audio": "cafezinho.mp3",
+   "sort": 6
   }
  ],
  "comparisons": [
@@ -22921,6 +24112,36 @@
     "but",
     "more",
     "spelling"
+   ]
+  },
+  {
+   "id": "amanha_manha",
+   "title": "amanhã (tomorrow) and manhã (morning)",
+   "explanation": "One extra a- changes the word. manhã is the morning itself, from sunrise to noon: de manhã = in the morning. amanhã is the next day: Amanhã não há tempo. Both come from Latin māne, ‘morning’: manhã is the morning, while amanhã is ad + māne, ‘toward the morning’, the coming daybreak. Both are stressed on the last syllable. Put them together and you get amanhã de manhã: tomorrow morning.",
+   "lemma_ids": [
+    "amanha",
+    "manha"
+   ],
+   "tags": [
+    "time",
+    "tomorrow",
+    "morning",
+    "spelling"
+   ]
+  },
+  {
+   "id": "meio_metade",
+   "title": "meio (half) and metade (half)",
+   "explanation": "Both mean ‘half’ and both come from Latin medius, ‘middle’, but they do different jobs. meio is an adjective: it comes before the noun and agrees with it (meio pão, meia hora). metade is a noun: it takes de and an article (a metade do pão). Telling time uses only meia: Às oito e meia. If you can say ‘half a …’, use meio / meia; if you can say ‘the half of …’, use a metade de.",
+   "lemma_ids": [
+    "meio",
+    "metade"
+   ],
+   "tags": [
+    "half",
+    "adjective",
+    "noun",
+    "time"
    ]
   }
  ],
@@ -23473,6 +24694,51 @@
    "example_pt": "Eu quero mais água.",
    "example_en": "I want more water. (mais: ‘more’)",
    "sort": 2
+  },
+  {
+   "id": "am_amanha",
+   "comparison_id": "amanha_manha",
+   "lemma_id": "amanha",
+   "form_id": "amanha",
+   "example_pt": "Amanhã não há tempo.",
+   "example_en": "There’s no time tomorrow. (amanhã: the next day)",
+   "sort": 1
+  },
+  {
+   "id": "am_manha",
+   "comparison_id": "amanha_manha",
+   "lemma_id": "manha",
+   "form_id": "manha",
+   "example_pt": "Vamos ao restaurante de manhã.",
+   "example_en": "We’re going to the restaurant in the morning. (manhã: the morning)",
+   "sort": 2
+  },
+  {
+   "id": "mm_meio",
+   "comparison_id": "meio_metade",
+   "lemma_id": "meio",
+   "form_id": "meio",
+   "example_pt": "Eu quero meio pão.",
+   "example_en": "I want half a loaf. (meio: adjective, before the noun)",
+   "sort": 1
+  },
+  {
+   "id": "mm_metade",
+   "comparison_id": "meio_metade",
+   "lemma_id": "metade",
+   "form_id": "metade",
+   "example_pt": "Eu quero a metade do pão.",
+   "example_en": "I want half of the bread. (metade: a noun, with de)",
+   "sort": 2
+  },
+  {
+   "id": "mm_meia",
+   "comparison_id": "meio_metade",
+   "lemma_id": "meio",
+   "form_id": "meia",
+   "example_pt": "Às oito e meia.",
+   "example_en": "At half past eight. (time: only meia)",
+   "sort": 3
   }
  ]
 }
