@@ -6,6 +6,7 @@ aos,a_prep,aos,a + os · masculine plural,masc,plur,,,yes,9,"to the, at the (mas
 as_crase,a_prep,às,a + as · feminine plural,fem,plur,,,yes,9,"to the, at the (fem. plural); at (a time)",contraction (a + as),as_crase.mp3,,,,A + as: “às seis horas” = at six o’clock.,,,,"a (to) + as (the, fem. plural)",,a + as merged; the accent (crase) marks it.,"Used for clock times: às seis, às dez. | Accepts plain as as a close answer. | Às oito e meia = at half past eight.",as
 acai,acai,açaí,singular,masc,sing,,,yes,10,açaí; an açaí bowl,noun (masc.),acai.mp3,,,,,,,,,,,,acai
 acais,acai,açaís,plural,masc,plur,,,yes,10,açaís (bowls or servings of açaí),noun (masc. plural),acais.mp3,,,,,,,,,,,,acais
+agora,agora,agora,,,,,,yes,13,now,adverb of time,agora.mp3,,,,,,,,,,,,
 agua,agua,água,singular,fem,sing,,,yes,9,water,noun (fem.),agua.mp3,,,,,,,,,,,,
 aguas,agua,águas,plural,fem,plur,,,yes,9,waters; bottles of water,noun (fem. plural),aguas.mp3,,,Several glasses and bottles of water in a row.,Mais de uma água: “duas águas”.,,,,água + -s (plural),more than one água,Regular plural: água + -s. The accent stays on the first a: ÁGUAS.,,
 algum,algum,algum,masculine singular,masc,sing,,,yes,8,some; any (masc.),indefinite pronoun / determiner,algum.mp3,,,,,,,,,,,,
@@ -22,6 +23,11 @@ aqui,aqui,aqui,,,,,,yes,4,here,adverb,aqui.mp3,,,,,,,,,,,,
 ate,ate,até,,,,,,yes,2,until; even,preposition,ate.mp3,,,,,,,,,,,,
 banheiro,banheiro,banheiro,singular,masc,sing,,,yes,9,bathroom; restroom,noun (masc.),banheiro.mp3,,,,,,,,,,,,
 banheiros,banheiro,banheiros,plural,masc,plur,,,yes,9,bathrooms; restrooms,noun (masc. plural),banheiros.mp3,,,"A row of tiled rooms, each with its own tap and basin, doors open one after another.",,,,,,,,,
+beber,beber,beber,infinitive · to drink,,,,infinitive,yes,13,to drink,"verb (beber), infinitive",beber.mp3,,,,"Forma do verbo, depois de querer, poder ou outro verbo: “Eu quero beber água.”",,,,beb- (drink) + -er (infinitive),,,"The infinitive stays unchanged after another verb: quero beber, posso beber.",
+bebo,beber,bebo,eu · I drink,,sing,1st (eu),present,yes,13,I drink,"verb (beber), 1st person",bebo.mp3,,,,Eu tomo uma bebida: “Eu bebo um.”,,,,"beb- (drink) + -o (I, present tense)",,,,
+bebe,beber,bebe,você / ele / ela · drinks,,sing,"3rd (você, ele, ela)",present,yes,13,(you/he/she) drink(s),"verb (beber), 3rd person",bebe.mp3,,,,"Você, ele ou ela toma uma bebida: “Você bebe um.”",,,,"beb- (drink) + -e (3rd-person present, -er verbs)",,,,
+bebemos,beber,bebemos,nós · we drink,,plur,1st plural (nós),present,yes,13,we drink,"verb (beber), 1st person plural",bebemos.mp3,,,,,,,,"beb- (drink) + -emos (we, -er verbs)",,,,
+bebem,beber,bebem,vocês / eles / elas · drink,,plur,"3rd plural (vocês, eles, elas)",present,yes,13,you all drink; they drink,"verb (beber), 3rd person plural",bebem.mp3,,,,,,,,"beb- (drink) + -em (3rd-person plural, -er verbs)",,,,
 bem,bem,bem,,,,,,yes,2,well; fine,adverb,bem.mp3,,,,,,,,,,,,
 bom,bom,bom,masculine,masc,sing,,,yes,2,good (masc.),adjective (masc.),bom.mp3,,,,,,,,,,,,
 boa,bom,boa,feminine,fem,sing,,,yes,3,good (fem.),adjective (fem.),boa.mp3,,,,,,,,,,,,
@@ -151,6 +157,7 @@ meio,meio,meio,masculine singular · half,masc,sing,,,yes,12,half (masc.),adject
 meia,meio,meia,feminine singular · half; half past,fem,sing,,,yes,12,half (fem.); half past (meia hora),adjective (fem.),meia.mp3,,,"A clock whose long hand points straight down, the dial cut exactly in two: the middle of the hour.","Metade, antes de um nome feminino: “meia hora”. Na hora do relógio, “oito e meia” = oito e meia hora (trinta minutos).",,,,,,,"Clock time: Às oito e meia = half past eight; meia is short for meia hora. | Reading numbers aloud, meia = 6 (meia dúzia, half a dozen). | The noun meia (usually plural, meias) is also ‘sock’: a different word with the same spelling.",meia
 meios,meio,meios,masculine plural · halves; (also) means,masc,plur,,,yes,12,halves (masc. plural),adjective (masc. plural),meios.mp3,,,,"Metades, antes de um nome masculino plural: “meios pães”. Também: “os meios de pagar” (os modos).",,,,,,,"Rare as ‘halves’. The noun os meios means ‘the means, the ways’: os meios de pagar. | Also in compounds: meios-tons (half tones).",
 meias,meio,meias,feminine plural · halves; (also) socks,fem,plur,,,yes,12,halves (fem. plural),adjective (fem. plural),meias.mp3,,,,"Metades, antes de um nome feminino plural: “duas meias horas”. Também: as meias dos pés.",,,,,,,"Two half hours make one hour: duas meias horas. | A different word with the same spelling: as meias = socks (short for meia-calça, ‘stocking’).",
+meio_dia,meio_dia,meio-dia,,masc,sing,,,yes,13,"noon, midday",noun (masc.),meio_dia.mp3,,,,,,,,,,,,meio dia | meiodia
 metade,metade,metade,,fem,sing,,,yes,12,half (noun),noun (fem.),metade.mp3,,,,,,,,,,,,metade
 meu,meu,meu,masculine,masc,sing,,,yes,4,my (masc.),possessive (masc.),meu.mp3,,,,,,,,,,,Reference form: not yet taught on its own.,
 minha,meu,minha,feminine,fem,sing,,,yes,4,my (fem.),possessive (fem.),minha.mp3,,,,"Que é meu, com palavra feminina: “a minha mala”.",,,,single possessive (fem.); masc. meu,,,,
@@ -192,6 +199,7 @@ pagamos,pagar,pagamos,nós · we pay,,plur,1st plural (nós),present,yes,10,we p
 pagam,pagar,pagam,vocês / eles / elas · pay,,plur,"3rd plural (vocês, eles, elas)",present,yes,10,you all pay; they pay,"verb (pagar), 3rd person plural",pagam.mp3,,,,,,,,pag- (pay) + -am (3rd-person plural),,,,
 pao,pao,pão,singular,masc,sing,,,yes,8,bread; a loaf,noun (masc.),pao.mp3,,,,,,,,,,,,
 paes,pao,pães,plural,masc,plur,,,yes,8,breads; loaves; rolls,noun (masc. plural),paes.mp3,,,"Several rolls and loaves in a basket, more than one.",Mais de um pão: “dois pães”.,,,,pão + -ães (plural),more than one pão,"-ão → -ães: the plural of pão, like cão → cães. Not *pãos.",,
+para,para,para,,,,,,yes,13,"for; to, toward",preposition,para.mp3,,,,,,,,,,,,
 poder,poder,poder,infinitive · to be able to,,,,infinitive,yes,11,"to be able to, can, may","verb (poder), infinitive",poder.mp3,,,,"Forma do verbo, depois de outro verbo: “Eu quero poder comprar.”",,,,pod- (be able) + -er (infinitive),,,"After poder itself, the second verb is also infinitive: pode comprar, posso pagar.",
 posso,poder,posso,eu · I can,,sing,1st (eu),present,yes,11,"I can, I may","verb (poder), 1st person",posso.mp3,,,,Eu tenho permissão ou capacidade: “Posso entrar?”,,,,"poss- (irregular stem) + -o (I, present tense)",,,"Irregular: the eu form is posso, not podo. Open o: [ˈpɔsu].",
 pode,poder,pode,você / ele / ela · can,,sing,"3rd (você, ele, ela)",present,yes,11,"(you/he/she) can, may","verb (poder), 3rd person",pode.mp3,,,,"Você, ele ou ela tem permissão ou capacidade: “Você pode comprar coisas.”",,,,"pod- (be able) + -e (3rd-person present, -er verbs)",,,Pode ser = maybe. Pode! = Go ahead!,

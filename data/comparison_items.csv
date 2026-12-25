@@ -65,3 +65,9 @@ am_manha,amanha_manha,manha,manha,Vamos ao restaurante de manhã.,We’re going 
 mm_meio,meio_metade,meio,meio,Eu quero meio pão.,"I want half a loaf. (meio: adjective, before the noun)",1
 mm_metade,meio_metade,metade,metade,Eu quero a metade do pão.,"I want half of the bread. (metade: a noun, with de)",2
 mm_meia,meio_metade,meio,meia,Às oito e meia.,At half past eight. (time: only meia),3
+bc_bebe,beber_comer,beber,bebe,Você bebe um e eu bebo um.,You drink one and I drink one. (beber: to drink),1
+bc_come,beber_comer,comer,voce_come,Você não come muito.,You don’t eat much. (comer: to eat),2
+pp2_para,para_por,para,para,Quinze para as oito.,"A quarter to eight. (para: toward, to)",1
+pp2_por,para_por,por,por,Muito obrigado por tudo.,"Thank you very much for everything. (por: for, because of)",2
+ah_agora,agora_hoje,agora,agora,Agora não.,Not now. (agora: this moment),1
+ah_hoje,agora_hoje,hoje,hoje,Hoje não.,Not today. (hoje: this day),2
