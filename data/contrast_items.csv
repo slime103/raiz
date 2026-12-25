@@ -106,3 +106,10 @@ cc_cafe,cafe_cafezinho,cafe,café,ca-fé,kah-FEH,[kaˈfɛ],é,"[ɛ]  open ‘eh�
 cc_cafezinho,cafe_cafezinho,cafezinho,cafezinho,ca-fe-zi-nho,kah-feh-ZEE-nyoo,[kafeˈzĩɲu],e | zi | nh,"[e]  short, unstressed | [ĩ]  stressed i | [ɲ]  palatal ‘ny’",“Little coffee.” No accent: the stress moved to -zi-.,cafezinho.mp3,2
 nh_amanha,nh_banheiro,amanha,amanhã,a-ma-nhã,ah-mah-NYAHN (nasal),[ɐ̃mɐ̃ˈɲɐ̃],nh | ã,[ɲ]  palatal ‘ny’ | [ɐ̃]  nasal ‘uh’ from the tilde,"“Tomorrow.” nh again, with a nasal vowel on both sides.",amanha.mp3,5
 nh_cafezinho,nh_banheiro,cafezinho,cafezinho,ca-fe-zi-nho,kah-feh-ZEE-nyoo,[kafeˈzĩɲu],nh,[ɲ]  the same palatal ‘ny’,“Little coffee.” The vowel before nh is nasal.,cafezinho.mp3,6
+bb_beber,beber_bebo_bebe,beber,beber,be-ber,beh-BEH,[beˈbeʁ],er,[e]  stressed last syllable,Infinitive: stress on the end.,beber.mp3,1
+bb_bebo,beber_bebo_bebe,bebo,bebo,be-bo,BEH-boo,[ˈbebu],be,[ˈbe]  stress on the first syllable,eu: I drink.,bebo.mp3,2
+bb_bebe,beber_bebo_bebe,bebe,bebe,be-be,BEH-bee,[ˈbebi],be,[ˈbe]  stress on the first syllable,você / ele / ela: drinks.,bebe.mp3,3
+bb_bebemos,beber_bebo_bebe,bebemos,bebemos,be-be-mos,beh-BEH-moosh,[beˈbẽmus],be,[ˈbe]  stress on the middle syllable,nós: we drink.,bebemos.mp3,4
+bb_bebem,beber_bebo_bebe,bebem,bebem,be-bem,BEH-bayn,[ˈbebẽj̃],em,[ẽj̃]  nasal ending,vocês / eles / elas: drink.,bebem.mp3,5
+pp_para,para_pra,para,para,pa-ra,PAH-rah,[ˈpaɾɐ],para,[ˈpaɾɐ]  two syllables,The written form.,para.mp3,1
+pp_pra,para_pra,para,pra,pra,prah,[pɾa],pra,[pɾa]  one syllable,The spoken short form.,pra.mp3,2

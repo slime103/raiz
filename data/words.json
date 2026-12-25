@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "a0642f6fb8",
+ "data_hash": "f8d5330dbd",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -119,6 +119,59 @@
    "tags": [
     "pimsleur",
     "lesson10"
+   ]
+  },
+  {
+   "id": "agora",
+   "headword": "agora",
+   "word_type": "adverb",
+   "english": "now",
+   "part_of_speech": "adverb of time",
+   "lesson": 13,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A finger taps the face of a clock exactly where the hands stand at this moment, and a small circle is drawn around that spot: this hour, right here.",
+   "root": "Latin hāc hōrā ‘at this hour’ (hāc ‘this’ + hōrā ‘hour’)",
+   "source_language": "Latin",
+   "root_image": "Latin hāc hōrā = at this hour: the hour that is here, the one you are standing in.",
+   "definition_pt": "Neste momento, nesta hora: “Agora não.”",
+   "literal": "“at this hour”",
+   "parts": "single word",
+   "parts_meaning": "hāc = this (ablative); hōrā = hour",
+   "origin": "Latin hāc hōrā (‘at this hour’) → Old Galician-Portuguese agora → Portuguese agora. The two words fused and wore down: hāc became a-, hōrā became -gora. It is the same hōra that became hora, so agora is literally ‘this hour’.",
+   "history": [
+    "Why English split: English now is Germanic. The Latin phrase survives in Spanish ahora and Galician agora; Italian ora and Old French ore come from hōrā alone."
+   ],
+   "cognates": [
+    "Spanish ahora",
+    "Galician agora",
+    "Italian ora",
+    "Old French ore"
+   ],
+   "pt_family": [
+    "hora (hour, same root)",
+    "agora mesmo (right now)",
+    "por agora (for now)",
+    "até agora (until now)",
+    "de agora em diante (from now on)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "depois (later)",
+    "antes (before)"
+   ],
+   "culture": [
+    "Agora não. is a polite, light refusal: not now, maybe later. Agora mesmo means ‘right now’."
+   ],
+   "notes": [
+    "Stress on the second syllable: a-GO-ra [aˈɡɔɾɐ], with an open o.",
+    "Agora não. is a full answer; no verb needed.",
+    "Compare agora (now) and hoje (today): agora is this moment, hoje is this day."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
    ]
   },
   {
@@ -452,7 +505,8 @@
    ],
    "notes": [
     "até has no confirmed Latin image. Arabic ḥattā \"until\" is the leading theory, but it's disputed.",
-    "It also means “even”: até eu sei = even I know."
+    "It also means “even”: até eu sei = even I know.",
+    "Farewells: Até logo, Até amanhã."
    ],
    "tags": [
     "pimsleur",
@@ -508,6 +562,54 @@
    "tags": [
     "pimsleur",
     "lesson09"
+   ]
+  },
+  {
+   "id": "beber",
+   "headword": "beber",
+   "word_type": "verb",
+   "english": "to drink",
+   "part_of_speech": "verb (regular -er)",
+   "lesson": 13,
+   "is_object": true,
+   "photo": "beber.jpg",
+   "photo_credit": "aqua.mech / CC BY 2.0 / Flickr: https://www.flickr.com/photos/137169575@N04/24441559784",
+   "scene": "A glass of clear water is lifted to the lips and tipped back, and the level inside drops with each swallow.",
+   "root": "Latin bibere ‘to drink’",
+   "source_language": "Latin",
+   "root_image": "Latin bibere = to drink: a glass raised and emptied, swallow by swallow.",
+   "definition_pt": "Tomar água, café ou outra bebida: “Você bebe um e eu bebo um.”",
+   "literal": "“to drink”",
+   "parts": "beb- (drink) + -er (infinitive)",
+   "parts_meaning": "bibere = to drink",
+   "origin": "Latin bibere → Old Galician-Portuguese beber → Portuguese beber. The Latin i became e, and the b stayed. Regular -er verb: bebo, bebe, bebemos, bebem.",
+   "history": [
+    "English link: Latin bibere survives in English imbibe, beverage, bibulous and bib (the cloth that catches what a baby drinks). English drink is Germanic."
+   ],
+   "cognates": [
+    "English imbibe, beverage, bibulous, bib",
+    "Spanish beber",
+    "Italian bere",
+    "French boire",
+    "Romanian bea"
+   ],
+   "pt_family": [
+    "bebida (drink, beverage)",
+    "bebedor (drinker)",
+    "bebedouro (drinking fountain)",
+    "bêbado (drunk)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Regular -er verb: eu bebo, você bebe, nós bebemos, vocês bebem.",
+    "beber água, beber café: no preposition before the drink.",
+    "Compare beber (to drink) and comer (to eat). See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
    ]
   },
   {
@@ -1057,7 +1159,8 @@
    "notes": [
     "Regular -er verb.",
     "Eu como looks exactly like como ‘how’ (see Related, not the same).",
-    "quero comer = querer + infinitive; Portuguese uses no word for ‘to’: Eu quero comer = I want to eat."
+    "quero comer = querer + infinitive; Portuguese uses no word for ‘to’: Eu quero comer = I want to eat.",
+    "Compare comer (to eat) and beber (to drink). See the comparison."
    ],
    "tags": [
     "pimsleur",
@@ -2440,7 +2543,8 @@
     "The h is silent: hoje sounds like OH-zhee [ˈoʒi].",
     "Closed o, as in go: hoje [ˈoʒi], but hora [ˈɔɾɐ] with an open o.",
     "Hoje não. is a full answer; no verb needed.",
-    "The next day is amanhã (tomorrow)."
+    "The next day is amanhã (tomorrow).",
+    "Compare hoje (today) and agora (now). See the comparison."
    ],
    "tags": [
     "pimsleur",
@@ -3063,6 +3167,54 @@
    "tags": [
     "pimsleur",
     "lesson12"
+   ]
+  },
+  {
+   "id": "meio_dia",
+   "headword": "meio-dia",
+   "word_type": "inanimate_noun",
+   "english": "noon, midday",
+   "part_of_speech": "noun (masc.)",
+   "lesson": 13,
+   "is_object": true,
+   "photo": "meio_dia.jpg",
+   "photo_credit": "teakwood / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/43563891@N00/539803498",
+   "scene": "The sun stands straight overhead at the top of the sky, and the shadows on the ground shrink to almost nothing: the bright day cut exactly in the middle.",
+   "root": "Portuguese meio ‘middle’ (Latin medius) + dia ‘day’ (Latin diēs)",
+   "source_language": "Portuguese ← Latin",
+   "root_image": "meio + dia = the middle of the day: the sun at its highest, the bright day split in two.",
+   "definition_pt": "O meio do dia, doze horas: “Ao meio-dia?”",
+   "literal": "“middle of the day”",
+   "parts": "meio (middle) + dia (day)",
+   "parts_meaning": "meio = middle, half; dia = day",
+   "origin": "meio (Latin medius, ‘middle’) + dia (Latin diēs, ‘day’), joined with a hyphen. It is masculine because dia is masculine: o meio-dia. The same pattern gives meia-noite (midnight), with meia agreeing with the feminine noite.",
+   "history": [
+    "English link: English midday is built the same way (mid + day). Latin medius survives in English meridian (medius + diēs, ‘midday’) and medium."
+   ],
+   "cognates": [
+    "English midday, meridian",
+    "Spanish mediodía",
+    "Italian mezzogiorno",
+    "French midi"
+   ],
+   "pt_family": [
+    "meia-noite (midnight)",
+    "meio-dia e meia (12:30)",
+    "ao meio-dia (at noon)",
+    "depois do meio-dia (after noon)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Masculine: o meio-dia.",
+    "At noon: ao meio-dia (a + o).",
+    "Written with a hyphen.",
+    "Compare meio-dia (noon) and meia-noite (midnight)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
    ]
   },
   {
@@ -4047,6 +4199,52 @@
    ]
   },
   {
+   "id": "para",
+   "headword": "para",
+   "word_type": "preposition",
+   "english": "for; to, toward; (in clock time) to, before",
+   "part_of_speech": "preposition",
+   "lesson": 13,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A path runs on through a gate and ends at a lit doorway ahead: going through, then arriving at the goal.",
+   "root": "Latin per ad ‘through to’ (per ‘through’ + ad ‘to, toward’), via Old Galician-Portuguese pera",
+   "source_language": "Latin",
+   "root_image": "Latin per + ad = through and then to: a movement that goes on and arrives at its goal.",
+   "definition_pt": "Mostra o destino, o objetivo ou para quem é uma coisa: “Quinze para as oito.”",
+   "literal": "“through to”",
+   "parts": "single word",
+   "parts_meaning": "per = through; ad = to, toward",
+   "origin": "Latin per + ad → Old Galician-Portuguese pera → Portuguese para. In speech it is often shortened to pra. It points toward a goal, a destination or a recipient, unlike por (through, in exchange, because of).",
+   "history": [
+    "Why English split: English for and to are Germanic. Latin per survives in English per, perfect and perceive; ad survives in the prefix ad- (advance, admit)."
+   ],
+   "cognates": [
+    "Spanish para",
+    "Italian per",
+    "French pour"
+   ],
+   "pt_family": [
+    "pra (spoken short form)",
+    "para onde? (where to?)",
+    "para mim (for me)",
+    "para que? (what for?)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "In clock time, para means ‘to, before’: Quinze para as oito = a quarter to eight (fifteen minutes before eight).",
+    "para vs por: para = toward, for the purpose of; por = through, in exchange, because of. See the comparison.",
+    "In speech para is usually pra."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
    "id": "poder",
    "headword": "poder",
    "word_type": "verb",
@@ -4137,7 +4335,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "por vs para: por = through / in exchange / because of; para = toward, for the purpose of. obrigado por = thanks for."
+    "por vs para: por = through / in exchange / because of; para = toward, for the purpose of. obrigado por = thanks for.",
+    "Compare por and para. See the comparison."
    ],
    "tags": [
     "pimsleur",
@@ -4697,7 +4896,8 @@
    "antonyms": [],
    "culture": [],
    "notes": [
-    "After quinze the pattern changes: 16–19 are dez + e + the unit. See Spelling & sounds."
+    "After quinze the pattern changes: 16–19 are dez + e + the unit. See Spelling & sounds.",
+    "In clock time: onze e quinze (11:15); quinze para as oito (a quarter to eight)."
    ],
    "tags": [
     "number",
@@ -5973,6 +6173,33 @@
    ]
   },
   {
+   "id": "agora",
+   "lemma_id": "agora",
+   "form": "agora",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 13,
+   "english": "now",
+   "part_of_speech": "adverb of time",
+   "audio": "agora.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "agua",
    "lemma_id": "agua",
    "form": "água",
@@ -6403,6 +6630,143 @@
    "root_image": "",
    "literal": "",
    "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "beber",
+   "lemma_id": "beber",
+   "form": "beber",
+   "label": "infinitive · to drink",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 13,
+   "english": "to drink",
+   "part_of_speech": "verb (beber), infinitive",
+   "audio": "beber.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Forma do verbo, depois de querer, poder ou outro verbo: “Eu quero beber água.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "beb- (drink) + -er (infinitive)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "The infinitive stays unchanged after another verb: quero beber, posso beber."
+   ],
+   "accept_also": []
+  },
+  {
+   "id": "bebo",
+   "lemma_id": "beber",
+   "form": "bebo",
+   "label": "eu · I drink",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "I drink",
+   "part_of_speech": "verb (beber), 1st person",
+   "audio": "bebo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Eu tomo uma bebida: “Eu bebo um.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "beb- (drink) + -o (I, present tense)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "bebe",
+   "lemma_id": "beber",
+   "form": "bebe",
+   "label": "você / ele / ela · drinks",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "(you/he/she) drink(s)",
+   "part_of_speech": "verb (beber), 3rd person",
+   "audio": "bebe.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "Você, ele ou ela toma uma bebida: “Você bebe um.”",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "beb- (drink) + -e (3rd-person present, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "bebemos",
+   "lemma_id": "beber",
+   "form": "bebemos",
+   "label": "nós · we drink",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "we drink",
+   "part_of_speech": "verb (beber), 1st person plural",
+   "audio": "bebemos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "beb- (drink) + -emos (we, -er verbs)",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "bebem",
+   "lemma_id": "beber",
+   "form": "bebem",
+   "label": "vocês / eles / elas · drink",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 13,
+   "english": "you all drink; they drink",
+   "part_of_speech": "verb (beber), 3rd person plural",
+   "audio": "bebem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "beb- (drink) + -em (3rd-person plural, -er verbs)",
    "parts_meaning": "",
    "origin": "",
    "notes": [],
@@ -9981,6 +10345,36 @@
    "accept_also": []
   },
   {
+   "id": "meio_dia",
+   "lemma_id": "meio_dia",
+   "form": "meio-dia",
+   "label": "",
+   "gender": "masc",
+   "number": "sing",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 13,
+   "english": "noon, midday",
+   "part_of_speech": "noun (masc.)",
+   "audio": "meio_dia.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "meio dia",
+    "meiodia"
+   ]
+  },
+  {
    "id": "metade",
    "lemma_id": "metade",
    "form": "metade",
@@ -11104,6 +11498,33 @@
    "parts": "pão + -ães (plural)",
    "parts_meaning": "more than one pão",
    "origin": "-ão → -ães: the plural of pão, like cão → cães. Not *pãos.",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "para",
+   "lemma_id": "para",
+   "form": "para",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 13,
+   "english": "for; to, toward",
+   "part_of_speech": "preposition",
+   "audio": "para.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
    "notes": [],
    "accept_also": []
   },
@@ -17302,6 +17723,541 @@
     "pimsleur",
     "lesson12"
    ]
+  },
+  {
+   "id": "quinze_para_as_oito",
+   "phrase": "Quinze para as oito.",
+   "english": "A quarter to eight. / 7:45.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Quinze=quinze#quinze",
+    "para=para#para",
+    "as=o#as",
+    "oito=oito#oito"
+   ],
+   "audio": "quinze_para_as_oito.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The long hand of a clock stands a quarter of the way short of eight, still climbing toward it: fifteen minutes left to go, heading for the hour.",
+   "root": "quinze ‘fifteen’ + para ‘toward, to’ + as ‘the’ + oito ‘eight’",
+   "source_language": "Portuguese",
+   "root_image": "Quinze para as oito = “Fifteen toward eight.” Fifteen minutes still going toward the hour (Latin per + ad, through to).",
+   "definition_pt": "Digo a hora: sete horas e quarenta e cinco minutos.",
+   "literal": "“Fifteen toward the eight”",
+   "parts": "quinze + para + as + oito",
+   "parts_meaning": "quinze = fifteen (minutes); para = toward, to; as = the (fem. plural, agreeing with horas); oito = eight",
+   "origin": "Minutes before the hour are counted with para: quinze para as oito = 7:45. Minutes after the hour are added with e: oito e quinze = 8:15. Brazilians also say sete e quarenta e cinco.",
+   "history": [],
+   "cognates": [
+    "Spanish Ocho menos cuarto",
+    "Italian Le otto meno un quarto",
+    "French Huit heures moins le quart"
+   ],
+   "pt_family": [
+    "Às oito e quinze.",
+    "Às onze e quinze.",
+    "Quinze para as nove.",
+    "A que horas?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Do not put às in front: Às quinze para as oito would sound like 15:00.",
+    "Quinze here means fifteen minutes."
+   ],
+   "accept_also": [
+    "quinze para as oito"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "agora_nao",
+   "phrase": "Agora não.",
+   "english": "Not now.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Agora=agora#agora",
+    "não=nao#nao"
+   ],
+   "audio": "agora_nao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A finger rests on the spot of the clock where the hands stand right now, and a palm turns outward: this hour, no.",
+   "root": "agora ‘now’ (Latin hāc hōrā, ‘at this hour’) + não ‘not’",
+   "source_language": "Portuguese",
+   "root_image": "Agora não = “This hour, not.” A light refusal aimed at the present moment.",
+   "definition_pt": "Digo que neste momento não posso ou não quero.",
+   "literal": "“Now, no.”",
+   "parts": "agora + não",
+   "parts_meaning": "agora = now; não = no, not",
+   "origin": "Two words, no verb, like Hoje não. The refusal is about this moment, not the whole day.",
+   "history": [],
+   "cognates": [
+    "Spanish Ahora no",
+    "Italian Ora no",
+    "French Pas maintenant"
+   ],
+   "pt_family": [
+    "Hoje não.",
+    "Eu não.",
+    "Por que não?",
+    "Agora sim."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare Hoje não. (not today) and Agora não. (not now). See the comparison agora and hoje."
+   ],
+   "accept_also": [
+    "agora nao"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "dois_cafezinhos_custam_muito",
+   "phrase": "Dois cafezinhos custam muito.",
+   "english": "Two small coffees cost a lot.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Dois=dois#dois",
+    "cafezinhos=cafe#cafezinhos",
+    "custam=custar#custam",
+    "muito=muito#muito"
+   ],
+   "audio": "dois_cafezinhos_custam_muito.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "Two tiny cups of black coffee stand beside a price tag fixed high on the board, and a hand hesitates over a thick stack of notes.",
+   "root": "dois ‘two’ + cafezinhos ‘small coffees’ + custam ‘cost’ + muito ‘a lot’",
+   "source_language": "Portuguese",
+   "root_image": "Dois cafezinhos custam muito = “Two little coffees stand at a lot.” The price stands high (Latin cōnstāre, to stand at a price).",
+   "definition_pt": "Digo que o preço de dois cafés pequenos é alto.",
+   "literal": "“Two little coffees cost much”",
+   "parts": "dois + cafezinhos + custam + muito",
+   "parts_meaning": "dois = two; cafezinhos = small coffees; custam = cost (plural); muito = a lot",
+   "origin": "Two things, so the verb is plural: custam. One thing takes custa: Um cafezinho custa quatro reais. muito here is an adverb (‘a lot’) and does not change.",
+   "history": [],
+   "cognates": [
+    "Spanish Dos cafecitos cuestan mucho",
+    "French Deux petits cafés coûtent cher"
+   ],
+   "pt_family": [
+    "Um cafezinho custa quatro reais.",
+    "Quanto custa?",
+    "Duas vitaminas não custam nada."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "custa (one thing) vs custam (more than one).",
+    "cafezinhos is the plural of the diminutive cafezinho."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "nao_gosto_muito_nao",
+   "phrase": "Não gosto muito, não.",
+   "english": "I don’t like it much. / I don’t really like it.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Não=nao#nao",
+    "gosto=gostar#gosto",
+    "muito=muito#muito",
+    "não=nao#nao"
+   ],
+   "audio": "nao_gosto_muito_nao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A spoon is tasted, the face stays flat, and a small shake of the head follows, then a second shake: not much liking, and no again.",
+   "root": "não ‘not’ + gosto ‘I like’ (Latin gustāre, ‘to taste’) + muito ‘much’ + não ‘no’",
+   "source_language": "Portuguese",
+   "root_image": "Não gosto muito, não = “Not I-taste much, no.” A taste that does not please, said twice over.",
+   "definition_pt": "Digo que não gosto muito de uma coisa.",
+   "literal": "“Not I-like much, no”",
+   "parts": "não + gosto + muito + não",
+   "parts_meaning": "não = not; gosto = I like; muito = much; não = no (repeated at the end)",
+   "origin": "Brazilian Portuguese often repeats não at the end of a negative sentence for emphasis: Não gosto muito, não. The two não do not cancel out.",
+   "history": [],
+   "cognates": [
+    "Spanish No me gusta mucho, no",
+    "French Je n’aime pas beaucoup"
+   ],
+   "pt_family": [
+    "Eu não gosto de vitaminas.",
+    "Eu gosto de comer.",
+    "Não, não."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "The final não is typical of spoken Brazilian Portuguese and adds emphasis.",
+    "gosto is the eu form of gostar; the eu is left out."
+   ],
+   "accept_also": [
+    "nao gosto muito nao",
+    "não gosto muito não"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "voce_bebe_um_e_eu_bebo_um",
+   "phrase": "Você bebe um e eu bebo um.",
+   "english": "You drink one and I drink one.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Você=voce#voce",
+    "bebe=beber#bebe",
+    "um=um#um",
+    "e=e_and#e_and",
+    "eu=eu#eu",
+    "bebo=beber#bebo",
+    "um=um#um"
+   ],
+   "audio": "voce_bebe_um_e_eu_bebo_um.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Two glasses are raised at a table: one tips toward the other person, the other toward the speaker, and each is emptied in turn.",
+   "root": "você ‘you’ + bebe ‘drinks’ + um ‘one’ + e ‘and’ + eu ‘I’ + bebo ‘drink’ + um ‘one’",
+   "source_language": "Portuguese",
+   "root_image": "Você bebe um e eu bebo um = “You drink one and I drink one.” Two glasses, one for each.",
+   "definition_pt": "Digo que cada um de nós toma uma bebida.",
+   "literal": "“You drink one and I drink one”",
+   "parts": "você + bebe + um + e + eu + bebo + um",
+   "parts_meaning": "você = you; bebe = drink(s); um = one; e = and; eu = I; bebo = I drink",
+   "origin": "The verb changes with the person: você bebe, eu bebo. um stands for a drink already known, such as um cafezinho.",
+   "history": [],
+   "cognates": [
+    "Spanish Tú bebes uno y yo bebo uno",
+    "French Tu en bois un et j’en bois un"
+   ],
+   "pt_family": [
+    "Você bebe café?",
+    "Eu bebo água.",
+    "Você quer um?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "bebe (você) vs bebo (eu): the ending shows who drinks.",
+    "um can stand alone for ‘one (of them)’."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "voce_nao_come_muito",
+   "phrase": "Você não come muito.",
+   "english": "You don’t eat much.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Você=voce#voce",
+    "não=nao#nao",
+    "come=comer#voce_come",
+    "muito=muito#muito"
+   ],
+   "audio": "voce_nao_come_muito.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A plate in front of the other person is still nearly full, only a few bites gone, and a hand gestures at it.",
+   "root": "você ‘you’ + não ‘not’ + come ‘eat(s)’ (Latin comedere, ‘to eat up’) + muito ‘much’",
+   "source_language": "Portuguese",
+   "root_image": "Você não come muito = “You not eat-up much.” The plate is not cleaned.",
+   "definition_pt": "Digo que a outra pessoa come pouco.",
+   "literal": "“You not eat much”",
+   "parts": "você + não + come + muito",
+   "parts_meaning": "você = you; não = not; come = eat(s); muito = much",
+   "origin": "não comes before the verb: Você não come muito. come is the você form of comer.",
+   "history": [],
+   "cognates": [
+    "Spanish Tú no comes mucho",
+    "French Tu ne manges pas beaucoup"
+   ],
+   "pt_family": [
+    "Você come muito?",
+    "Eu não como muito.",
+    "Eu gosto de comer."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "não goes before the verb.",
+    "With a question tone it can ask: Você não come muito? (Don’t you eat much?)"
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "ao_meio_dia",
+   "phrase": "Ao meio-dia?",
+   "english": "At noon?",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Ao=a_prep#ao",
+    "meio-dia=meio_dia#meio_dia"
+   ],
+   "audio": "ao_meio_dia.mp3",
+   "photo": "meio_dia.jpg",
+   "photo_credit": "teakwood / CC BY-SA 2.0 / Flickr: https://www.flickr.com/photos/43563891@N00/539803498",
+   "scene": "The sun stands straight overhead, shadows shrunk to almost nothing, and a finger points up at it with raised eyebrows: at that hour?",
+   "root": "ao (a + o) ‘at the’ + meio-dia ‘noon’ (meio ‘middle’ + dia ‘day’)",
+   "source_language": "Portuguese",
+   "root_image": "Ao meio-dia? = “At the middle of the day?” The sun at its highest.",
+   "definition_pt": "Pergunto se é às doze horas do dia.",
+   "literal": "“At the midday?”",
+   "parts": "ao + meio-dia",
+   "parts_meaning": "ao = at the (a + o, masculine, agreeing with meio-dia); meio-dia = noon",
+   "origin": "meio-dia is masculine, so the contraction is ao (a + o), not às. Compare às oito, where horas is feminine plural.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Al mediodía?",
+    "Italian A mezzogiorno?",
+    "French À midi ?"
+   ],
+   "pt_family": [
+    "Ao meio-dia.",
+    "Meio-dia e meia.",
+    "A que horas?",
+    "À meia-noite."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "ao meio-dia = at noon; às oito = at eight.",
+    "A question can be just the time word with a rising tone."
+   ],
+   "accept_also": [
+    "ao meio dia",
+    "ao meiodia"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "ate_amanha",
+   "phrase": "Até amanhã.",
+   "english": "See you tomorrow.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Até=ate#ate",
+    "amanhã=amanha#amanha"
+   ],
+   "audio": "ate_amanha.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Two people part on a path; one points ahead to the first light waiting beyond the rooftops, the next morning.",
+   "root": "até ‘until’ + amanhã ‘tomorrow’ (Latin ad māne, ‘toward morning’)",
+   "source_language": "Portuguese",
+   "root_image": "Até amanhã = “Until the coming morning.” Parting now, meeting again at the next daybreak.",
+   "definition_pt": "Despedida: nos vemos amanhã.",
+   "literal": "“Until tomorrow”",
+   "parts": "até + amanhã",
+   "parts_meaning": "até = until; amanhã = tomorrow",
+   "origin": "até + a time word makes a farewell: Até amanhã, Até logo, Até mais.",
+   "history": [],
+   "cognates": [
+    "Spanish Hasta mañana",
+    "Italian A domani",
+    "French À demain"
+   ],
+   "pt_family": [
+    "Até logo.",
+    "Até mais.",
+    "Até segunda."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Compare Até logo (see you later) and Até amanhã (see you tomorrow)."
+   ],
+   "accept_also": [
+    "ate amanha"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "as_onze_e_quinze",
+   "phrase": "Às onze e quinze.",
+   "english": "At eleven fifteen.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Às=a_prep#as_crase",
+    "onze=onze#onze",
+    "e=e_and#e_and",
+    "quinze=quinze#quinze"
+   ],
+   "audio": "as_onze_e_quinze.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The short hand rests on eleven while the long hand has moved a quarter of the way round the dial, pointing at the three.",
+   "root": "às (a + as) ‘at the’ + onze ‘eleven’ + e ‘and’ + quinze ‘fifteen’",
+   "source_language": "Portuguese",
+   "root_image": "Às onze e quinze = “At the eleven and fifteen.” Fifteen minutes added onto eleven.",
+   "definition_pt": "Digo a hora: onze horas e quinze minutos.",
+   "literal": "“At the eleven and fifteen”",
+   "parts": "às + onze + e + quinze",
+   "parts_meaning": "às = at (a + as); onze = eleven; e = and; quinze = fifteen",
+   "origin": "Minutes after the hour are added with e: onze e quinze. Compare quinze para as oito, where the minutes are still to come.",
+   "history": [],
+   "cognates": [
+    "Spanish A las once y cuarto",
+    "Italian Alle undici e un quarto",
+    "French À onze heures et quart"
+   ],
+   "pt_family": [
+    "Às oito e meia.",
+    "Onze e quinze.",
+    "A que horas?"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "onze e quinze = 11:15; Brazilians also say onze e quinze or onze e um quarto."
+   ],
+   "accept_also": [
+    "as onze e quinze"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "eu_posso_pagar_os_cafezinhos",
+   "phrase": "Eu posso pagar os cafezinhos.",
+   "english": "I can pay for the small coffees.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Eu=eu#eu",
+    "posso=poder#posso",
+    "pagar=pagar#pagar",
+    "os=o#os",
+    "cafezinhos=cafe#cafezinhos"
+   ],
+   "audio": "eu_posso_pagar_os_cafezinhos.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "A hand rests on a wallet beside two tiny cups of black coffee, a calm nod: the bill for both can be settled.",
+   "root": "eu ‘I’ + posso ‘I can’ + pagar ‘to pay’ + os ‘the’ + cafezinhos ‘small coffees’",
+   "source_language": "Portuguese",
+   "root_image": "Eu posso pagar os cafezinhos = “I can pay the little coffees.” Ready to settle the bill.",
+   "definition_pt": "Digo que tenho como pagar os cafés pequenos.",
+   "literal": "“I can pay the little coffees”",
+   "parts": "eu + posso + pagar + os + cafezinhos",
+   "parts_meaning": "eu = I; posso = I can; pagar = to pay; os = the (masc. plural); cafezinhos = small coffees",
+   "origin": "poder + infinitive: posso pagar. pagar takes the thing paid for directly, with no preposition: pagar os cafezinhos.",
+   "history": [],
+   "cognates": [
+    "Spanish Puedo pagar los cafecitos",
+    "French Je peux payer les petits cafés"
+   ],
+   "pt_family": [
+    "Eu posso pagar.",
+    "Eu posso pagar a conta.",
+    "Mas eu pago."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "pagar + thing, no ‘for’: pagar os cafezinhos.",
+    "os agrees with cafezinhos (masc. plural)."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
+  },
+  {
+   "id": "eu_quero_comprar_dois_cafezinhos",
+   "phrase": "Eu quero comprar dois cafezinhos.",
+   "english": "I want to buy two small coffees.",
+   "part_of_speech": "phrase",
+   "lesson": 13,
+   "components": [
+    "Eu=eu#eu",
+    "quero=querer#eu_quero",
+    "comprar=comprar#comprar",
+    "dois=dois#dois",
+    "cafezinhos=cafe#cafezinhos"
+   ],
+   "audio": "eu_quero_comprar_dois_cafezinhos.mp3",
+   "photo": "cafezinho.jpg",
+   "photo_credit": "marcusrg - Hello, nice to meet you! / CC BY 2.0 / Flickr: https://www.flickr.com/photos/49503185029@N01/231601523",
+   "scene": "Two tiny cups of black coffee are set out on the counter, coins counted into neat rows and a bag held open, everything made ready before they become mine.",
+   "root": "eu ‘I’ + quero ‘I want’ + comprar ‘to buy’ (Latin comparāre, ‘to make thoroughly ready’) + dois ‘two’ + cafezinhos ‘small coffees’",
+   "source_language": "Portuguese",
+   "root_image": "Eu quero comprar dois cafezinhos = “I want to make-ready two little coffees.” The wish comes first, then the careful readying.",
+   "definition_pt": "Digo que quero comprar dois cafés pequenos.",
+   "literal": "“I want to buy two little coffees”",
+   "parts": "eu + quero + comprar + dois + cafezinhos",
+   "parts_meaning": "eu = I; quero = I want; comprar = to buy; dois = two; cafezinhos = small coffees",
+   "origin": "querer + infinitive: quero comprar. The second verb stays in the infinitive.",
+   "history": [],
+   "cognates": [
+    "Spanish Quiero comprar dos cafecitos",
+    "French Je veux acheter deux petits cafés"
+   ],
+   "pt_family": [
+    "Eu quero comprar muitas coisas.",
+    "O que você vai comprar?",
+    "Você pode comprar coisas."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "quero + infinitive, with no word for ‘to’.",
+    "dois agrees with cafezinhos (masc.)."
+   ],
+   "accept_also": [],
+   "tags": [
+    "pimsleur",
+    "lesson13"
+   ]
   }
  ],
  "sentences": [
@@ -20988,6 +21944,254 @@
     "não, amanhã não há tempo",
     "nao amanha nao ha tempo"
    ]
+  },
+  {
+   "id": "agora__1",
+   "item_id": "agora",
+   "sentence_pt": "___ não.",
+   "answer": "Agora",
+   "sentence_en": "Not now.",
+   "accept_also": []
+  },
+  {
+   "id": "agora__2",
+   "item_id": "agora",
+   "sentence_pt": "Você quer um cafezinho ___?",
+   "answer": "agora",
+   "sentence_en": "Do you want a small coffee now?",
+   "accept_also": []
+  },
+  {
+   "id": "para__1",
+   "item_id": "para",
+   "sentence_pt": "Quinze ___ as oito.",
+   "answer": "para",
+   "sentence_en": "A quarter to eight.",
+   "accept_also": []
+  },
+  {
+   "id": "para__2",
+   "item_id": "para",
+   "sentence_pt": "Um cafezinho ___ você.",
+   "answer": "para",
+   "sentence_en": "A small coffee for you.",
+   "accept_also": []
+  },
+  {
+   "id": "meio_dia__1",
+   "item_id": "meio_dia",
+   "sentence_pt": "Ao ___?",
+   "answer": "meio-dia",
+   "sentence_en": "At noon?",
+   "accept_also": [
+    "meio-dia",
+    "meio dia",
+    "meiodia"
+   ]
+  },
+  {
+   "id": "meio_dia__2",
+   "item_id": "meio_dia",
+   "sentence_pt": "Eu como ao ___.",
+   "answer": "meio-dia",
+   "sentence_en": "I eat at noon.",
+   "accept_also": [
+    "meio-dia",
+    "meio dia",
+    "meiodia"
+   ]
+  },
+  {
+   "id": "beber__1",
+   "item_id": "beber",
+   "sentence_pt": "Eu quero ___ uma água.",
+   "answer": "beber",
+   "sentence_en": "I want to drink a water.",
+   "accept_also": []
+  },
+  {
+   "id": "beber__2",
+   "item_id": "beber",
+   "sentence_pt": "Você quer ___ um cafezinho?",
+   "answer": "beber",
+   "sentence_en": "Do you want to drink a small coffee?",
+   "accept_also": []
+  },
+  {
+   "id": "bebo__1",
+   "item_id": "bebo",
+   "sentence_pt": "Eu ___ um.",
+   "answer": "bebo",
+   "sentence_en": "I drink one.",
+   "accept_also": []
+  },
+  {
+   "id": "bebo__2",
+   "item_id": "bebo",
+   "sentence_pt": "Eu não ___ café.",
+   "answer": "bebo",
+   "sentence_en": "I don’t drink coffee.",
+   "accept_also": []
+  },
+  {
+   "id": "bebe__1",
+   "item_id": "bebe",
+   "sentence_pt": "Você ___ um e eu bebo um.",
+   "answer": "bebe",
+   "sentence_en": "You drink one and I drink one.",
+   "accept_also": []
+  },
+  {
+   "id": "bebe__2",
+   "item_id": "bebe",
+   "sentence_pt": "Ela ___ água.",
+   "answer": "bebe",
+   "sentence_en": "She drinks water.",
+   "accept_also": []
+  },
+  {
+   "id": "bebemos__1",
+   "item_id": "bebemos",
+   "sentence_pt": "Nós ___ café de manhã.",
+   "answer": "bebemos",
+   "sentence_en": "We drink coffee in the morning.",
+   "accept_also": []
+  },
+  {
+   "id": "bebem__1",
+   "item_id": "bebem",
+   "sentence_pt": "Eles ___ muita água.",
+   "answer": "bebem",
+   "sentence_en": "They drink a lot of water.",
+   "accept_also": []
+  },
+  {
+   "id": "quinze_para_as_oito__1",
+   "item_id": "quinze_para_as_oito",
+   "sentence_pt": "A que horas? — ___",
+   "answer": "Quinze para as oito.",
+   "sentence_en": "At what time? — A quarter to eight.",
+   "accept_also": [
+    "Quinze para as oito",
+    "quinze para as oito"
+   ]
+  },
+  {
+   "id": "agora_nao__1",
+   "item_id": "agora_nao",
+   "sentence_pt": "Você quer um cafezinho? — ___",
+   "answer": "Agora não.",
+   "sentence_en": "Do you want a small coffee? — Not now.",
+   "accept_also": [
+    "Agora não",
+    "agora não",
+    "agora nao"
+   ]
+  },
+  {
+   "id": "dois_cafezinhos_custam_muito__1",
+   "item_id": "dois_cafezinhos_custam_muito",
+   "sentence_pt": "Quanto custam dois cafezinhos? — ___",
+   "answer": "Dois cafezinhos custam muito.",
+   "sentence_en": "How much are two small coffees? — Two small coffees cost a lot.",
+   "accept_also": [
+    "Dois cafezinhos custam muito",
+    "dois cafezinhos custam muito"
+   ]
+  },
+  {
+   "id": "nao_gosto_muito_nao__1",
+   "item_id": "nao_gosto_muito_nao",
+   "sentence_pt": "Você gosta de café? — ___",
+   "answer": "Não gosto muito, não.",
+   "sentence_en": "Do you like coffee? — I don’t really like it.",
+   "accept_also": [
+    "Não gosto muito, não",
+    "não gosto muito, não",
+    "nao gosto muito nao"
+   ]
+  },
+  {
+   "id": "voce_bebe_um_e_eu_bebo_um__1",
+   "item_id": "voce_bebe_um_e_eu_bebo_um",
+   "sentence_pt": "___",
+   "answer": "Você bebe um e eu bebo um.",
+   "sentence_en": "You drink one and I drink one.",
+   "accept_also": [
+    "Você bebe um e eu bebo um",
+    "você bebe um e eu bebo um",
+    "voce bebe um e eu bebo um"
+   ]
+  },
+  {
+   "id": "voce_nao_come_muito__1",
+   "item_id": "voce_nao_come_muito",
+   "sentence_pt": "___",
+   "answer": "Você não come muito.",
+   "sentence_en": "You don’t eat much.",
+   "accept_also": [
+    "Você não come muito",
+    "você não come muito",
+    "voce nao come muito"
+   ]
+  },
+  {
+   "id": "ao_meio_dia__1",
+   "item_id": "ao_meio_dia",
+   "sentence_pt": "A que horas? — ___",
+   "answer": "Ao meio-dia?",
+   "sentence_en": "At what time? — At noon?",
+   "accept_also": [
+    "Ao meio-dia",
+    "ao meio-dia",
+    "ao meio dia"
+   ]
+  },
+  {
+   "id": "ate_amanha__1",
+   "item_id": "ate_amanha",
+   "sentence_pt": "___",
+   "answer": "Até amanhã.",
+   "sentence_en": "See you tomorrow.",
+   "accept_also": [
+    "Até amanhã",
+    "até amanhã",
+    "ate amanha"
+   ]
+  },
+  {
+   "id": "as_onze_e_quinze__1",
+   "item_id": "as_onze_e_quinze",
+   "sentence_pt": "A que horas? — ___",
+   "answer": "Às onze e quinze.",
+   "sentence_en": "At what time? — At eleven fifteen.",
+   "accept_also": [
+    "Às onze e quinze",
+    "às onze e quinze",
+    "as onze e quinze"
+   ]
+  },
+  {
+   "id": "eu_posso_pagar_os_cafezinhos__1",
+   "item_id": "eu_posso_pagar_os_cafezinhos",
+   "sentence_pt": "___",
+   "answer": "Eu posso pagar os cafezinhos.",
+   "sentence_en": "I can pay for the small coffees.",
+   "accept_also": [
+    "Eu posso pagar os cafezinhos",
+    "eu posso pagar os cafezinhos"
+   ]
+  },
+  {
+   "id": "eu_quero_comprar_dois_cafezinhos__1",
+   "item_id": "eu_quero_comprar_dois_cafezinhos",
+   "sentence_pt": "___",
+   "answer": "Eu quero comprar dois cafezinhos.",
+   "sentence_en": "I want to buy two small coffees.",
+   "accept_also": [
+    "Eu quero comprar dois cafezinhos",
+    "eu quero comprar dois cafezinhos"
+   ]
   }
  ],
  "id_map": [
@@ -21794,6 +22998,37 @@
     "stress",
     "accent",
     "diminutive"
+   ]
+  },
+  {
+   "id": "beber_bebo_bebe",
+   "title": "beber, bebo, bebe, bebemos, bebem",
+   "explanation": "beber is a regular -er verb. The infinitive is stressed on the last syllable: be-BER. In the present the stress moves back: BE-bo, BE-be, be-BE-mos, BE-bem. The first e is open in the stressed forms and the final -em of bebem is a nasal sound, not a separate m.",
+   "item_ids": [
+    "bb_beber",
+    "bb_bebo",
+    "bb_bebe",
+    "bb_bebemos",
+    "bb_bebem"
+   ],
+   "tags": [
+    "verb",
+    "stress",
+    "-er"
+   ]
+  },
+  {
+   "id": "para_pra",
+   "title": "para and pra",
+   "explanation": "para is two syllables, PA-ra [ˈpaɾɐ]. In everyday speech Brazilians shorten it to pra [pɾa], one syllable, and it is written that way in informal text. Both mean the same thing; in careful writing use para.",
+   "item_ids": [
+    "pp_para",
+    "pp_pra"
+   ],
+   "tags": [
+    "para",
+    "pra",
+    "speech"
    ]
   }
  ],
@@ -23791,6 +25026,132 @@
    "note": "“Little coffee.” The vowel before nh is nasal.",
    "audio": "cafezinho.mp3",
    "sort": 6
+  },
+  {
+   "id": "bb_beber",
+   "contrast_id": "beber_bebo_bebe",
+   "item_id": "beber",
+   "form": "beber",
+   "syllables": "be-ber",
+   "respelling": "beh-BEH",
+   "ipa": "[beˈbeʁ]",
+   "spelling_highlight": [
+    "er"
+   ],
+   "sound_highlight": [
+    "[e]  stressed last syllable"
+   ],
+   "note": "Infinitive: stress on the end.",
+   "audio": "beber.mp3",
+   "sort": 1
+  },
+  {
+   "id": "bb_bebo",
+   "contrast_id": "beber_bebo_bebe",
+   "item_id": "bebo",
+   "form": "bebo",
+   "syllables": "be-bo",
+   "respelling": "BEH-boo",
+   "ipa": "[ˈbebu]",
+   "spelling_highlight": [
+    "be"
+   ],
+   "sound_highlight": [
+    "[ˈbe]  stress on the first syllable"
+   ],
+   "note": "eu: I drink.",
+   "audio": "bebo.mp3",
+   "sort": 2
+  },
+  {
+   "id": "bb_bebe",
+   "contrast_id": "beber_bebo_bebe",
+   "item_id": "bebe",
+   "form": "bebe",
+   "syllables": "be-be",
+   "respelling": "BEH-bee",
+   "ipa": "[ˈbebi]",
+   "spelling_highlight": [
+    "be"
+   ],
+   "sound_highlight": [
+    "[ˈbe]  stress on the first syllable"
+   ],
+   "note": "você / ele / ela: drinks.",
+   "audio": "bebe.mp3",
+   "sort": 3
+  },
+  {
+   "id": "bb_bebemos",
+   "contrast_id": "beber_bebo_bebe",
+   "item_id": "bebemos",
+   "form": "bebemos",
+   "syllables": "be-be-mos",
+   "respelling": "beh-BEH-moosh",
+   "ipa": "[beˈbẽmus]",
+   "spelling_highlight": [
+    "be"
+   ],
+   "sound_highlight": [
+    "[ˈbe]  stress on the middle syllable"
+   ],
+   "note": "nós: we drink.",
+   "audio": "bebemos.mp3",
+   "sort": 4
+  },
+  {
+   "id": "bb_bebem",
+   "contrast_id": "beber_bebo_bebe",
+   "item_id": "bebem",
+   "form": "bebem",
+   "syllables": "be-bem",
+   "respelling": "BEH-bayn",
+   "ipa": "[ˈbebẽj̃]",
+   "spelling_highlight": [
+    "em"
+   ],
+   "sound_highlight": [
+    "[ẽj̃]  nasal ending"
+   ],
+   "note": "vocês / eles / elas: drink.",
+   "audio": "bebem.mp3",
+   "sort": 5
+  },
+  {
+   "id": "pp_para",
+   "contrast_id": "para_pra",
+   "item_id": "para",
+   "form": "para",
+   "syllables": "pa-ra",
+   "respelling": "PAH-rah",
+   "ipa": "[ˈpaɾɐ]",
+   "spelling_highlight": [
+    "para"
+   ],
+   "sound_highlight": [
+    "[ˈpaɾɐ]  two syllables"
+   ],
+   "note": "The written form.",
+   "audio": "para.mp3",
+   "sort": 1
+  },
+  {
+   "id": "pp_pra",
+   "contrast_id": "para_pra",
+   "item_id": "para",
+   "form": "pra",
+   "syllables": "pra",
+   "respelling": "prah",
+   "ipa": "[pɾa]",
+   "spelling_highlight": [
+    "pra"
+   ],
+   "sound_highlight": [
+    "[pɾa]  one syllable"
+   ],
+   "note": "The spoken short form.",
+   "audio": "pra.mp3",
+   "sort": 2
   }
  ],
  "comparisons": [
@@ -24142,6 +25503,48 @@
     "adjective",
     "noun",
     "time"
+   ]
+  },
+  {
+   "id": "beber_comer",
+   "title": "beber (to drink) and comer (to eat)",
+   "explanation": "beber is to drink and comer is to eat. Both are regular -er verbs with the same endings: bebo, bebe, bebemos, bebem and como, come, comemos, comem. Eu como looks exactly like como ‘how’, so the subject eu helps: Eu como (I eat). Você bebe um e eu bebo um. Você não come muito.",
+   "lemma_ids": [
+    "beber",
+    "comer"
+   ],
+   "tags": [
+    "drink",
+    "eat",
+    "verbs"
+   ]
+  },
+  {
+   "id": "para_por",
+   "title": "para (for, to) and por (for, by, through)",
+   "explanation": "para points toward a goal, a destination or a recipient: Um cafezinho para você. In clock time it means ‘to, before’: Quinze para as oito. por means through, in exchange or because of: obrigado por. Both can translate as ‘for’, but para looks ahead to where something is going, and por looks at the way or the reason.",
+   "lemma_ids": [
+    "para",
+    "por"
+   ],
+   "tags": [
+    "preposition",
+    "for",
+    "to"
+   ]
+  },
+  {
+   "id": "agora_hoje",
+   "title": "agora (now) and hoje (today)",
+   "explanation": "agora is this moment: Agora não. hoje is this whole day: Hoje não. Both can refuse politely, but agora refuses only for now, while hoje refuses for the day. agora comes from Latin hāc hōrā, ‘at this hour’; hoje from hoc diē, ‘on this day’.",
+   "lemma_ids": [
+    "agora",
+    "hoje"
+   ],
+   "tags": [
+    "time",
+    "now",
+    "today"
    ]
   }
  ],
@@ -24739,6 +26142,60 @@
    "example_pt": "Às oito e meia.",
    "example_en": "At half past eight. (time: only meia)",
    "sort": 3
+  },
+  {
+   "id": "bc_bebe",
+   "comparison_id": "beber_comer",
+   "lemma_id": "beber",
+   "form_id": "bebe",
+   "example_pt": "Você bebe um e eu bebo um.",
+   "example_en": "You drink one and I drink one. (beber: to drink)",
+   "sort": 1
+  },
+  {
+   "id": "bc_come",
+   "comparison_id": "beber_comer",
+   "lemma_id": "comer",
+   "form_id": "voce_come",
+   "example_pt": "Você não come muito.",
+   "example_en": "You don’t eat much. (comer: to eat)",
+   "sort": 2
+  },
+  {
+   "id": "pp2_para",
+   "comparison_id": "para_por",
+   "lemma_id": "para",
+   "form_id": "para",
+   "example_pt": "Quinze para as oito.",
+   "example_en": "A quarter to eight. (para: toward, to)",
+   "sort": 1
+  },
+  {
+   "id": "pp2_por",
+   "comparison_id": "para_por",
+   "lemma_id": "por",
+   "form_id": "por",
+   "example_pt": "Muito obrigado por tudo.",
+   "example_en": "Thank you very much for everything. (por: for, because of)",
+   "sort": 2
+  },
+  {
+   "id": "ah_agora",
+   "comparison_id": "agora_hoje",
+   "lemma_id": "agora",
+   "form_id": "agora",
+   "example_pt": "Agora não.",
+   "example_en": "Not now. (agora: this moment)",
+   "sort": 1
+  },
+  {
+   "id": "ah_hoje",
+   "comparison_id": "agora_hoje",
+   "lemma_id": "hoje",
+   "form_id": "hoje",
+   "example_pt": "Hoje não.",
+   "example_en": "Not today. (hoje: this day)",
+   "sort": 2
   }
  ]
 }
