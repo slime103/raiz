@@ -7,6 +7,7 @@ const GLYPH = {
   onze: "11", doze: "12", treze: "13", catorze: "14", quinze: "15",
   dezesseis: "16", dezessete: "17", dezoito: "18", dezenove: "19",
   vinte: "20",
+  trinta: "30",
   cem: "100", cento: "101+",
   mil: "1.000",
 };

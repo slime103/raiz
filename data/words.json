@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_hash": "f8d5330dbd",
+ "data_hash": "bda35d9ae4",
  "word_types": {
   "animate_noun": "Person",
   "inanimate_noun": "Thing",
@@ -653,7 +653,8 @@
    ],
    "culture": [],
    "notes": [
-    "As a noun: meu bem = \"my dear, darling\" (very common endearment); bens = goods, assets."
+    "As a noun: meu bem = \"my dear, darling\" (very common endearment); bens = goods, assets.",
+    "Before an adjective or adverb, bem can mean ‘quite, very’: É bem cedo."
    ],
    "tags": [
     "pimsleur",
@@ -938,6 +939,53 @@
    "tags": [
     "number",
     "lesson08"
+   ]
+  },
+  {
+   "id": "cedo",
+   "headword": "cedo",
+   "word_type": "adverb",
+   "english": "early",
+   "part_of_speech": "adverb",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A shopkeeper swiftly lifts the shutters while the street is still dim and everyone else’s doors remain closed.",
+   "root": "Latin citō ‘quickly, soon’",
+   "source_language": "Latin",
+   "root_image": "Latin citō = quickly: arriving ahead of time, before the others.",
+   "definition_pt": "Antes da hora esperada; no começo do dia: “É cedo.”",
+   "literal": "“quickly”",
+   "parts": "single root",
+   "parts_meaning": "citō = quickly, soon",
+   "origin": "Latin citō → Old Galician-Portuguese cedo → Portuguese cedo. The short i became e, and t between vowels became d. The meaning moved from ‘quickly’ to ‘early’.",
+   "history": [
+    "English link: Latin citus (‘quick’) belongs to the verb ciēre, ‘to set in motion’; Latin citāre gives English cite and excite. English early is Germanic."
+   ],
+   "cognates": [
+    "Spanish cedo (archaic ‘soon’)",
+    "Italian presto (different root)",
+    "French tôt (different root)"
+   ],
+   "pt_family": [
+    "de manhã cedo (early in the morning)",
+    "mais cedo (earlier)",
+    "cedo ou tarde (sooner or later)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "tarde (late)"
+   ],
+   "culture": [],
+   "notes": [
+    "Closed e: cedo [ˈsedu]; c before e sounds like s.",
+    "cedo is an adverb and never changes: É cedo. É bem cedo.",
+    "Opposite: tarde (late). See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
    ]
   },
   {
@@ -1683,6 +1731,53 @@
    ]
   },
   {
+   "id": "dizer",
+   "headword": "dizer",
+   "word_type": "verb",
+   "english": "to say; to tell",
+   "part_of_speech": "verb (irregular -er)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A speaker points at a cup on the table and names it aloud, fixing on that one thing.",
+   "root": "Latin dīcere ‘to say, to tell’ (from an Indo-European root meaning ‘to show, to point out’)",
+   "source_language": "Latin",
+   "root_image": "Latin dīcere = to say: originally pointing something out, making it known in words.",
+   "definition_pt": "Expressar em palavras: “Diga.”",
+   "literal": "“to say”",
+   "parts": "diz- (say) + -er (infinitive)",
+   "parts_meaning": "dīcere = to say",
+   "origin": "Latin dīcere → Old Galician-Portuguese dizer → Portuguese dizer. Irregular: eu digo, você diz, nós dizemos, eles dizem; the command diga is built on the eu stem dig-.",
+   "history": [
+    "English link: Latin dīcere gives English dictate, dictionary, predict, contradict and indicate (in- + dīcāre, related root). English say is Germanic."
+   ],
+   "cognates": [
+    "English dictate, dictionary, predict, contradict",
+    "Spanish decir",
+    "Italian dire",
+    "French dire"
+   ],
+   "pt_family": [
+    "dito (said)",
+    "ditado (dictation)",
+    "dicionário (dictionary)",
+    "quer dizer (that is to say)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Irregular: eu digo, você diz, nós dizemos, eles dizem.",
+    "Command: diga (for você), digam (for vocês).",
+    "dizer usually comes with the content that is said: Diga o seu nome. falar is to speak or talk in general. See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "dois",
    "headword": "dois",
    "word_type": "number",
@@ -2008,6 +2103,52 @@
    ]
   },
   {
+   "id": "escutar",
+   "headword": "escutar",
+   "word_type": "verb",
+   "english": "to listen (to)",
+   "part_of_speech": "verb (regular -ar)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A person leans forward and cups a hand behind one ear, the whole head turned toward someone whispering across the table.",
+   "root": "Latin auscultāre ‘to listen, to give ear to’ (related to auris ‘ear’)",
+   "source_language": "Latin",
+   "root_image": "Latin auscultāre = to listen attentively: the ear turned and leaning toward the sound.",
+   "definition_pt": "Prestar atenção para ouvir: “Escute e repita.”",
+   "literal": "“to listen”",
+   "parts": "escut- (listen) + -ar (infinitive)",
+   "parts_meaning": "auscultāre = to listen",
+   "origin": "Latin auscultāre → Old Galician-Portuguese escuitar, ascuitar → Portuguese escutar. The Latin word is related to auris, ‘ear’. Regular -ar verb: escuto, escuta, escutamos, escutam; command: escute.",
+   "history": [
+    "English link: Latin auscultāre was borrowed directly into English as auscultation, the doctor’s listening to the heart and lungs. English listen is Germanic."
+   ],
+   "cognates": [
+    "English auscultation, auscultate",
+    "Spanish escuchar",
+    "Italian ascoltare",
+    "French écouter"
+   ],
+   "pt_family": [
+    "escuta (listening, phone tap)",
+    "ouvir (to hear)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Regular -ar verb.",
+    "The command to você is escute: the -ar verb ends in -e.",
+    "Escutar means listening on purpose; ouvir is often just hearing a sound.",
+    "No preposition is needed before what you listen to: Eu escuto música."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "estados_unidos",
    "headword": "Estados Unidos",
    "word_type": "proper_noun",
@@ -2142,6 +2283,53 @@
    "tags": [
     "pimsleur",
     "lesson01"
+   ]
+  },
+  {
+   "id": "falar",
+   "headword": "falar",
+   "word_type": "verb",
+   "english": "to speak; to talk",
+   "part_of_speech": "verb (regular -ar)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Two people sit together on a bench, mouths moving and hands gesturing, trading stories back and forth.",
+   "root": "Latin fābulārī ‘to chat, to converse’ (from fābula ‘story, conversation’)",
+   "source_language": "Latin",
+   "root_image": "Latin fābulārī = to converse: people swapping stories.",
+   "definition_pt": "Usar a voz para conversar: “Você fala português?”",
+   "literal": "“to converse”",
+   "parts": "fal- (speak) + -ar (infinitive)",
+   "parts_meaning": "fābulārī = to chat",
+   "origin": "Latin fābulārī → Old Galician-Portuguese falar → Portuguese falar. Regular -ar verb: falo, fala, falamos, falam.",
+   "history": [
+    "English link: Latin fābula gives English fable and fabulous."
+   ],
+   "cognates": [
+    "English fable, fabulous",
+    "Spanish hablar",
+    "Galician falar",
+    "Italian favola (from fābula)"
+   ],
+   "pt_family": [
+    "fala (speech)",
+    "falante (speaker)",
+    "falar com (to talk with)",
+    "falar de (to talk about)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Regular -ar verb.",
+    "falar + language: Você fala português?",
+    "dizer is used for the specific words or content; falar for speaking in general. See the comparison."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
    ]
   },
   {
@@ -4245,6 +4433,53 @@
    ]
   },
   {
+   "id": "perguntar",
+   "headword": "perguntar",
+   "word_type": "verb",
+   "english": "to ask (a question)",
+   "part_of_speech": "verb (regular -ar)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A boatman lowers a long pole into murky water, probing for the bottom, while on the bank a person leans toward a stranger with raised eyebrows, expecting an answer.",
+   "root": "Latin percontārī ‘to inquire, to question’ (via Vulgar Latin *praecūnctāre)",
+   "source_language": "Latin",
+   "root_image": "Latin percontārī, often explained as per- (‘thoroughly’) + contus (‘boat pole’): probing the water to find out what lies beneath.",
+   "definition_pt": "Fazer uma pergunta: “Pergunte.”",
+   "literal": "“to inquire”",
+   "parts": "pergunt- (ask) + -ar (infinitive)",
+   "parts_meaning": "percontārī = to inquire",
+   "origin": "Latin percontārī → Vulgar Latin *praecūnctāre → Old Galician-Portuguese preguntar → Portuguese perguntar, where the r and the vowel swapped places. The explanation from contus, ‘boat pole’, is the traditional one.",
+   "history": [
+    "English link: English ask is Germanic, from a different root. The English prefix per-, as in peruse, is the same Latin per- seen in percontārī."
+   ],
+   "cognates": [
+    "Spanish preguntar",
+    "Galician preguntar"
+   ],
+   "pt_family": [
+    "pergunta (question)",
+    "perguntar a (to ask someone)",
+    "responder (to answer)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "responder (to answer)"
+   ],
+   "culture": [],
+   "notes": [
+    "Regular -ar verb: pergunto, pergunta, perguntamos, perguntam.",
+    "Command to você: pergunte.",
+    "perguntar = to ask a question; pedir = to ask for something.",
+    "The person asked can take a or para: Pergunte a ela."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "poder",
    "headword": "poder",
    "word_type": "verb",
@@ -4957,6 +5192,53 @@
    ]
   },
   {
+   "id": "repetir",
+   "headword": "repetir",
+   "word_type": "verb",
+   "english": "to repeat",
+   "part_of_speech": "verb (irregular -ir)",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A hand draws the same curve on a chalkboard, and beside it a second hand traces that curve once more, stroke for stroke.",
+   "root": "Latin repetere ‘to seek again, to repeat’ (re- ‘again’ + petere ‘to seek, to head for’)",
+   "source_language": "Latin",
+   "root_image": "Latin re- + petere = to go after something again: returning to the same thing and doing it once more.",
+   "definition_pt": "Dizer ou fazer de novo: “Escute e repita.”",
+   "literal": "“to seek again”",
+   "parts": "re- (again) + pet- (seek) + -ir (infinitive)",
+   "parts_meaning": "re- = again; petere = to seek",
+   "origin": "Learned borrowing from Latin repetere (re- ‘again’ + petere ‘to seek, to head for’) → Portuguese repetir. The stem vowel changes between e and i: eu repito, você repete, nós repetimos; command repita.",
+   "history": [
+    "English link: English repeat and repetition come from the same Latin repetere."
+   ],
+   "cognates": [
+    "English repeat, repetition",
+    "Spanish repetir",
+    "Italian ripetere",
+    "French répéter"
+   ],
+   "pt_family": [
+    "repetição (repetition)",
+    "repetido (repeated)",
+    "de novo (again)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "The stem changes: eu repito, você repete, nós repetimos, eles repetem.",
+    "Command to você: repita (-ir verbs take -a in the command).",
+    "Initial r is the strong Portuguese r, like an English h in Rio and much of Brazil: [ʁeˈpitɐ].",
+    "A request: Repita, por favor."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "restaurante",
    "headword": "restaurante",
    "word_type": "inanimate_noun",
@@ -5435,6 +5717,52 @@
    ]
   },
   {
+   "id": "tambem",
+   "headword": "também",
+   "word_type": "adverb",
+   "english": "also; too",
+   "part_of_speech": "adverb",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "One person raises a hand; the person beside them raises theirs to exactly the same height.",
+   "root": "Portuguese tão ‘as, so’ + bem ‘well’ (Latin tam + bene)",
+   "source_language": "Portuguese ← Latin",
+   "root_image": "Latin tam bene = as well, just as well: the second thing matched to the first.",
+   "definition_pt": "Da mesma forma, além disso: “Eu também.”",
+   "literal": "“as well”",
+   "parts": "tam (from tão, as) + bem (well)",
+   "parts_meaning": "tam = as, so; bem = well",
+   "origin": "Old Galician-Portuguese tan ben, from tan (‘as, so’, Latin tam) + ben (‘well’, Latin bene) → também. Before b, the n was written m. The English phrase ‘as well’ is built from the same two ideas.",
+   "history": [
+    "English link: English ‘as well’ parallels the original picture, but its words are Germanic."
+   ],
+   "cognates": [
+    "Spanish también",
+    "Galician tamén"
+   ],
+   "pt_family": [
+    "bem (well)",
+    "tão (so, as)",
+    "eu também (me too)"
+   ],
+   "synonyms": [],
+   "antonyms": [
+    "tampouco (neither, nor)"
+   ],
+   "culture": [],
+   "notes": [
+    "Accent on the final é: também is stressed on the last syllable, ta-MBÉM.",
+    "The final -em is the nasal sound [ẽj̃], as in bem.",
+    "For a negative, Brazilians say Eu também não (me neither)."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
    "id": "tarde",
    "headword": "tarde",
    "word_type": "inanimate_noun",
@@ -5472,7 +5800,8 @@
    ],
    "culture": [],
    "notes": [
-    "tarde is feminine, so it's boa. As an adverb it still means \"late\": É tarde = \"It's late.\" Use it from noon to dusk."
+    "tarde is feminine, so it's boa. As an adverb it still means \"late\": É tarde = \"It's late.\" Use it from noon to dusk.",
+    "Opposite: cedo (early). See the comparison cedo and tarde."
    ],
    "tags": [
     "pimsleur",
@@ -5721,6 +6050,52 @@
    "tags": [
     "number",
     "lesson08"
+   ]
+  },
+  {
+   "id": "trinta",
+   "headword": "trinta",
+   "word_type": "number",
+   "english": "thirty",
+   "part_of_speech": "number",
+   "lesson": 14,
+   "is_object": false,
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Three rows of ten pebbles, each row a full set, laid out side by side.",
+   "root": "Latin trīgintā ‘thirty’ (trī- ‘three’ + -gintā ‘tens’)",
+   "source_language": "Latin",
+   "root_image": "Latin trīgintā = three tens.",
+   "definition_pt": "O número 30.",
+   "literal": "“three tens”",
+   "parts": "tri- (three) + -nta (tens)",
+   "parts_meaning": "trī- = three; -gintā = tens",
+   "origin": "Latin trīgintā → Old Galician-Portuguese treinta, triinta → Portuguese trinta. The g between vowels dropped and the vowels merged. The same -nta ending appears in quarenta (40), cinquenta (50) and the other tens.",
+   "history": [
+    "English link: English thirty is Germanic (three + -ty), built on the same pattern of three tens. Latin trēs gives English triple, trio and triangle."
+   ],
+   "cognates": [
+    "English triple, trio",
+    "Spanish treinta",
+    "Italian trenta",
+    "French trente"
+   ],
+   "pt_family": [
+    "três (three)",
+    "trinta e um (thirty-one)",
+    "três e trinta (3:30)"
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "trinta does not change for gender: trinta horas, trinta dias.",
+    "31 is trinta e um, like vinte e um.",
+    "The n makes the i nasal: [ˈtɾĩtɐ]."
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
    ]
   },
   {
@@ -7247,6 +7622,33 @@
    ]
   },
   {
+   "id": "cedo",
+   "lemma_id": "cedo",
+   "form": "cedo",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "early",
+   "part_of_speech": "adverb",
+   "audio": "cedo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
    "id": "cem",
    "lemma_id": "cem",
    "form": "cem",
@@ -8237,6 +8639,170 @@
    "accept_also": []
   },
   {
+   "id": "dizer",
+   "lemma_id": "dizer",
+   "form": "dizer",
+   "label": "infinitive · to say; to tell",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 14,
+   "english": "to say; to tell",
+   "part_of_speech": "verb (dizer), infinitive",
+   "audio": "dizer.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "digo",
+   "lemma_id": "dizer",
+   "form": "digo",
+   "label": "eu · I say; I tell",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "I say; I tell",
+   "part_of_speech": "verb (dizer), 1st person",
+   "audio": "digo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "diz",
+   "lemma_id": "dizer",
+   "form": "diz",
+   "label": "você / ele / ela · (you/he/she) say(s); tell(s)",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "(you/he/she) say(s); tell(s)",
+   "part_of_speech": "verb (dizer), 3rd person",
+   "audio": "diz.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "dizemos",
+   "lemma_id": "dizer",
+   "form": "dizemos",
+   "label": "nós · we say; we tell",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "we say; we tell",
+   "part_of_speech": "verb (dizer), 1st person plural",
+   "audio": "dizemos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "dizem",
+   "lemma_id": "dizer",
+   "form": "dizem",
+   "label": "vocês / eles / elas · you all say; they say",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "you all say; they say",
+   "part_of_speech": "verb (dizer), 3rd person plural",
+   "audio": "dizem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "diga",
+   "lemma_id": "dizer",
+   "form": "diga",
+   "label": "imperative · say; tell",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você)",
+   "tense": "imperative",
+   "taught": true,
+   "lesson": 14,
+   "english": "say; tell (command)",
+   "part_of_speech": "verb (dizer), imperative",
+   "audio": "diga.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Command to one person, built on the stem of eu digo: digo → diga. Diga! can also mean ‘Yes? Go ahead’ when answering the phone or someone calling you."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "dois",
    "lemma_id": "dois",
    "form": "dois",
@@ -8783,6 +9349,170 @@
    "accept_also": []
   },
   {
+   "id": "escutar",
+   "lemma_id": "escutar",
+   "form": "escutar",
+   "label": "infinitive · to listen (to)",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 14,
+   "english": "to listen (to)",
+   "part_of_speech": "verb (escutar), infinitive",
+   "audio": "escutar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "escuto",
+   "lemma_id": "escutar",
+   "form": "escuto",
+   "label": "eu · I listen",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "I listen",
+   "part_of_speech": "verb (escutar), 1st person",
+   "audio": "escuto.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "escuta",
+   "lemma_id": "escutar",
+   "form": "escuta",
+   "label": "você / ele / ela · (you/he/she) listen(s)",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "(you/he/she) listen(s)",
+   "part_of_speech": "verb (escutar), 3rd person",
+   "audio": "escuta.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "escutamos",
+   "lemma_id": "escutar",
+   "form": "escutamos",
+   "label": "nós · we listen",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "we listen",
+   "part_of_speech": "verb (escutar), 1st person plural",
+   "audio": "escutamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "escutam",
+   "lemma_id": "escutar",
+   "form": "escutam",
+   "label": "vocês / eles / elas · you all listen; they listen",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "you all listen; they listen",
+   "part_of_speech": "verb (escutar), 3rd person plural",
+   "audio": "escutam.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "escute",
+   "lemma_id": "escutar",
+   "form": "escute",
+   "label": "imperative · listen",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você)",
+   "tense": "imperative",
+   "taught": true,
+   "lesson": 14,
+   "english": "listen (command)",
+   "part_of_speech": "verb (escutar), imperative",
+   "audio": "escute.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Command to one person (você, o senhor, a senhora). -ar verbs end in -e in this command: escutar → escute. To several people: escutem."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "estados_unidos",
    "lemma_id": "estados_unidos",
    "form": "Estados Unidos",
@@ -8964,6 +9694,141 @@
    "english": "I",
    "part_of_speech": "pronoun",
    "audio": "eu.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "falar",
+   "lemma_id": "falar",
+   "form": "falar",
+   "label": "infinitive · to speak; to talk",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 14,
+   "english": "to speak; to talk",
+   "part_of_speech": "verb (falar), infinitive",
+   "audio": "falar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "falo",
+   "lemma_id": "falar",
+   "form": "falo",
+   "label": "eu · I speak; I talk",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "I speak; I talk",
+   "part_of_speech": "verb (falar), 1st person",
+   "audio": "falo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "fala",
+   "lemma_id": "falar",
+   "form": "fala",
+   "label": "você / ele / ela · (you/he/she) speak(s); talk(s)",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "(you/he/she) speak(s); talk(s)",
+   "part_of_speech": "verb (falar), 3rd person",
+   "audio": "fala.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "falamos",
+   "lemma_id": "falar",
+   "form": "falamos",
+   "label": "nós · we speak; we talk",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "we speak; we talk",
+   "part_of_speech": "verb (falar), 1st person plural",
+   "audio": "falamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "falam",
+   "lemma_id": "falar",
+   "form": "falam",
+   "label": "vocês / eles / elas · you all speak; they speak",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "you all speak; they speak",
+   "part_of_speech": "verb (falar), 3rd person plural",
+   "audio": "falam.mp3",
    "photo": "",
    "photo_credit": "",
    "scene": "",
@@ -11529,6 +12394,170 @@
    "accept_also": []
   },
   {
+   "id": "perguntar",
+   "lemma_id": "perguntar",
+   "form": "perguntar",
+   "label": "infinitive · to ask (a question)",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 14,
+   "english": "to ask (a question)",
+   "part_of_speech": "verb (perguntar), infinitive",
+   "audio": "perguntar.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "pergunto",
+   "lemma_id": "perguntar",
+   "form": "pergunto",
+   "label": "eu · I ask",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "I ask",
+   "part_of_speech": "verb (perguntar), 1st person",
+   "audio": "pergunto.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "pergunta",
+   "lemma_id": "perguntar",
+   "form": "pergunta",
+   "label": "você / ele / ela · (you/he/she) ask(s)",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "(you/he/she) ask(s)",
+   "part_of_speech": "verb (perguntar), 3rd person",
+   "audio": "pergunta.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "perguntamos",
+   "lemma_id": "perguntar",
+   "form": "perguntamos",
+   "label": "nós · we ask",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "we ask",
+   "part_of_speech": "verb (perguntar), 1st person plural",
+   "audio": "perguntamos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "perguntam",
+   "lemma_id": "perguntar",
+   "form": "perguntam",
+   "label": "vocês / eles / elas · you all ask; they ask",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "you all ask; they ask",
+   "part_of_speech": "verb (perguntar), 3rd person plural",
+   "audio": "perguntam.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "pergunte",
+   "lemma_id": "perguntar",
+   "form": "pergunte",
+   "label": "imperative · ask",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você)",
+   "tense": "imperative",
+   "taught": true,
+   "lesson": 14,
+   "english": "ask (command)",
+   "part_of_speech": "verb (perguntar), imperative",
+   "audio": "pergunte.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Command to one person. -ar verbs end in -e in this command: perguntar → pergunte. To several people: perguntem."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "poder",
    "lemma_id": "poder",
    "form": "poder",
@@ -12508,6 +13537,170 @@
    "accept_also": []
   },
   {
+   "id": "repetir",
+   "lemma_id": "repetir",
+   "form": "repetir",
+   "label": "infinitive · to repeat",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "infinitive",
+   "taught": true,
+   "lesson": 14,
+   "english": "to repeat",
+   "part_of_speech": "verb (repetir), infinitive",
+   "audio": "repetir.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "repito",
+   "lemma_id": "repetir",
+   "form": "repito",
+   "label": "eu · I repeat",
+   "gender": "",
+   "number": "sing",
+   "person": "1st (eu)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "I repeat",
+   "part_of_speech": "verb (repetir), 1st person",
+   "audio": "repito.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "repete",
+   "lemma_id": "repetir",
+   "form": "repete",
+   "label": "você / ele / ela · (you/he/she) repeat(s)",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você, ele, ela)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "(you/he/she) repeat(s)",
+   "part_of_speech": "verb (repetir), 3rd person",
+   "audio": "repete.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "repetimos",
+   "lemma_id": "repetir",
+   "form": "repetimos",
+   "label": "nós · we repeat",
+   "gender": "",
+   "number": "plur",
+   "person": "1st plural (nós)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "we repeat",
+   "part_of_speech": "verb (repetir), 1st person plural",
+   "audio": "repetimos.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "repetem",
+   "lemma_id": "repetir",
+   "form": "repetem",
+   "label": "vocês / eles / elas · you all repeat; they repeat",
+   "gender": "",
+   "number": "plur",
+   "person": "3rd plural (vocês, eles, elas)",
+   "tense": "present",
+   "taught": true,
+   "lesson": 14,
+   "english": "you all repeat; they repeat",
+   "part_of_speech": "verb (repetir), 3rd person plural",
+   "audio": "repetem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "repita",
+   "lemma_id": "repetir",
+   "form": "repita",
+   "label": "imperative · repeat",
+   "gender": "",
+   "number": "sing",
+   "person": "3rd (você)",
+   "tense": "imperative",
+   "taught": true,
+   "lesson": 14,
+   "english": "repeat (command)",
+   "part_of_speech": "verb (repetir), imperative",
+   "audio": "repita.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [
+    "Command to one person. -ir verbs end in -a in this command: repetir → repita; the stem vowel changes to i. To several people: repitam."
+   ],
+   "accept_also": []
+  },
+  {
    "id": "o_restaurante",
    "lemma_id": "restaurante",
    "form": "o restaurante",
@@ -13056,7 +14249,9 @@
    "parts": "são (3rd person plural present of ser)",
    "parts_meaning": "",
    "origin": "Latin sunt ‘they are’ → são (final -nt → nasal -ão).",
-   "notes": [],
+   "notes": [
+    "Telling time: São três horas. Only one o’clock uses é: É uma hora."
+   ],
    "accept_also": [
     "sao"
    ]
@@ -13225,6 +14420,35 @@
    "notes": [],
    "accept_also": [
     "so"
+   ]
+  },
+  {
+   "id": "tambem",
+   "lemma_id": "tambem",
+   "form": "também",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "also; too",
+   "part_of_speech": "adverb",
+   "audio": "tambem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": [
+    "tambem"
    ]
   },
   {
@@ -13573,6 +14797,33 @@
    "english": "thirteen",
    "part_of_speech": "number",
    "audio": "treze.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "",
+   "definition_pt": "",
+   "root": "",
+   "root_image": "",
+   "literal": "",
+   "parts": "",
+   "parts_meaning": "",
+   "origin": "",
+   "notes": [],
+   "accept_also": []
+  },
+  {
+   "id": "trinta",
+   "lemma_id": "trinta",
+   "form": "trinta",
+   "label": "",
+   "gender": "",
+   "number": "",
+   "person": "",
+   "tense": "",
+   "taught": true,
+   "lesson": 14,
+   "english": "thirty",
+   "part_of_speech": "number",
+   "audio": "trinta.mp3",
    "photo": "",
    "photo_credit": "",
    "scene": "",
@@ -18258,6 +19509,507 @@
     "pimsleur",
     "lesson13"
    ]
+  },
+  {
+   "id": "escute_e_repita",
+   "phrase": "Escute e repita.",
+   "english": "Listen and repeat.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Escute=escutar#escute",
+    "e=e_and#e_and",
+    "repita=repetir#repita"
+   ],
+   "audio": "escute_e_repita.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A person cups a hand behind one ear toward a speaker, then opens their own mouth and traces the same movement in the air once more.",
+   "root": "escute ‘listen’ (Latin auscultāre) + e ‘and’ + repita ‘repeat’ (Latin repetere, ‘to seek again’)",
+   "source_language": "Portuguese",
+   "root_image": "Escute e repita = “Give ear and seek again.” First the ear turns toward the sound; then the words are gone over a second time.",
+   "definition_pt": "Peço que a pessoa preste atenção e diga de novo.",
+   "literal": "“Listen and repeat”",
+   "parts": "Escute + e + repita",
+   "parts_meaning": "escute = listen (command); e = and; repita = repeat (command)",
+   "origin": "Two commands joined by e. Escutar is an -ar verb, so its command ends in -e; repetir is an -ir verb, so its command ends in -a.",
+   "history": [],
+   "cognates": [
+    "Spanish Escuche y repita",
+    "Italian Ascolti e ripeta",
+    "French Écoutez et répétez"
+   ],
+   "pt_family": [
+    "Escute.",
+    "Repita.",
+    "Repita, por favor."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "This is a typical instruction in a language lesson.",
+    "See the contrast on imperative endings."
+   ],
+   "accept_also": [
+    "Escute e repita",
+    "escute e repita"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "eu_tambem",
+   "phrase": "Eu também.",
+   "english": "Me too. / So do I.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Eu=eu#eu",
+    "também=tambem#tambem"
+   ],
+   "audio": "eu_tambem.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "One person puts a hand to their chest at the same moment as another, both raising their other hand to the same height.",
+   "root": "eu ‘I’ + também ‘also’ (Latin tam + bene, ‘as well’)",
+   "source_language": "Portuguese",
+   "root_image": "Eu também = “I as well.” The speaker lines up beside the other person.",
+   "definition_pt": "Digo que comigo é a mesma coisa.",
+   "literal": "“I also”",
+   "parts": "Eu + também",
+   "parts_meaning": "eu = I; também = also, too",
+   "origin": "A short reply with no verb: the verb is understood from what the other person said.",
+   "history": [],
+   "cognates": [
+    "Spanish Yo también",
+    "Italian Anch’io",
+    "French Moi aussi"
+   ],
+   "pt_family": [
+    "Eu também não (me neither)",
+    "Eu não."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "After a negative statement, say Eu também não.",
+    "também is stressed on the last syllable."
+   ],
+   "accept_also": [
+    "Eu também",
+    "eu também",
+    "eu tambem"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "eu_nao_tenho_tempo_para_isso",
+   "phrase": "Eu não tenho tempo para isso.",
+   "english": "I don’t have time for that.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Eu=eu#eu",
+    "não=nao#nao",
+    "tenho=ter#eu_tenho",
+    "tempo=tempo#tempo",
+    "para=para#para",
+    "isso=isso#isso"
+   ],
+   "audio": "eu_nao_tenho_tempo_para_isso.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Two empty hands open beside an hourglass whose sand has almost run out, while a finger points at a task waiting at the end of a path.",
+   "root": "eu ‘I’ + não ‘not’ + tenho ‘I hold, have’ + tempo ‘time’ + para ‘toward, for’ + isso ‘that’",
+   "source_language": "Portuguese",
+   "root_image": "Eu não tenho tempo para isso = “I hold no time toward that.” Nothing is held in the hands that could go toward the task.",
+   "definition_pt": "Digo que não tenho tempo disponível para uma coisa.",
+   "literal": "“I not have time for that”",
+   "parts": "Eu + não + tenho + tempo + para + isso",
+   "parts_meaning": "eu = I; não = not; tenho = I have; tempo = time; para = for; isso = that",
+   "origin": "ter + tempo para + noun or infinitive: Não tenho tempo para isso. Não tenho tempo para comer. Compare Não há tempo, which is impersonal.",
+   "history": [],
+   "cognates": [
+    "Spanish No tengo tiempo para eso",
+    "Italian Non ho tempo per questo",
+    "French Je n’ai pas le temps pour ça"
+   ],
+   "pt_family": [
+    "Eu não tenho tempo.",
+    "Não há tempo.",
+    "Agora não."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "No article before tempo.",
+    "para points to the purpose or goal."
+   ],
+   "accept_also": [
+    "Eu não tenho tempo para isso",
+    "eu não tenho tempo para isso",
+    "eu nao tenho tempo para isso"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "que_horas_sao",
+   "phrase": "Que horas são?",
+   "english": "What time is it?",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Que=que#que",
+    "horas=hora#horas",
+    "são=ser#sao"
+   ],
+   "audio": "que_horas_sao.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A person looks up at a big clock face cut into twelve measured slices, palm raised in a question.",
+   "root": "que ‘what’ + horas ‘hours’ + são ‘are’",
+   "source_language": "Portuguese",
+   "root_image": "Que horas são? = “What hours are they?” Clock time is asked about as several measured hours.",
+   "definition_pt": "Pergunto qual é a hora agora.",
+   "literal": "“What hours are (they)?”",
+   "parts": "Que + horas + são",
+   "parts_meaning": "que = what; horas = hours; são = are",
+   "origin": "Clock time is plural in Portuguese, so the verb is são. Compare A que horas? (‘At what time?’), which asks when something happens.",
+   "history": [],
+   "cognates": [
+    "Spanish ¿Qué hora es?",
+    "Italian Che ore sono?",
+    "French Quelle heure est-il ?"
+   ],
+   "pt_family": [
+    "A que horas?",
+    "São três horas.",
+    "É uma hora."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Que horas são? = What time is it? A que horas? = At what time does something happen?",
+    "hora has a silent h."
+   ],
+   "accept_also": [
+    "Que horas são",
+    "que horas são",
+    "que horas sao"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "sao_tres_horas",
+   "phrase": "São três horas.",
+   "english": "It’s three o’clock.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "São=ser#sao",
+    "três=tres#tres",
+    "horas=hora#horas"
+   ],
+   "audio": "sao_tres_horas.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The long hand of a clock stands straight up and the short hand points to the third mark around the dial, holding that measured slice of the day.",
+   "root": "são ‘are’ + três ‘three’ + horas ‘hours’",
+   "source_language": "Portuguese",
+   "root_image": "São três horas = “They are three hours.” Several hours, so the verb is plural.",
+   "definition_pt": "Digo a hora: três horas.",
+   "literal": "“(They) are three hours”",
+   "parts": "São + três + horas",
+   "parts_meaning": "são = are; três = three; horas = hours",
+   "origin": "From two o’clock on, the verb is plural são. Only one o’clock is singular: É uma hora. Noon and midnight are singular too: É meio-dia.",
+   "history": [],
+   "cognates": [
+    "Spanish Son las tres",
+    "Italian Sono le tre",
+    "French Il est trois heures"
+   ],
+   "pt_family": [
+    "São três e meia.",
+    "É uma hora.",
+    "Às três."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Unlike English, Portuguese does not use a separate ‘it’.",
+    "To say ‘at three’, use às: Às três."
+   ],
+   "accept_also": [
+    "São três horas",
+    "são três horas",
+    "sao tres horas"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "e_cedo",
+   "phrase": "É cedo.",
+   "english": "It’s early.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "É=ser#e",
+    "cedo=cedo#cedo"
+   ],
+   "audio": "e_cedo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "A shopkeeper has already lifted the shutters while the street is dim and the neighbouring doors are still closed.",
+   "root": "é ‘is’ + cedo ‘early’ (Latin citō, ‘quickly’)",
+   "source_language": "Portuguese",
+   "root_image": "É cedo = “It is early.” Things are moving ahead of the usual time.",
+   "definition_pt": "Digo que ainda não chegou a hora esperada.",
+   "literal": "“It is early”",
+   "parts": "É + cedo",
+   "parts_meaning": "é = is; cedo = early",
+   "origin": "Impersonal é + adverb: É cedo, É tarde. cedo never changes.",
+   "history": [],
+   "cognates": [
+    "Spanish Es temprano",
+    "Italian È presto",
+    "French Il est tôt"
+   ],
+   "pt_family": [
+    "É bem cedo.",
+    "É tarde.",
+    "Ainda é cedo."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "É (with an accent) = is; e (no accent) = and."
+   ],
+   "accept_also": [
+    "É cedo",
+    "é cedo",
+    "e cedo"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "e_bem_cedo",
+   "phrase": "É bem cedo.",
+   "english": "It’s quite early. / It’s very early.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "É=ser#e",
+    "bem=bem#bem",
+    "cedo=cedo#cedo"
+   ],
+   "audio": "e_bem_cedo.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "The same shopkeeper stands outside with the shutters up, but the sky is still dark and only a single lamp lights the street.",
+   "root": "é ‘is’ + bem ‘well, quite’ (Latin bene) + cedo ‘early’ (Latin citō)",
+   "source_language": "Portuguese",
+   "root_image": "É bem cedo = “It is well early.” bem strengthens the idea that it is ahead of time.",
+   "definition_pt": "Digo que é muito antes da hora esperada.",
+   "literal": "“It is well early”",
+   "parts": "É + bem + cedo",
+   "parts_meaning": "é = is; bem = quite, very; cedo = early",
+   "origin": "bem before an adjective or adverb strengthens it, like ‘quite’ or ‘really’: bem cedo, bem tarde.",
+   "history": [],
+   "cognates": [
+    "Spanish Es muy temprano",
+    "Italian È molto presto",
+    "French Il est bien tôt"
+   ],
+   "pt_family": [
+    "É cedo.",
+    "É bem tarde.",
+    "É muito cedo."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "bem here means ‘quite, really’, not ‘well’ as in Estou bem."
+   ],
+   "accept_also": [
+    "É bem cedo",
+    "é bem cedo",
+    "e bem cedo"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "e_bem_tarde",
+   "phrase": "É bem tarde.",
+   "english": "It’s quite late. / It’s very late.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "É=ser#e",
+    "bem=bem#bem",
+    "tarde=tarde#tarde"
+   ],
+   "audio": "e_bem_tarde.mp3",
+   "photo": "tarde.jpg",
+   "photo_credit": "Nate Loper / CC BY 2.0 / Flickr: https://www.flickr.com/photos/46478303@N03/41741061510",
+   "scene": "Long shadows have swallowed almost the whole street as the sun sinks slowly below the roofs and the windows light up one by one.",
+   "root": "é ‘is’ + bem ‘well, quite’ + tarde ‘late’ (Latin tardē, ‘late, slowly’)",
+   "source_language": "Portuguese",
+   "root_image": "É bem tarde = “It is well late.” The day has dragged far toward its end.",
+   "definition_pt": "Digo que já passou muito da hora.",
+   "literal": "“It is well late”",
+   "parts": "É + bem + tarde",
+   "parts_meaning": "é = is; bem = quite, very; tarde = late",
+   "origin": "Parallel to É bem cedo, with tarde in place of cedo. Here tarde is an adverb, without an article; a tarde is the noun ‘afternoon’.",
+   "history": [],
+   "cognates": [
+    "Spanish Es muy tarde",
+    "Italian È molto tardi",
+    "French Il est bien tard"
+   ],
+   "pt_family": [
+    "É tarde.",
+    "É bem cedo.",
+    "Mais tarde."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "tarde as an adverb (‘late’) takes no article; as a noun (‘afternoon’) it is feminine: a tarde."
+   ],
+   "accept_also": [
+    "É bem tarde",
+    "é bem tarde",
+    "e bem tarde"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "mais_tarde",
+   "phrase": "Mais tarde.",
+   "english": "Later.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "Mais=mais#mais",
+    "tarde=tarde#tarde"
+   ],
+   "audio": "mais_tarde.mp3",
+   "photo": "",
+   "photo_credit": "",
+   "scene": "Another stretch is added to the end of a long shadow as the sun drags lower, and a hand waves the moment further down the day.",
+   "root": "mais ‘more’ (Latin magis) + tarde ‘late’ (Latin tardē)",
+   "source_language": "Portuguese",
+   "root_image": "Mais tarde = “More late.” One more step further along the day.",
+   "definition_pt": "Digo que uma coisa acontece depois.",
+   "literal": "“More late”",
+   "parts": "Mais + tarde",
+   "parts_meaning": "mais = more; tarde = late",
+   "origin": "mais + adverb makes a comparative: mais tarde (later), mais cedo (earlier).",
+   "history": [],
+   "cognates": [
+    "Spanish Más tarde",
+    "Italian Più tardi",
+    "French Plus tard"
+   ],
+   "pt_family": [
+    "Até mais tarde (see you later)",
+    "Mais cedo (earlier)",
+    "Agora não."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "Até mais tarde is a common way to say ‘see you later’."
+   ],
+   "accept_also": [
+    "Mais tarde",
+    "mais tarde"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
+  },
+  {
+   "id": "e_tarde",
+   "phrase": "É tarde.",
+   "english": "It’s late.",
+   "part_of_speech": "phrase",
+   "lesson": 14,
+   "components": [
+    "É=ser#e",
+    "tarde=tarde#tarde"
+   ],
+   "audio": "e_tarde.mp3",
+   "photo": "tarde.jpg",
+   "photo_credit": "Nate Loper / CC BY 2.0 / Flickr: https://www.flickr.com/photos/46478303@N03/41741061510",
+   "scene": "Long shadows stretch across a quiet street while the sun drags toward the horizon.",
+   "root": "é ‘is’ + tarde ‘late’ (Latin tardē, ‘late, slowly’)",
+   "source_language": "Portuguese",
+   "root_image": "É tarde = “It is late.” The day has slowed into its late stretch.",
+   "definition_pt": "Digo que a hora esperada já passou.",
+   "literal": "“It is late”",
+   "parts": "É + tarde",
+   "parts_meaning": "é = is; tarde = late",
+   "origin": "Impersonal é + adverb, the opposite of É cedo.",
+   "history": [],
+   "cognates": [
+    "Spanish Es tarde",
+    "Italian È tardi",
+    "French Il est tard"
+   ],
+   "pt_family": [
+    "É bem tarde.",
+    "Mais tarde.",
+    "É cedo."
+   ],
+   "synonyms": [],
+   "antonyms": [],
+   "culture": [],
+   "notes": [
+    "É tarde = It’s late. Boa tarde = Good afternoon."
+   ],
+   "accept_also": [
+    "É tarde",
+    "é tarde",
+    "e tarde"
+   ],
+   "tags": [
+    "pimsleur",
+    "lesson14"
+   ]
   }
  ],
  "sentences": [
@@ -22192,6 +23944,422 @@
     "Eu quero comprar dois cafezinhos",
     "eu quero comprar dois cafezinhos"
    ]
+  },
+  {
+   "id": "escutar__1",
+   "item_id": "escutar",
+   "sentence_pt": "Eu quero ___ você.",
+   "answer": "escutar",
+   "sentence_en": "I want to listen to you.",
+   "accept_also": []
+  },
+  {
+   "id": "escuta__1",
+   "item_id": "escuta",
+   "sentence_pt": "Ela ___ música de manhã.",
+   "answer": "escuta",
+   "sentence_en": "She listens to music in the morning.",
+   "accept_also": []
+  },
+  {
+   "id": "escute__1",
+   "item_id": "escute",
+   "sentence_pt": "___, por favor.",
+   "answer": "Escute",
+   "sentence_en": "Listen, please.",
+   "accept_also": [
+    "Escute",
+    "escute"
+   ]
+  },
+  {
+   "id": "repetir__1",
+   "item_id": "repetir",
+   "sentence_pt": "Você pode ___?",
+   "answer": "repetir",
+   "sentence_en": "Can you repeat?",
+   "accept_also": []
+  },
+  {
+   "id": "repete__1",
+   "item_id": "repete",
+   "sentence_pt": "Ele ___ a palavra.",
+   "answer": "repete",
+   "sentence_en": "He repeats the word.",
+   "accept_also": []
+  },
+  {
+   "id": "repita__1",
+   "item_id": "repita",
+   "sentence_pt": "___, por favor.",
+   "answer": "Repita",
+   "sentence_en": "Repeat, please.",
+   "accept_also": [
+    "Repita",
+    "repita"
+   ]
+  },
+  {
+   "id": "dizer__1",
+   "item_id": "dizer",
+   "sentence_pt": "Eu quero ___ uma coisa.",
+   "answer": "dizer",
+   "sentence_en": "I want to say something.",
+   "accept_also": []
+  },
+  {
+   "id": "digo__1",
+   "item_id": "digo",
+   "sentence_pt": "Eu não ___ nada.",
+   "answer": "digo",
+   "sentence_en": "I don’t say anything.",
+   "accept_also": []
+  },
+  {
+   "id": "diga__1",
+   "item_id": "diga",
+   "sentence_pt": "___ o seu nome, por favor.",
+   "answer": "Diga",
+   "sentence_en": "Say your name, please.",
+   "accept_also": [
+    "Diga",
+    "diga"
+   ]
+  },
+  {
+   "id": "falar__1",
+   "item_id": "falar",
+   "sentence_pt": "Você vai ___ com ele?",
+   "answer": "falar",
+   "sentence_en": "Are you going to talk to him?",
+   "accept_also": []
+  },
+  {
+   "id": "falo__1",
+   "item_id": "falo",
+   "sentence_pt": "Eu ___ português.",
+   "answer": "falo",
+   "sentence_en": "I speak Portuguese.",
+   "accept_also": []
+  },
+  {
+   "id": "perguntar__1",
+   "item_id": "perguntar",
+   "sentence_pt": "Eu quero ___ uma coisa.",
+   "answer": "perguntar",
+   "sentence_en": "I want to ask something.",
+   "accept_also": []
+  },
+  {
+   "id": "pergunta__1",
+   "item_id": "pergunta",
+   "sentence_pt": "Ela ___ a hora.",
+   "answer": "pergunta",
+   "sentence_en": "She asks the time.",
+   "accept_also": []
+  },
+  {
+   "id": "pergunte__1",
+   "item_id": "pergunte",
+   "sentence_pt": "___ a ela, por favor.",
+   "answer": "Pergunte",
+   "sentence_en": "Ask her, please.",
+   "accept_also": [
+    "Pergunte",
+    "pergunte"
+   ]
+  },
+  {
+   "id": "tambem__1",
+   "item_id": "tambem",
+   "sentence_pt": "Eu quero um cafezinho. — Eu ___.",
+   "answer": "também",
+   "sentence_en": "I want a small coffee. — Me too.",
+   "accept_also": [
+    "também",
+    "tambem"
+   ]
+  },
+  {
+   "id": "tambem__2",
+   "item_id": "tambem",
+   "sentence_pt": "Ela ___ gosta de café.",
+   "answer": "também",
+   "sentence_en": "She also likes coffee.",
+   "accept_also": [
+    "também",
+    "tambem"
+   ]
+  },
+  {
+   "id": "cedo__1",
+   "item_id": "cedo",
+   "sentence_pt": "Eu como de manhã ___.",
+   "answer": "cedo",
+   "sentence_en": "I eat early in the morning.",
+   "accept_also": []
+  },
+  {
+   "id": "cedo__2",
+   "item_id": "cedo",
+   "sentence_pt": "Agora é ___.",
+   "answer": "cedo",
+   "sentence_en": "It’s early now.",
+   "accept_also": []
+  },
+  {
+   "id": "trinta__1",
+   "item_id": "trinta",
+   "sentence_pt": "Eu tenho ___ minutos.",
+   "answer": "trinta",
+   "sentence_en": "I have thirty minutes.",
+   "accept_also": []
+  },
+  {
+   "id": "trinta__2",
+   "item_id": "trinta",
+   "sentence_pt": "São ___ reais.",
+   "answer": "trinta",
+   "sentence_en": "It’s thirty reais.",
+   "accept_also": []
+  },
+  {
+   "id": "escute_e_repita__1",
+   "item_id": "escute_e_repita",
+   "sentence_pt": "___",
+   "answer": "Escute e repita.",
+   "sentence_en": "Listen and repeat.",
+   "accept_also": [
+    "Escute e repita",
+    "escute e repita"
+   ]
+  },
+  {
+   "id": "eu_tambem__1",
+   "item_id": "eu_tambem",
+   "sentence_pt": "Eu gosto de café. — ___",
+   "answer": "Eu também.",
+   "sentence_en": "Me too. / So do I.",
+   "accept_also": [
+    "Eu também",
+    "eu também",
+    "eu tambem"
+   ]
+  },
+  {
+   "id": "eu_nao_tenho_tempo_para_isso__1",
+   "item_id": "eu_nao_tenho_tempo_para_isso",
+   "sentence_pt": "Vamos ao restaurante? — ___",
+   "answer": "Eu não tenho tempo para isso.",
+   "sentence_en": "I don’t have time for that.",
+   "accept_also": [
+    "Eu não tenho tempo para isso",
+    "eu não tenho tempo para isso",
+    "eu nao tenho tempo para isso"
+   ]
+  },
+  {
+   "id": "que_horas_sao__1",
+   "item_id": "que_horas_sao",
+   "sentence_pt": "Com licença. ___",
+   "answer": "Que horas são?",
+   "sentence_en": "What time is it?",
+   "accept_also": [
+    "Que horas são",
+    "que horas são",
+    "que horas sao"
+   ]
+  },
+  {
+   "id": "sao_tres_horas__1",
+   "item_id": "sao_tres_horas",
+   "sentence_pt": "Que horas são? — ___",
+   "answer": "São três horas.",
+   "sentence_en": "It’s three o’clock.",
+   "accept_also": [
+    "São três horas",
+    "são três horas",
+    "sao tres horas"
+   ]
+  },
+  {
+   "id": "e_cedo__1",
+   "item_id": "e_cedo",
+   "sentence_pt": "Vamos agora? — ___",
+   "answer": "É cedo.",
+   "sentence_en": "It’s early.",
+   "accept_also": [
+    "É cedo",
+    "é cedo",
+    "e cedo"
+   ]
+  },
+  {
+   "id": "e_bem_cedo__1",
+   "item_id": "e_bem_cedo",
+   "sentence_pt": "___",
+   "answer": "É bem cedo.",
+   "sentence_en": "It’s quite early. / It’s very early.",
+   "accept_also": [
+    "É bem cedo",
+    "é bem cedo",
+    "e bem cedo"
+   ]
+  },
+  {
+   "id": "e_bem_tarde__1",
+   "item_id": "e_bem_tarde",
+   "sentence_pt": "___",
+   "answer": "É bem tarde.",
+   "sentence_en": "It’s quite late. / It’s very late.",
+   "accept_also": [
+    "É bem tarde",
+    "é bem tarde",
+    "e bem tarde"
+   ]
+  },
+  {
+   "id": "mais_tarde__1",
+   "item_id": "mais_tarde",
+   "sentence_pt": "Vamos ao café agora? — ___",
+   "answer": "Mais tarde.",
+   "sentence_en": "Later.",
+   "accept_also": [
+    "Mais tarde",
+    "mais tarde"
+   ]
+  },
+  {
+   "id": "e_tarde__1",
+   "item_id": "e_tarde",
+   "sentence_pt": "Vamos ao restaurante? Não, ___",
+   "answer": "É tarde.",
+   "sentence_en": "It’s late.",
+   "accept_also": [
+    "É tarde",
+    "é tarde",
+    "e tarde"
+   ]
+  },
+  {
+   "id": "escuto__1",
+   "item_id": "escuto",
+   "sentence_pt": "Eu ___ música.",
+   "answer": "escuto",
+   "sentence_en": "I listen to music.",
+   "accept_also": []
+  },
+  {
+   "id": "escutamos__1",
+   "item_id": "escutamos",
+   "sentence_pt": "Nós ___ música.",
+   "answer": "escutamos",
+   "sentence_en": "We listen to music.",
+   "accept_also": []
+  },
+  {
+   "id": "escutam__1",
+   "item_id": "escutam",
+   "sentence_pt": "Eles ___ música.",
+   "answer": "escutam",
+   "sentence_en": "They listen to music.",
+   "accept_also": []
+  },
+  {
+   "id": "repito__1",
+   "item_id": "repito",
+   "sentence_pt": "Eu ___ a palavra.",
+   "answer": "repito",
+   "sentence_en": "I repeat the word.",
+   "accept_also": []
+  },
+  {
+   "id": "repetimos__1",
+   "item_id": "repetimos",
+   "sentence_pt": "Nós ___ a palavra.",
+   "answer": "repetimos",
+   "sentence_en": "We repeat the word.",
+   "accept_also": []
+  },
+  {
+   "id": "repetem__1",
+   "item_id": "repetem",
+   "sentence_pt": "Eles ___ a palavra.",
+   "answer": "repetem",
+   "sentence_en": "They repeat the word.",
+   "accept_also": []
+  },
+  {
+   "id": "diz__1",
+   "item_id": "diz",
+   "sentence_pt": "Você ___ que sim.",
+   "answer": "diz",
+   "sentence_en": "You say yes.",
+   "accept_also": []
+  },
+  {
+   "id": "dizemos__1",
+   "item_id": "dizemos",
+   "sentence_pt": "Nós ___ que sim.",
+   "answer": "dizemos",
+   "sentence_en": "We say yes.",
+   "accept_also": []
+  },
+  {
+   "id": "dizem__1",
+   "item_id": "dizem",
+   "sentence_pt": "Eles ___ que sim.",
+   "answer": "dizem",
+   "sentence_en": "They say yes.",
+   "accept_also": []
+  },
+  {
+   "id": "fala__1",
+   "item_id": "fala",
+   "sentence_pt": "Você ___ português.",
+   "answer": "fala",
+   "sentence_en": "You speak Portuguese.",
+   "accept_also": []
+  },
+  {
+   "id": "falamos__1",
+   "item_id": "falamos",
+   "sentence_pt": "Nós ___ português.",
+   "answer": "falamos",
+   "sentence_en": "We speak Portuguese.",
+   "accept_also": []
+  },
+  {
+   "id": "falam__1",
+   "item_id": "falam",
+   "sentence_pt": "Eles ___ português.",
+   "answer": "falam",
+   "sentence_en": "They speak Portuguese.",
+   "accept_also": []
+  },
+  {
+   "id": "pergunto__1",
+   "item_id": "pergunto",
+   "sentence_pt": "Eu ___ a hora.",
+   "answer": "pergunto",
+   "sentence_en": "I ask the time.",
+   "accept_also": []
+  },
+  {
+   "id": "perguntamos__1",
+   "item_id": "perguntamos",
+   "sentence_pt": "Nós ___ a hora.",
+   "answer": "perguntamos",
+   "sentence_en": "We ask the time.",
+   "accept_also": []
+  },
+  {
+   "id": "perguntam__1",
+   "item_id": "perguntam",
+   "sentence_pt": "Eles ___ a hora.",
+   "answer": "perguntam",
+   "sentence_en": "They ask the time.",
+   "accept_also": []
   }
  ],
  "id_map": [
@@ -22697,13 +24865,14 @@
   },
   {
    "id": "ao_nasal",
-   "title": "ão in não, pão, vão (and pães)",
-   "explanation": "The tilde on ão is one sound: a nasal diphthong, roughly “own” said through the nose [ɐ̃w̃]. The same -ão ending appears in não, pão and vão, and none of them has a separate n. These all come from Latin -ānem / -unt endings (pānem → pão, vādunt → vão). The plural of pão is not *pãos but pães, where the vowel is again nasal but ends in a y-glide [ɐ̃j̃s].",
+   "title": "ão in não, pão, vão, and são (and pães)",
+   "explanation": "The tilde on ão is one sound: a nasal diphthong, roughly “own” said through the nose [ɐ̃w̃]. The same -ão ending appears in não, pão, vão and são, and none of them has a separate n. They come from different Latin endings: pão from pānem, não from nōn, vão from vādunt, and são from sunt. The plural of pão is not *pãos but pães, where the vowel is again nasal but ends in a y-glide [ɐ̃j̃s].",
    "item_ids": [
     "ao_nao",
     "ao_pao",
     "ao_vao",
-    "ao_paes"
+    "ao_paes",
+    "ao_sao"
    ],
    "tags": [
     "nasal",
@@ -23029,6 +25198,58 @@
     "para",
     "pra",
     "speech"
+   ]
+  },
+  {
+   "id": "r_inicial_repita",
+   "title": "Strong initial r in repita, repetir, and restaurante",
+   "explanation": "At the start of a word, Portuguese r is always the strong r. In Rio and much of Brazil it sounds like a breathy English h [h] or [ʁ]; in parts of the interior it is a rolled or other strong sound. Between vowels, a single r is a light tap [ɾ], like the tt in American English ‘butter’: para. Compare repita, repetir and restaurante (strong) with hora and para (light tap).",
+   "item_ids": [
+    "ri_repita",
+    "ri_repetir",
+    "ri_restaurante",
+    "ri_para",
+    "ri_hora"
+   ],
+   "tags": [
+    "r",
+    "initial r",
+    "flap"
+   ]
+  },
+  {
+   "id": "imperativo_e_a",
+   "title": "Commands: escute, pergunte, repita, and diga",
+   "explanation": "The usual Brazilian command to você swaps the vowel endings. -ar verbs end in -e: escutar → escute, perguntar → pergunte. -er and -ir verbs end in -a: dizer → diga, repetir → repita. The plain present keeps the verb’s own vowel: você escuta, você repete. The endings here are all unstressed and short.",
+   "item_ids": [
+    "im_escuta",
+    "im_escute",
+    "im_pergunte",
+    "im_repete",
+    "im_repita",
+    "im_diga"
+   ],
+   "tags": [
+    "imperative",
+    "command",
+    "-e",
+    "-a"
+   ]
+  },
+  {
+   "id": "cedo_tambem_vezes",
+   "title": "cedo, três, and também: plain and nasal e",
+   "explanation": "Before e or i, the letter c sounds like s [s]: cedo [ˈsedu]. cedo has a closed oral e, the same kind of vowel as the ê in três. The final -em of também is nasal [ẽj̃], and the accent shows that the stress falls there. trinta also has a nasal vowel, but its n comes before t: [ˈtɾĩtɐ]. The n itself is not pronounced separately.",
+   "item_ids": [
+    "ce_cedo",
+    "ce_tres",
+    "ce_tambem",
+    "ce_trinta"
+   ],
+   "tags": [
+    "c",
+    "e",
+    "nasal"
    ]
   }
  ],
@@ -25152,6 +27373,296 @@
    "note": "The spoken short form.",
    "audio": "pra.mp3",
    "sort": 2
+  },
+  {
+   "id": "ri_repita",
+   "contrast_id": "r_inicial_repita",
+   "item_id": "repita",
+   "form": "repita",
+   "syllables": "re-pi-ta",
+   "respelling": "heh-PEE-tah",
+   "ipa": "[ʁeˈpitɐ]",
+   "spelling_highlight": [
+    "r"
+   ],
+   "sound_highlight": [
+    "[ʁ]  strong initial r, like h"
+   ],
+   "note": "“Repeat.” Initial r is strong.",
+   "audio": "repita.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ri_repetir",
+   "contrast_id": "r_inicial_repita",
+   "item_id": "repetir",
+   "form": "repetir",
+   "syllables": "re-pe-tir",
+   "respelling": "heh-peh-CHEER",
+   "ipa": "[ʁepeˈtʃiʁ]",
+   "spelling_highlight": [
+    "r"
+   ],
+   "sound_highlight": [
+    "[ʁ]  strong initial r"
+   ],
+   "note": "“To repeat.” Same strong r.",
+   "audio": "repetir.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ri_restaurante",
+   "contrast_id": "r_inicial_repita",
+   "item_id": "o_restaurante",
+   "form": "restaurante",
+   "syllables": "res-tau-ran-te",
+   "respelling": "hehs-tow-RAHN-chee",
+   "ipa": "[ʁestawˈɾɐ̃tʃi]",
+   "spelling_highlight": [
+    "r"
+   ],
+   "sound_highlight": [
+    "[ʁ]  strong initial r"
+   ],
+   "note": "“Restaurant.”",
+   "audio": "o_restaurante.mp3",
+   "sort": 3
+  },
+  {
+   "id": "ri_para",
+   "contrast_id": "r_inicial_repita",
+   "item_id": "para",
+   "form": "para",
+   "syllables": "pa-ra",
+   "respelling": "PAH-rah",
+   "ipa": "[ˈpaɾɐ]",
+   "spelling_highlight": [
+    "r"
+   ],
+   "sound_highlight": [
+    "[ɾ]  light tap between vowels"
+   ],
+   "note": "“For, to.” Single r between vowels.",
+   "audio": "para.mp3",
+   "sort": 4
+  },
+  {
+   "id": "ri_hora",
+   "contrast_id": "r_inicial_repita",
+   "item_id": "hora",
+   "form": "hora",
+   "syllables": "ho-ra",
+   "respelling": "OH-rah",
+   "ipa": "[ˈɔɾɐ]",
+   "spelling_highlight": [
+    "r"
+   ],
+   "sound_highlight": [
+    "[ɾ]  light tap between vowels"
+   ],
+   "note": "“Hour.” Silent h, light r.",
+   "audio": "hora.mp3",
+   "sort": 5
+  },
+  {
+   "id": "im_escuta",
+   "contrast_id": "imperativo_e_a",
+   "item_id": "escuta",
+   "form": "escuta",
+   "syllables": "es-cu-ta",
+   "respelling": "ehs-KOO-tah",
+   "ipa": "[esˈkutɐ]",
+   "spelling_highlight": [
+    "a"
+   ],
+   "sound_highlight": [
+    "[ɐ]  short final a"
+   ],
+   "note": "Present: você escuta.",
+   "audio": "escuta.mp3",
+   "sort": 1
+  },
+  {
+   "id": "im_escute",
+   "contrast_id": "imperativo_e_a",
+   "item_id": "escute",
+   "form": "escute",
+   "syllables": "es-cu-te",
+   "respelling": "ehs-KOO-chee",
+   "ipa": "[esˈkutʃi]",
+   "spelling_highlight": [
+    "e"
+   ],
+   "sound_highlight": [
+    "[i]  final e as ‘ee’; t before it sounds like ch"
+   ],
+   "note": "Command: listen.",
+   "audio": "escute.mp3",
+   "sort": 2
+  },
+  {
+   "id": "im_pergunte",
+   "contrast_id": "imperativo_e_a",
+   "item_id": "pergunte",
+   "form": "pergunte",
+   "syllables": "per-gun-te",
+   "respelling": "pehr-GOON-chee",
+   "ipa": "[peʁˈɡũtʃi]",
+   "spelling_highlight": [
+    "e"
+   ],
+   "sound_highlight": [
+    "[i]  final e as ‘ee’"
+   ],
+   "note": "Command of perguntar: ask.",
+   "audio": "pergunte.mp3",
+   "sort": 3
+  },
+  {
+   "id": "im_repete",
+   "contrast_id": "imperativo_e_a",
+   "item_id": "repete",
+   "form": "repete",
+   "syllables": "re-pe-te",
+   "respelling": "heh-PEH-chee",
+   "ipa": "[ʁeˈpetʃi]",
+   "spelling_highlight": [
+    "pe"
+   ],
+   "sound_highlight": [
+    "[e]  stressed stem vowel"
+   ],
+   "note": "Present: você repete.",
+   "audio": "repete.mp3",
+   "sort": 4
+  },
+  {
+   "id": "im_repita",
+   "contrast_id": "imperativo_e_a",
+   "item_id": "repita",
+   "form": "repita",
+   "syllables": "re-pi-ta",
+   "respelling": "heh-PEE-tah",
+   "ipa": "[ʁeˈpitɐ]",
+   "spelling_highlight": [
+    "a"
+   ],
+   "sound_highlight": [
+    "[ɐ]  short final a"
+   ],
+   "note": "Command: repeat.",
+   "audio": "repita.mp3",
+   "sort": 5
+  },
+  {
+   "id": "im_diga",
+   "contrast_id": "imperativo_e_a",
+   "item_id": "diga",
+   "form": "diga",
+   "syllables": "di-ga",
+   "respelling": "JEE-gah",
+   "ipa": "[ˈdʒiɡɐ]",
+   "spelling_highlight": [
+    "a"
+   ],
+   "sound_highlight": [
+    "[ɐ]  short final a"
+   ],
+   "note": "Command of dizer: say.",
+   "audio": "diga.mp3",
+   "sort": 6
+  },
+  {
+   "id": "ce_cedo",
+   "contrast_id": "cedo_tambem_vezes",
+   "item_id": "cedo",
+   "form": "cedo",
+   "syllables": "ce-do",
+   "respelling": "SEH-doo",
+   "ipa": "[ˈsedu]",
+   "spelling_highlight": [
+    "c",
+    "e"
+   ],
+   "sound_highlight": [
+    "[s]  c before e",
+    "[e]  closed e"
+   ],
+   "note": "“Early.”",
+   "audio": "cedo.mp3",
+   "sort": 1
+  },
+  {
+   "id": "ce_tres",
+   "contrast_id": "cedo_tambem_vezes",
+   "item_id": "tres",
+   "form": "três",
+   "syllables": "três",
+   "respelling": "trays",
+   "ipa": "[tɾejs]",
+   "spelling_highlight": [
+    "ê"
+   ],
+   "sound_highlight": [
+    "[ej]  closed ê, with a glide"
+   ],
+   "note": "“Three.”",
+   "audio": "tres.mp3",
+   "sort": 2
+  },
+  {
+   "id": "ce_tambem",
+   "contrast_id": "cedo_tambem_vezes",
+   "item_id": "tambem",
+   "form": "também",
+   "syllables": "tam-bém",
+   "respelling": "tahn-BAYN",
+   "ipa": "[tɐ̃ˈbẽj̃]",
+   "spelling_highlight": [
+    "ém"
+   ],
+   "sound_highlight": [
+    "[ẽj̃]  stressed nasal ending"
+   ],
+   "note": "“Also.”",
+   "audio": "tambem.mp3",
+   "sort": 3
+  },
+  {
+   "id": "ce_trinta",
+   "contrast_id": "cedo_tambem_vezes",
+   "item_id": "trinta",
+   "form": "trinta",
+   "syllables": "trin-ta",
+   "respelling": "TREEN-tah",
+   "ipa": "[ˈtɾĩtɐ]",
+   "spelling_highlight": [
+    "in"
+   ],
+   "sound_highlight": [
+    "[ĩ]  nasal i"
+   ],
+   "note": "“Thirty.”",
+   "audio": "trinta.mp3",
+   "sort": 4
+  },
+  {
+   "id": "ao_sao",
+   "contrast_id": "ao_nasal",
+   "item_id": "sao",
+   "form": "são",
+   "syllables": "são",
+   "respelling": "sown",
+   "ipa": "[ˈsɐ̃w̃]",
+   "spelling_highlight": [
+    "ão"
+   ],
+   "sound_highlight": [
+    "[ɐ̃w̃]  same nasal “own” again"
+   ],
+   "note": "“Are.” São três horas.",
+   "audio": "sao.mp3",
+   "sort": 5
   }
  ],
  "comparisons": [
@@ -25545,6 +28056,63 @@
     "time",
     "now",
     "today"
+   ]
+  },
+  {
+   "id": "cedo_tarde",
+   "title": "cedo (early) and tarde (late)",
+   "explanation": "cedo and tarde are opposites. cedo comes from Latin citō, ‘quickly’, and means early: É cedo. tarde comes from Latin tardē, ‘late, slowly’: É tarde. Both are adverbs here and never change. Before them, bem means ‘quite, very’: É bem cedo, É bem tarde. With mais they mean earlier and later: mais cedo, mais tarde. Only tarde is also a noun, a tarde, ‘the afternoon’.",
+   "lemma_ids": [
+    "cedo",
+    "tarde"
+   ],
+   "tags": [
+    "time",
+    "early",
+    "late",
+    "opposites"
+   ]
+  },
+  {
+   "id": "dizer_falar",
+   "title": "dizer (to say) and falar (to speak)",
+   "explanation": "dizer means to say or tell and usually introduces the words or the content: Diga o seu nome. Eu digo que sim. falar means to speak or talk in general, and is used for languages and conversations: Eu falo português. Você fala com ele? dizer goes back to Latin dīcere; falar to Latin fābulārī, ‘to converse’.",
+   "lemma_ids": [
+    "dizer",
+    "falar"
+   ],
+   "tags": [
+    "speak",
+    "say",
+    "verbs"
+   ]
+  },
+  {
+   "id": "ser_tempo_e_sao",
+   "title": "é and são for telling time",
+   "explanation": "Both é and são are forms of ser. For one o’clock, noon and midnight use singular é: É uma hora. É meio-dia. For two o’clock onward use plural são: São três horas. São onze horas. The same singular é tells whether it is early or late: É cedo. É tarde. To ask the time, Portuguese uses the plural: Que horas são?",
+   "lemma_ids": [
+    "ser"
+   ],
+   "tags": [
+    "time",
+    "ser",
+    "singular",
+    "plural"
+   ]
+  },
+  {
+   "id": "dizer_perguntar",
+   "title": "dizer (to say) and perguntar (to ask)",
+   "explanation": "dizer is to say or tell something; perguntar is to ask a question. In a lesson the teacher gives both kinds of instruction: Diga. Pergunte. To ask for an object or a favor, Portuguese uses a third verb, pedir, not perguntar.",
+   "lemma_ids": [
+    "dizer",
+    "perguntar"
+   ],
+   "tags": [
+    "say",
+    "ask",
+    "verbs"
    ]
   }
  ],
@@ -26195,6 +28763,78 @@
    "form_id": "hoje",
    "example_pt": "Hoje não.",
    "example_en": "Not today. (hoje: this day)",
+   "sort": 2
+  },
+  {
+   "id": "ct_cedo",
+   "comparison_id": "cedo_tarde",
+   "lemma_id": "cedo",
+   "form_id": "cedo",
+   "example_pt": "É cedo.",
+   "example_en": "It’s early.",
+   "sort": 1
+  },
+  {
+   "id": "ct_tarde",
+   "comparison_id": "cedo_tarde",
+   "lemma_id": "tarde",
+   "form_id": "tarde",
+   "example_pt": "É tarde.",
+   "example_en": "It’s late.",
+   "sort": 2
+  },
+  {
+   "id": "df_dizer",
+   "comparison_id": "dizer_falar",
+   "lemma_id": "dizer",
+   "form_id": "diga",
+   "example_pt": "Diga o seu nome.",
+   "example_en": "Say your name. (dizer: the content)",
+   "sort": 1
+  },
+  {
+   "id": "df_falar",
+   "comparison_id": "dizer_falar",
+   "lemma_id": "falar",
+   "form_id": "falo",
+   "example_pt": "Eu falo português.",
+   "example_en": "I speak Portuguese. (falar: speaking in general)",
+   "sort": 2
+  },
+  {
+   "id": "st_e",
+   "comparison_id": "ser_tempo_e_sao",
+   "lemma_id": "ser",
+   "form_id": "e",
+   "example_pt": "É uma hora.",
+   "example_en": "It’s one o’clock. (é: singular)",
+   "sort": 1
+  },
+  {
+   "id": "st_sao",
+   "comparison_id": "ser_tempo_e_sao",
+   "lemma_id": "ser",
+   "form_id": "sao",
+   "example_pt": "São três horas.",
+   "example_en": "It’s three o’clock. (são: plural)",
+   "sort": 2
+  },
+  {
+   "id": "dp_dizer",
+   "comparison_id": "dizer_perguntar",
+   "lemma_id": "dizer",
+   "form_id": "diga",
+   "example_pt": "Diga, por favor.",
+   "example_en": "Say it, please.",
+   "sort": 1
+  },
+  {
+   "id": "dp_perguntar",
+   "comparison_id": "dizer_perguntar",
+   "lemma_id": "perguntar",
+   "form_id": "pergunte",
+   "example_pt": "Pergunte a hora.",
+   "example_en": "Ask the time.",
    "sort": 2
   }
  ]
