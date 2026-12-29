@@ -113,3 +113,19 @@ bb_bebemos,beber_bebo_bebe,bebemos,bebemos,be-be-mos,beh-BEH-moosh,[beˈbẽmus]
 bb_bebem,beber_bebo_bebe,bebem,bebem,be-bem,BEH-bayn,[ˈbebẽj̃],em,[ẽj̃]  nasal ending,vocês / eles / elas: drink.,bebem.mp3,5
 pp_para,para_pra,para,para,pa-ra,PAH-rah,[ˈpaɾɐ],para,[ˈpaɾɐ]  two syllables,The written form.,para.mp3,1
 pp_pra,para_pra,para,pra,pra,prah,[pɾa],pra,[pɾa]  one syllable,The spoken short form.,pra.mp3,2
+ri_repita,r_inicial_repita,repita,repita,re-pi-ta,heh-PEE-tah,[ʁeˈpitɐ],r,"[ʁ]  strong initial r, like h",“Repeat.” Initial r is strong.,repita.mp3,1
+ri_repetir,r_inicial_repita,repetir,repetir,re-pe-tir,heh-peh-CHEER,[ʁepeˈtʃiʁ],r,[ʁ]  strong initial r,“To repeat.” Same strong r.,repetir.mp3,2
+ri_restaurante,r_inicial_repita,o_restaurante,restaurante,res-tau-ran-te,hehs-tow-RAHN-chee,[ʁestawˈɾɐ̃tʃi],r,[ʁ]  strong initial r,“Restaurant.”,o_restaurante.mp3,3
+ri_para,r_inicial_repita,para,para,pa-ra,PAH-rah,[ˈpaɾɐ],r,[ɾ]  light tap between vowels,"“For, to.” Single r between vowels.",para.mp3,4
+ri_hora,r_inicial_repita,hora,hora,ho-ra,OH-rah,[ˈɔɾɐ],r,[ɾ]  light tap between vowels,"“Hour.” Silent h, light r.",hora.mp3,5
+im_escuta,imperativo_e_a,escuta,escuta,es-cu-ta,ehs-KOO-tah,[esˈkutɐ],a,[ɐ]  short final a,Present: você escuta.,escuta.mp3,1
+im_escute,imperativo_e_a,escute,escute,es-cu-te,ehs-KOO-chee,[esˈkutʃi],e,[i]  final e as ‘ee’; t before it sounds like ch,Command: listen.,escute.mp3,2
+im_pergunte,imperativo_e_a,pergunte,pergunte,per-gun-te,pehr-GOON-chee,[peʁˈɡũtʃi],e,[i]  final e as ‘ee’,Command of perguntar: ask.,pergunte.mp3,3
+im_repete,imperativo_e_a,repete,repete,re-pe-te,heh-PEH-chee,[ʁeˈpetʃi],pe,[e]  stressed stem vowel,Present: você repete.,repete.mp3,4
+im_repita,imperativo_e_a,repita,repita,re-pi-ta,heh-PEE-tah,[ʁeˈpitɐ],a,[ɐ]  short final a,Command: repeat.,repita.mp3,5
+im_diga,imperativo_e_a,diga,diga,di-ga,JEE-gah,[ˈdʒiɡɐ],a,[ɐ]  short final a,Command of dizer: say.,diga.mp3,6
+ce_cedo,cedo_tambem_vezes,cedo,cedo,ce-do,SEH-doo,[ˈsedu],c | e,[s]  c before e | [e]  closed e,“Early.”,cedo.mp3,1
+ce_tres,cedo_tambem_vezes,tres,três,três,trays,[tɾejs],ê,"[ej]  closed ê, with a glide",“Three.”,tres.mp3,2
+ce_tambem,cedo_tambem_vezes,tambem,também,tam-bém,tahn-BAYN,[tɐ̃ˈbẽj̃],ém,[ẽj̃]  stressed nasal ending,“Also.”,tambem.mp3,3
+ce_trinta,cedo_tambem_vezes,trinta,trinta,trin-ta,TREEN-tah,[ˈtɾĩtɐ],in,[ĩ]  nasal i,“Thirty.”,trinta.mp3,4
+ao_sao,ao_nasal,sao,são,são,sown,[ˈsɐ̃w̃],ão,[ɐ̃w̃]  same nasal “own” again,“Are.” São três horas.,sao.mp3,5

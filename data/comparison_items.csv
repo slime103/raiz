@@ -71,3 +71,11 @@ pp2_para,para_por,para,para,Quinze para as oito.,"A quarter to eight. (para: tow
 pp2_por,para_por,por,por,Muito obrigado por tudo.,"Thank you very much for everything. (por: for, because of)",2
 ah_agora,agora_hoje,agora,agora,Agora não.,Not now. (agora: this moment),1
 ah_hoje,agora_hoje,hoje,hoje,Hoje não.,Not today. (hoje: this day),2
+ct_cedo,cedo_tarde,cedo,cedo,É cedo.,It’s early.,1
+ct_tarde,cedo_tarde,tarde,tarde,É tarde.,It’s late.,2
+df_dizer,dizer_falar,dizer,diga,Diga o seu nome.,Say your name. (dizer: the content),1
+df_falar,dizer_falar,falar,falo,Eu falo português.,I speak Portuguese. (falar: speaking in general),2
+st_e,ser_tempo_e_sao,ser,e,É uma hora.,It’s one o’clock. (é: singular),1
+st_sao,ser_tempo_e_sao,ser,sao,São três horas.,It’s three o’clock. (são: plural),2
+dp_dizer,dizer_perguntar,dizer,diga,"Diga, por favor.","Say it, please.",1
+dp_perguntar,dizer_perguntar,perguntar,pergunte,Pergunte a hora.,Ask the time.,2
